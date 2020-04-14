@@ -19,13 +19,15 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-> April 13, 2020 updates: few new articles in Scientific Literatura section and MIDAS COVID-19 repository in Data Sources section.
+> April 14, 2020 updates: more on False Negatives in qPCR, impact of face mask against COVID-19, JAMA review of pharmacological treatments for COVID-19 in the Prepints section; dashboard of the Spanish MoMo report about mortality and new dashboard with graphical information for COVID-19 data in the Canary Islands by Grafcan-GOBCAN, in the Data Sources section; modeling of the SARS-CoV-2 disease map in the Viral mechanisms section; new pages "Code of Conduct" and "Contributing to this repository" created.
+
+> As the repository increases its size, we are moving into a Wiki format (soon here!).
 
 > Use the "Home" button to move up between sections and the ToC.
 
 # Table of contents #
 <ul>
-  <li><a href="#Clinical Trials">Clinical Trials</a></li>
+  <li><a href="#Clinical Trials and Pharmacological Treatments">Clinical Trials and Pharmacological Treatments</a></li>
   <li><a href="#Educational resources">Educational resources</a></li>
   <li><a href="#Genomics of SARS-CoV-2">Genomics of SARS-CoV-2</a></li>
   <li><a href="#Guidelines, Society's Clinical and Professional Statements">Guidelines, Society's Clinical and Professional Statements</a></li>
@@ -46,14 +48,16 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   <li><a href="#Viral mechanisms and Tropism">Viral mechanisms: infection, entry, and replication. Under construction</a></li>
   <li><a href="#Acknowledgements">Acknowledgements</a></li>
   <li><a href="#Contact us">Contact us</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/blob/master/CONTRIBUTING.md">Contributing to this repository</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/blob/master/CODE_OF_CONDUCT.md">Code of Conduct</a></li>
   <li><a href="#Update logs">Update logs</a></li>
   </ul>
 
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Clinical Trials"></a>
-## Clinical Trials ##
+<a name="Clinical Trials and Pharmacological Treatments"></a>
+## Clinical Trials and Pharmacological Treatments ##
 > Section to show on-going clinical trials to figth against COVID-19
 
 [U.S. National Library of Medicine, ClinicalTrials.gov, Clinical Trials ordered by treatment](https://clinicaltrials.gov/ct2/results?cond=COVID&term=&cntry=&state=&city=&dist=)
@@ -95,6 +99,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [European Union Clinical Trials Register, Clinical trials for COVID-19](https://www.clinicaltrialsregister.eu/ctr-search/search?query=covid-19)
 
 [WHO DRAFT landscape of COVID-19 candidate vaccines, now includes two Spanish pre-clinical trials (April 11)](https://www.who.int/blueprint/priority-diseases/key-action/Novel_Coronavirus_Landscape_nCoV_11April2020.PDF)
+
+[Pharmacologic Treatments for Coronavirus Disease 2019 (COVID-19). A review](Pharmacologic Treatments for Coronavirus Disease 2019 (COVID-19). A Review)
 
 <p align="right">
   <a href="#covid-19" title="Up">
@@ -425,6 +431,8 @@ Interim Recommendations for US Households with Suspected/Confirmed Coronavirus D
 
 [Solicitud urgente de Expresiones de Interés para la financiacin extraordinaria de proyectos de investigacin sobre el SARS-CoV-2 y la enfermedad COVID-19, Ministerio de Ciencia e Innovacin, España](https://www.isciii.es/QueHacemos/Financiacion/Paginas/SolicitudExpresionesInteresCoVid19.aspx#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=solicitud-urgente-de-expresiones-de-interes-para-la-financiacion-extraordinaria-de-proyectos-de-investigacion-sobre-el-sars-cov-2-y-la-enfermedad-covid19)
 
+[Fast Funding for COVID-19 Science](https://fastgrants.org/)
+
 [The Open COVID Pledge](https://opencovidpledge.org/)
 <p align="center">
     <a href="https://opencovidpledge.org/" title="See this resource">
@@ -474,6 +482,8 @@ Interim Recommendations for US Households with Suspected/Confirmed Coronavirus D
 [Nonmedical Masks in Public for Respiratory Pandemics: Droplet Retention by two-layer Textile Barrier Fully Protects Germ-free Mice from Bacteria in Droplets](https://www.biorxiv.org/content/10.1101/2020.04.06.028688v1)
 
 [Physical interventions to interrupt or reduce the spread of respiratory viruses. Part 1 - Face masks, eye protection and person distancing: systematic review and meta-analysis](https://www.medrxiv.org/content/10.1101/2020.03.30.20047217v2)
+
+[Face Masks Against COVID-19: An Evidence Review](https://www.preprints.org/manuscript/202004.0203/v1)
 
 <p align="right">
   <a href="#covid-19" title="Up">
@@ -742,6 +752,8 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
 
 [Rapid Molecular Detection of SARS-CoV-2 (COVID-19) Virus RNA Using Colorimetric LAMP](https://www.medrxiv.org/content/10.1101/2020.02.26.20028373v1)
 
+[Analysis of factors associated early diagnosis in coronavirus disease 2019 (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.04.09.20059352v1)
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
@@ -752,7 +764,7 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Sciencific Data and Resources"></a>
-## Sciencific Data and Resources (Pre-prints & Peer-Reviewed Papers) ##
+## Sciencific Data and Resources ##
 [2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins CSSE](https://github.com/CSSEGISandData/COVID-19)
 <p align="center">
   <a href="https://github.com/CSSEGISandData/COVID-19" title="See this resource">
@@ -803,6 +815,10 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
       <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/EMBL-EBI-COVID19.png" width="30%"/>
     </a> 
 </p>
+
+[Coronavirus Structural Task Force](https://github.com/thorn-lab/coronavirus_structural_task_force)
+
+[SWISSMODEL homology models](http://www.rcsb.org/news?year=2020&article=5e3c4bcba5007a04a313edcc)
 
 [Nanopore (ONT) Novel Coronavirus information(COVID-19)](https://nanoporetech.com/about-us/news/novel-coronavirus-covid-19-information-and-updates)
 <p align="center">
@@ -1001,6 +1017,13 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
     </a> 
 </p>
 
+[Dashboard del Sistema para la Vigilancia de la mortalidad diaria por todas las causas en España (Informe MoMo)](https://momo.isciii.es/public/momo/dashboard/momo_dashboard.html)
+<p align="center">
+    <a target="_blank" href="https://momo.isciii.es/public/momo/dashboard/momo_dashboard.html" title="See this resource">
+      <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/MoMo-dashboard.png" width="30%"/>
+    </a> 
+</p>
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
@@ -1030,8 +1053,9 @@ Autonomous Regions and Cities in Spain:
 </li>
 
 <li>
-<a href="https://www.gobiernodecanarias.org/sanidad/scs/covid19" title="See this resource">Portal del GOBCAN con el seguimiento de la pandemia por SARS-Cov-2</a>
-<a href="https://www3.gobiernodecanarias.org/sanidad/scs/content/dcb400c5-6504-11ea-9a8e-719d4b52bf6c/InformeCasosCOVID-19.pdf" title="See this resource">Canarias. Informes epidemiológicos de Salud Pública de la Consejería de Sanidad del Gobierno Autónomo de Canarias</a>
+  <a href="https://www.gobiernodecanarias.org/sanidad/scs/covid19" title="See this resource">Portal del GOBCAN con el seguimiento de la pandemia por SARS-Cov-2</a>
+  <a href="https://www3.gobiernodecanarias.org/sanidad/scs/content/dcb400c5-6504-11ea-9a8e-719d4b52bf6c/InformeCasosCOVID-19.pdf" title="See this resource">Canarias. Informes epidemiológicos de Salud Pública de la Consejería de Sanidad del Gobierno Autónomo de Canarias</a>
+  <a href="https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/156eddd4d6fa4ff1987468d1fd70efb6" >Dashboard with graphical information on COVID-19 incidence in the Canary Islands, by Grafcan-GOBCAN</a>
 </li>
 
 <li>
@@ -1177,6 +1201,13 @@ Autonomous Regions and Cities in Spain:
 
 [Immunoglobulin fragment F(ab')2 against RBD potently neutralizes SARS-CoV-2 in vitro](https://www.biorxiv.org/content/10.1101/2020.04.07.029884v1)
 
+[Mechanistic modeling of the SARS-CoV-2 disease map](https://www.biorxiv.org/content/10.1101/2020.04.12.025577v1)
+<p align="center">
+    <a href="http://hipathia.babelomics.org/covid19/" title="See this resource">
+      <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/CoV-Hipathia.png" width="30%"/>
+    </a> 
+</p>
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
@@ -1199,6 +1230,7 @@ Autonomous Regions and Cities in Spain:
   <li>Marcos Colebrook Santamar&iacute;a (ULL) <a href="https://twitter.com/MColebrook" title="Follow to @MColebrook on Twitter">@MColebrook</a></li>
   <li>Mar&iacute;a López P&eacute;rez (FIMERALL-SEGAI, ULL)</li>
   <li>Carlos Flores Infante (FIISC, ITER) <a href="https://twitter.com/LabCflores" title="Follow to @LabCflores on Twitter">@LabCflores</a></li>
+  <li>Contributing PR to this repository, <a href="https://github.com/miguelcorrea" title="Follow to Miguel Correa on GitHub">Miguel Correa (@evocellnet, EMBL-EBI)</a></li>
 </ul>
 
 <p align="right">
@@ -1212,7 +1244,7 @@ Autonomous Regions and Cities in Spain:
 
 <a name="Contact us"></a>
 ## Contact us ##
-> Want to contact us? Please, send me a Direct Message on Twitter (see below).
+> Want to contact us? We highly encourage people to contribute to this COVID-19 repository (and acknowledged in the section above). Please, send me a Direct Message on Twitter (see below).
 
  <p align="left">
   <a href="https://www.iter.es/areas/area-genomica/" title="Contact us at the Genomics Division of the Institute of Technology and Renewable Energy (ITER), Tenerife, Canary Islands, Spain">
@@ -1220,13 +1252,15 @@ Autonomous Regions and Cities in Spain:
   </a>
 </p>
 
-Last update: 21:33 GMT - April 13, 2020     |     By JMLS <a href="https://twitter.com/resocios" title="Follow to @resocios on Twitter" >@resocios <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/Twitter_Social_Icon_Circle_Color.png" width="32px" /></a>
+Last update: 13:59 GMT - April 14, 2020     |     By JMLS <a href="https://twitter.com/resocios" title="Follow to @resocios on Twitter" >@resocios <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/Twitter_Social_Icon_Circle_Color.png" width="32px" /></a>
 
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Update logs"></a>
 ## Update logs ##
+
+> April 13, 2020 updates: few new articles in Scientific Literature (Pre-prints & Peer-Reviewed Papers) section and MIDAS COVID-19 repository in Data Sources section. As the repository increases its size, we are moving into a Wiki format (soon here!). Pull request by Miguel Correa added to the main branch of this repository.
 
 > April 12, 2020 updates: new articles regarding COVID-19 detection, a comprehensive draft list of clinical trials by country from WHO (update April 11), dermatological effects of COVID-19, a new report from University of Göttingen, and many more.
 
