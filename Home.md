@@ -19,7 +19,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-> April 14, 2020 updates: more on False Negatives in qPCR, impact of face mask against COVID-19, JAMA review of pharmacological treatments for COVID-19 in the Prepints section; dashboard of the Spanish MoMo report about mortality and new dashboard with graphical information for COVID-19 data in the Canary Islands by Grafcan-GOBCAN, in the Data Sources section; modeling of the SARS-CoV-2 disease map in the Viral mechanisms section; new pages "Code of Conduct" and "Contributing to this repository" created.
+> April 16, 2020 updates: several entries in the Scientific Literature (Preprints & Published); and two new items in data sources.
 
 > As the repository increases its size, we are moving into a Wiki format (soon here!).
 
@@ -143,6 +143,12 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [International AIDS Society COVID-19 and HIV: Webinar series: "COVID-19 and HIV: What you need to know"](https://www.iasociety.org/HIV-Programmes/Cross-cutting-issues/COVID-19-and-HIV-Webinars)
 
 [Infectious Disease Modelling: Beyond the Basic SIR Model](https://towardsdatascience.com/infectious-disease-modelling-beyond-the-basic-sir-model-216369c584c4)
+
+[COVID19: Top 7 online interactive simulations, curated](https://towardsdatascience.com/covid19-top-7-online-interactive-simulations-curated-fa4282889875)
+
+[Los virus más infecciosos del último siglo, en imágenes, diario El País, España](https://elpais.com/elpais/2020/04/14/album/1586870301_739813.html)
+
+[The woman who discovered the first coronavirus](https://www.bbc.com/news/uk-scotland-52278716)
 
 <p align="right">
   <a href="#covid-19" title="Up">
@@ -395,6 +401,11 @@ Interim Recommendations for US Households with Suspected/Confirmed Coronavirus D
 
 [COVID-19: immunopathology and its implications for therapy](https://www.nature.com/articles/s41577-020-0308-3)
 
+[Immunological assays for SARS-CoV-2: an analysis of available commercial tests to measure antigen and antibodies](https://www.medrxiv.org/content/10.1101/2020.04.10.20061150v1)
+
+[Diagnostic Testing for Severe Acute Respiratory Syndrome–Related Coronavirus-2: A Narrative Review](https://annals.org/aim/fullarticle/2764737/diagnostic-testing-severe-acute-respiratory-syndrome-related-coronavirus-2-narrative)
+
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
@@ -485,6 +496,12 @@ Interim Recommendations for US Households with Suspected/Confirmed Coronavirus D
 
 [Face Masks Against COVID-19: An Evidence Review](https://www.preprints.org/manuscript/202004.0203/v1)
 
+[Assessment of N95 respirator decontamination and re-use for SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.04.11.20062018v1)
+
+[Effect of various decontamination procedures on disposable N95 mask integrity and SARS-CoV-2 infectivity](https://www.medrxiv.org/content/10.1101/2020.04.11.20062331v1)
+
+[Publicada la Especificación UNE para facilitar la fabricación de mascarillas higiénicas reutilizables](https://www.une.org/la-asociacion/sala-de-informacion-une/noticias/especificacion-une-mascarillas)     |     [Descarga directa de PDF](https://www.mincotur.gob.es/es-es/COVID-19/GuiaFabricacionEPIs/Especificacion%20UNE%20Mascarillas%20higienicas%20reutilizables/Especificacion_UNE_0065_mascarillas_higienicas_reutilizables.pdf)
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
@@ -506,6 +523,12 @@ Interim Recommendations for US Households with Suspected/Confirmed Coronavirus D
       <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/medRxiv-bioRxiv.png" width="40%"/>
     </a> 
 </p>
+
+[NEJM Jornal Watch](https://www.jwatch.org/covid-19)
+
+[Coronavirus: Research, Commentary, and News | Science | AAAS](https://www.sciencemag.org/collections/coronavirus)
+
+[COVID-19 Preprints](https://covid19preprints.app/)
 
 [REACTing research & action targeting emerging infectious diseases web portal. Selection of the most relevant articles published on COVID-19 on a bi-weekly basis. France](https://reacting.inserm.fr/literature-review/)
 
@@ -647,6 +670,25 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
 
 [Structural Basis for the Inhibition of the RNA-Dependent RNA Polymerase from SARS-CoV-2 by Remdesivir](https://www.biorxiv.org/content/10.1101/2020.04.08.032763v2)
 
+[Universal Screening for SARS-CoV-2 at Delivery Could Identify Many Asymptomatic Women](https://www.nejm.org/doi/full/10.1056/NEJMc2009316)
+
+[Stability of the COVID-19 virus under wet, dry and acidic conditions](https://www.medrxiv.org/content/10.1101/2020.04.09.20058875v1)
+
+[Aerosol and surface distribution of severe acute respiratory syndrome coronavirus 2 in hospital wards, Wuhan, China, 2020](https://doi.org/10.3201/eid2607.200885)
+
+[Spread of SARS-CoV-2 in the Icelandic Population](https://www.nejm.org/doi/full/10.1056/NEJMoa2006100)
+
+[Substantial undocumented infection facilitates the rapid dissemination of novel coronavirus (SARS-CoV2)](https://science.sciencemag.org/content/early/2020/03/24/science.abb3221)
+
+[Rates of Co-infection Between SARS-CoV-2 and Other Respiratory Pathogens](https://jamanetwork.com/journals/jama/fullarticle/2764787)
+
+[Exploring possible mechanisms for COVID‐19 induced thrombocytopenia: Unanswered Questions](https://onlinelibrary.wiley.com/doi/abs/10.1111/jth.14832)
+
+[Structure of the RNA-dependent RNA polymerase from COVID-19 virus](https://science.sciencemag.org/content/early/2020/04/09/science.abb7498)
+
+[Temporal dynamics in viral shedding and transmissibility of COVID-19](https://www.nature.com/articles/s41591-020-0869-5)
+
+
 <!--
 []()
 []()
@@ -690,6 +732,10 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
 [Flattening the curve before it flattens us: hospital critical care capacity limits and mortality from novel coronavirus (SARS-CoV2) cases in US counties - 3 and 6 week projections from April 2, 2020](https://behcolumbia.files.wordpress.com/2020/04/flattening-the-curve-before-it-flattens-us-20200405b.pdf)
 
 [Sustainable social distancing through facemask use and testing during the Covid-19 pandemic](https://www.medrxiv.org/content/10.1101/2020.04.01.20049981v1)
+
+[Swiss Medical Weekly - Potential impact of seasonal forcing on a SARS-CoV-2 pandemic](https://doi.org/10.4414/smw.2020.20224)
+
+[Projecting the transmission dynamics of SARS-CoV-2 through the postpandemic period](https://science.sciencemag.org/content/early/2020/04/14/science.abb5793)
 
 <p align="right">
   <a href="#covid-19" title="Up">
@@ -753,6 +799,15 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
 [Rapid Molecular Detection of SARS-CoV-2 (COVID-19) Virus RNA Using Colorimetric LAMP](https://www.medrxiv.org/content/10.1101/2020.02.26.20028373v1)
 
 [Analysis of factors associated early diagnosis in coronavirus disease 2019 (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.04.09.20059352v1)
+
+[COVID-19 Protocolo - Grupo de investigación Neuronal Ubiquitin Pathways - UPV/EHU](https://www.ehu.eus/es/web/umayor/covid-19-protocol)
+
+[A protocol for massively parallel diagnosis and genome sequencing of SARS-CoV-](https://www.protocols.io/view/a-protocol-for-massively-parallel-diagnosis-and-ge-betrjem6)
+
+[A simple colorimetric molecular detection of novel coronavirus (COVID-19), an essential diagnostic tool for pandemic screening](https://www.medrxiv.org/content/10.1101/2020.04.10.20060293v1)
+
+[Rapid diagnosis of SARS-CoV-2 infection by detecting IgG and IgM antibodies with an immunochromatographic device: a prospective single-center study](https://www.medrxiv.org/content/10.1101/2020.04.11.20062158v1)
+
 
 <p align="right">
   <a href="#covid-19" title="Up">
@@ -1024,6 +1079,14 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
     </a> 
 </p>
 
+[WHO updates COVID-19 dashboard with better data visualization](https://covid19.who.int/)
+
+[Databriks data collection](https://databricks.com/blog/2020/04/14/covid-19-datasets-now-available-on-databricks.html)
+
+[Datadista data on COVID-19](https://github.com/datadista/datasets/blob/master/COVID%2019/readme.md)
+
+[CIVIO datos Pruebas PCR para detectar casos de coronavirus. Actualización diaria con el número (total y relativo) de PCR realizadas por comunidades autónomas para diagnosticar casos de covid-19](https://datos.civio.es/dataset/pcr-coronavirus-covid19-espana-comunidades-autonomas/)
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
@@ -1171,6 +1234,18 @@ Autonomous Regions and Cities in Spain:
 
 [Broad Institute viral-related pipelines. Several available repositories with scripts and tools for the analysis of viral NGS data](https://github.com/broadinstitute?q=vir&type=&language=)
 
+[CoV Genome Tracker: tracing genomic footprints of Covid-19 pandemic](https://www.biorxiv.org/content/10.1101/2020.04.10.036343v1)
+<p align="center">
+    <a href="https://www.biorxiv.org/content/10.1101/2020.04.10.036343v1" title="See this resource">
+      <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/CoV-Genome-Tracker.png" width="30%"/>
+    </a> 
+</p>
+
+[The global population of SARS-CoV-2 is composed of six major subtypes](https://www.biorxiv.org/content/10.1101/2020.04.14.040782v1)
+
+[A High-Coverage SARS-CoV-2 Genome Sequence Acquired by Target Capture Sequencing](https://www.medrxiv.org/content/10.1101/2020.04.11.20061507v1)
+
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
@@ -1207,6 +1282,8 @@ Autonomous Regions and Cities in Spain:
       <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/CoV-Hipathia.png" width="30%"/>
     </a> 
 </p>
+
+[ACE2 and TMPRSS2 variants and expression as candidates to sex and country differences in COVID-19 severity in Italy](https://www.medrxiv.org/content/10.1101/2020.03.30.20047878v2)
 
 <p align="right">
   <a href="#covid-19" title="Up">
@@ -1252,13 +1329,17 @@ Autonomous Regions and Cities in Spain:
   </a>
 </p>
 
-Last update: 13:59 GMT - April 14, 2020     |     By JMLS <a href="https://twitter.com/resocios" title="Follow to @resocios on Twitter" >@resocios <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/Twitter_Social_Icon_Circle_Color.png" width="32px" /></a>
+Last update: 22:48 GMT - April 15, 2020     |     By JMLS <a href="https://twitter.com/resocios" title="Follow to @resocios on Twitter" >@resocios <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/Twitter_Social_Icon_Circle_Color.png" width="32px" /></a>
 
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Update logs"></a>
 ## Update logs ##
+
+> April 15, 2020 updates: added Databricks data collection; new CoV Genome Tracker; COVID-19 in Icelandic population; new records in the Education section; new articles about use and disinfection or repirators; more on virus mechanisms; new papers on COVID-19 detection techniques.
+
+> April 14, 2020 updates: more on False Negatives in qPCR, impact of face mask against COVID-19, JAMA review of pharmacological treatments for COVID-19 in the Prepints section; added some Journals Watch pages; dashboard of the Spanish MoMo report about mortality, new dashboard for WHO, and new dashboard with graphical information for COVID-19 data in the Canary Islands by Grafcan-GOBCAN, in the Data Sources section; modeling of the SARS-CoV-2 disease map in the Viral mechanisms section; many new inputs in different sections (>20); new pages "Code of Conduct" and "Contributing to this repository" created.
 
 > April 13, 2020 updates: few new articles in Scientific Literature (Pre-prints & Peer-Reviewed Papers) section and MIDAS COVID-19 repository in Data Sources section. As the repository increases its size, we are moving into a Wiki format (soon here!). Pull request by Miguel Correa added to the main branch of this repository.
 
