@@ -29,6 +29,4 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   </a>
 </p>
 
-Last update: 22:48 GMT - April 15, 2020     |     By JMLS <a href="https://twitter.com/resocios" title="Follow to @resocios on Twitter" >@resocios <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/Twitter_Social_Icon_Circle_Color.png" width="32px" /></a>
-
 
