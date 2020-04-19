@@ -20,7 +20,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Sequencing, Sequences and Bioinformatics"></a>
-## Sequencing, Sequences and Bioinformatics ##
+## Sequences ##
 > Under construction. Soon here!
 
 [NCBI GenBank SARS-CoV-2 (Severe acute respiratory syndrome coronavirus 2) Sequences](https://www.ncbi.nlm.nih.gov/genbank/sars-cov-2-seqs/)
