@@ -1,1 +1,62 @@
-.
+<!-- ------------------ HEADER ------------------ -->
+<!-- Developed and maintained by Jos&eacute; Miguel Lorenzo Salazar
+<!-- Researcher on Human Genetics working at the Genomics Division
+<!-- of the Institute of Technology an Renewable Energy (ITER)
+<!-- Tenerife, Canary Islands, SPAIN
+<!-- See the "Contact us" section to collaborate with us to growth
+<!-- this repository. ;=)
+
+<!-- ------------------ SECTION ------------------ -->
+<p align="left">
+  <a href="https://www.iter.es" title="Instituto Tecnológico y de Energ&iacute;as Renovables (ITER) / Institute of Technology and Renewable Energy (ITER)">
+    <img src="https://www.iter.es/wp-content/uploads/2016/05/logo.png" width="30%" />
+  </a>
+</p>
+
+# COVID-19
+A public repository of scientific and media resources of SARS-CoV-2 related COVID-19 maintained by ITER.
+
+<hr>
+<!-- ------------------ SECTION ------------------ -->
+
+<a name="Media sources"></a>
+## Media sources
+> Selected media articles because of their informative content.
+> The opinions expressed in there do not reflect ITER institutional position.
+
+[Financial Times](https://www.ft.com/coronavirus-latest) 
+
+[Example of a device using UV-C for decontamination](https://www.tmghealthtech.com/rds-32) 
+
+[Example of a Rapid Bio Decontamination Service, from Bioquell](https://www.bioquell.com/life-sciences/systems-and-services/decontamination/?lang=en-uk) 
+
+[How did Spain get its coronavirus response so wrong?](https://www.theguardian.com/world/2020/mar/26/spain-coronavirus-response-analysis)
+
+[Mount Sinai to Begin the Transfer of COVID-19 Antibodies into Critically Ill Patients](https://inside.mountsinai.org/blog/mount-sinai-to-begin-the-transfer-of-covid-19-antibodies-into-critically-ill-patients/)
+
+[Los sesgos que engañan al cerebro durante la pandemia, El País](https://elpais.com/ciencia/2020-03-26/los-sesgos-que-enganan-al-cerebro-durante-la-pandemia.html) 
+
+[The Ibuprofen Debate Reveals the Danger of Covid-19 Rumors](https://www.wired.com/story/the-ibuprofen-debate-reveals-the-danger-of-covid-19-rumors/) 
+
+[Rockefeller-Led Team Launches Initiative to Study COVID-19 Genetic Vulnerability (GenomeWeb)](https://www.genomeweb.com/infectious-disease/rockefeller-led-team-launches-initiative-study-covid-19-genetic-vulnerability)
+
+[El Cabildo de Tenerife aporta una máquina de análisis de COVID-19](http://www.diariodetenerife.info/el-cabildo-de-tenerife-aporta-una-maquina-de-analisis-de-covid-19-que-hace-50-pruebas-por-hora/)
+
+[Investigadores del ITER y de La Candelaria aceleran el método de diagnóstico del Covid-19](http://www.diariodetenerife.info/investigadores-del-iter-y-de-la-candelaria-aceleran-el-metodo-de-diagnostico-del-covid-19/)
+
+[COVID-19: Why we should all wear masks — There is new scientific rationale](https://medium.com/@Cancerwarrior/covid-19-why-we-should-all-wear-masks-there-is-new-scientific-rationale-280e08ceee71)
+
+[Over 24,000 coronavirus research papers are now available in one place](https://www.technologyreview.com/s/615367/coronavirus-24000-research-papers-available-open-data/)
+
+[How sewage could reveal true scale of coronavirus outbreak](https://www.nature.com/articles/d41586-020-00973-x)
+
+[Why It’s So Freaking Hard To Make A Good COVID-19 Model](https://fivethirtyeight.com/features/why-its-so-freaking-hard-to-make-a-good-covid-19-model/)
+
+[NYT, Bad News Wrapped in Protein: Inside the Coronavirus Genome](https://www.nytimes.com/interactive/2020/04/03/science/coronavirus-genome-bad-news-wrapped-in-protein.html)
+
+<p align="right">
+  <a href="#covid-19" title="Up">
+    <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
+  </a>
+</p>
+
