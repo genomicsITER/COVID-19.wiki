@@ -20,7 +20,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Sequencing, Sequences and Bioinformatics"></a>
-## Sequencing, Sequences and Bioinformatics ##
+## Sequencing ##
 > Under construction. Soon here!
 
 [COVID-19 ARTIC v3 Illumina library construction and sequencing protocol](https://www.protocols.io/view/covid-19-artic-v3-illumina-library-construction-an-beuzjex6)
