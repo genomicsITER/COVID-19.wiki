@@ -27,30 +27,32 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 # Table of contents #
 <ul>
-  <li><a href="#Clinical Trials and Pharmacological Treatments">Clinical Trials and Pharmacological Treatments</a></li>
-  <li><a href="#Educational resources">Educational resources</a></li>
-  <li><a href="#Genomics of SARS-CoV-2">Genomics of SARS-CoV-2</a></li>
-  <li><a href="#Guidelines, Society's Clinical and Professional Statements">Guidelines, Society's Clinical and Professional Statements</a></li>
-  <li><a href="#Media sources">Media sources</a></li>
-  <li><a href="#Protocols">Protocols</a></li>
-  <li><a href="#Rapid Tests">Rapid Tests</a></li>
-  <li><a href="#Research Coalitions and Funding Calls">Research Coalitions and Funding Calls</a></li>
-  <li><a href="#Respirators, masks, and other Personal Protective Equipments (PPE)">Respirators, masks, and other Personal Protective Equipments (PPE)</a></li>
-  <li><a href="#Scientific Communications and Literature (Pre-prints & Peer-Reviewed Papers)" >Scientific Communications and Literature (Pre-prints & Peer-Reviewed Papers)</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Bioinformatics-Pipelines">Bioinformatic Pipelines</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Clinical-Trials">Clinical Trials and Pharmacological Treatments</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Educational-resources">Educational resources</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Genomics-of-SARS-CoV-2">Genomics of SARS-CoV-2</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Guidelines,-Society's-Clinical-and-Professional-Statements">Guidelines, Society's Clinical and Professional Statements</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Media-sources">Media sources</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Protocols">Protocols</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Rapid-Tests">Rapid Tests</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Research-Coalitions-and-Funding-Calls">Research Coalitions and Funding Calls</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Respirators,-masks,-and-other-Personal-Protective-Equipments-(PPE)">Respirators, masks, and other Personal Protective Equipments (PPE)</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Scientific-Communications-and-Literature-(Pre-prints-&-Peer-Reviewed-Papers)" >Scientific Communications and Literature (Pre-prints & Peer-Reviewed Papers)</a></li>
   <ul>
-    <li><a href="#Maths and Epidemiological Models">Maths and Epidemiological Models </a></li>
-    <li><a href="#PCR related articles">PCR related articles</a></li>
+    <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Maths-and-Epidemiological-Models">Maths and Epidemiological Models </a></li>
+    <li><a href="https://github.com/genomicsITER/COVID-19/wiki/PCR-and-related-articles">PCR and related articles</a></li>
   </ul>
-  <li><a href="#Sciencific Data and Resources" >Sciencific Data and Resources</a></li>
-  <ul><li><a href="#Autonomous Regions and Cities in Spain" >Autonomous Regions and Cities in Spain</a></li></ul>
-  <li><a href="#Sequencing, Sequences and Bioinformatics">Sequencing, Sequences and Bioinformatics</a></li>
-  <li><a href="#Shiny and R related dashboards and packages">Shiny and R related dashboards and packages. Under construction</a></li>  
-  <li><a href="#Viral mechanisms and Tropism">Viral mechanisms: infection, entry, and replication. Under construction</a></li>
-  <li><a href="#Acknowledgements">Acknowledgements</a></li>
-  <li><a href="#Contact us">Contact us</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources" >Sciencific Data and Resources</a></li>
+  <ul><li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources#Autonomous Regions and Cities in Spain" >Autonomous Regions and Cities in Spain</a></li></ul>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sequences">Sequences</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sequencing">Sequencing</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Shiny-and-R-related-dashboards-and-packages">Shiny and R related dashboards and packages. Under construction</a></li>  
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Viral-mechanisms:-infection,-entry,-and-replication">Viral mechanisms: infection, entry, and replication. Under construction</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Acknowledgements">Acknowledgements</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Contact-us">Contact us</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/blob/master/CONTRIBUTING.md">Contributing to this repository</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/blob/master/CODE_OF_CONDUCT.md">Code of Conduct</a></li>
-  <li><a href="#Update logs">Update logs</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Update-logs">Update logs</a></li>
   </ul>
 
 <hr>
