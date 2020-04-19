@@ -19,9 +19,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-<hr>
-<!-- ------------------ SUBSECTION ------------------ -->
-
 <a name="PCR related articles"></a>
 ## PCR related articles and other detection techniques
 
