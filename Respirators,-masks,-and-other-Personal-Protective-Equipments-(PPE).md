@@ -1,1 +1,69 @@
-.
+<!-- ------------------ HEADER ------------------ -->
+<!-- Developed and maintained by Jos&eacute; Miguel Lorenzo Salazar
+<!-- Researcher on Human Genetics working at the Genomics Division
+<!-- of the Institute of Technology an Renewable Energy (ITER)
+<!-- Tenerife, Canary Islands, SPAIN
+<!-- See the "Contact us" section to collaborate with us to growth
+<!-- this repository. ;=)
+
+<!-- ------------------ SECTION ------------------ -->
+<p align="left">
+  <a href="https://www.iter.es" title="Instituto Tecnológico y de Energ&iacute;as Renovables (ITER) / Institute of Technology and Renewable Energy (ITER)">
+    <img src="https://www.iter.es/wp-content/uploads/2016/05/logo.png" width="30%" />
+  </a>
+</p>
+
+# COVID-19
+A public repository of scientific and media resources of SARS-CoV-2 related COVID-19 maintained by ITER.
+
+<hr>
+<!-- ------------------ SECTION ------------------ -->
+
+<a name="Respirators, masks, and other Personal Protective Equipments (PPE)"></a>
+## Respirators, masks, and other Personal Protective Equipments (PPE)
+> A selection of websites to understand what a respirator or a mask is, and what are the differences between the different personal protective equipments.
+
+[N95 Respirators and Surgical Masks (Face Masks)](https://www.fda.gov/medical-devices/personal-protective-equipment-infection-control/n95-respirators-and-surgical-masks-face-masks)
+
+[Comparison of nanoparticle filtration performance of NIOSH-approved and CE-marked particulate filtering facepiece respirators](https://www.ncbi.nlm.nih.gov/pubmed/19261695)
+
+[Comparison of FFP2, KN95, and N95 and Other Filtering Facepiece Respirator Classes](https://multimedia.3m.com/mws/media/1791500O/comparison-ffp2-kn95-n95-filtering-facepiece-respirator-classes-tb.pdf) 
+
+[Ventilators are in high demand for Covid-19 patients. How do they work?](https://www.statnews.com/2020/03/30/covid-19-ventilators-how-they-work/)
+
+[Guías para la fabricación de mascarillas y ropa de protección, Ministerio de Sanidad](https://www.mincotur.gob.es/es-es/COVID-19/Paginas/guias-para-fabricacion-de-mascarillas-y-ropa-de-proteccion.aspx)
+
+[Clarificación de los diferentes tipos de mascarillas, Ministerio de Sanidad](https://www.redaccionmedica.com/contenido/images/1_clarificacion_diferentes_tipos_mascarillas.pdf)
+
+[Marcado CE de las mascarillas, Ministerio de Industrial, Comercio y Turismo](https://www.mincotur.gob.es/es-es/COVID-19/GuiaFabricacionEPIs/2_mascarillas_tipo_EPI_como_legalizarlas_v2.0.pdf)
+
+[Widespread use of face masks in public may slow the spread of SARS CoV-2: an ecological study](https://www.medrxiv.org/content/10.1101/2020.03.31.20048652v1)
+
+[Face mask use in the general population and optimal resource allocation during the COVID-19 pandemic](https://www.medrxiv.org/content/10.1101/2020.04.04.20052696v1)
+
+[Efficacy of face mask in preventing respiratory virus transmission: a systematic review and meta-analysis](https://www.medrxiv.org/content/10.1101/2020.04.03.20051649v1)
+
+[Can N95 respirators be reused after disinfection? And for how many times?](https://www.medrxiv.org/content/10.1101/2020.04.01.20050443v1)
+
+[N95 Mask Decontamination using Standard Hospital Sterilization Technologies](https://www.medrxiv.org/content/10.1101/2020.04.05.20049346v1)
+
+[UV light dosage distribution over irregular respirator surfaces. Methods and implications for safety](https://www.medrxiv.org/content/10.1101/2020.04.07.20057224v1)
+
+[Nonmedical Masks in Public for Respiratory Pandemics: Droplet Retention by two-layer Textile Barrier Fully Protects Germ-free Mice from Bacteria in Droplets](https://www.biorxiv.org/content/10.1101/2020.04.06.028688v1)
+
+[Physical interventions to interrupt or reduce the spread of respiratory viruses. Part 1 - Face masks, eye protection and person distancing: systematic review and meta-analysis](https://www.medrxiv.org/content/10.1101/2020.03.30.20047217v2)
+
+[Face Masks Against COVID-19: An Evidence Review](https://www.preprints.org/manuscript/202004.0203/v1)
+
+[Assessment of N95 respirator decontamination and re-use for SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.04.11.20062018v1)
+
+[Effect of various decontamination procedures on disposable N95 mask integrity and SARS-CoV-2 infectivity](https://www.medrxiv.org/content/10.1101/2020.04.11.20062331v1)
+
+[Publicada la Especificación UNE para facilitar la fabricación de mascarillas higiénicas reutilizables](https://www.une.org/la-asociacion/sala-de-informacion-une/noticias/especificacion-une-mascarillas)     |     [Descarga directa de PDF](https://www.mincotur.gob.es/es-es/COVID-19/GuiaFabricacionEPIs/Especificacion%20UNE%20Mascarillas%20higienicas%20reutilizables/Especificacion_UNE_0065_mascarillas_higienicas_reutilizables.pdf)
+
+<p align="right">
+  <a href="#covid-19" title="Up">
+    <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
+  </a>
+</p>
+
