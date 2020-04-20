@@ -83,6 +83,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Rapid direct nucleic acid amplification test without RNA extraction for SARS-CoV-2 using a portable PCR thermocycler](https://www.biorxiv.org/content/10.1101/2020.04.17.042366v1)
 
+[Comparison of SARS-CoV2 N gene real-time RT-PCR targets and commercially available mastermixes](https://www.biorxiv.org/content/10.1101/2020.04.17.047118v1)
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
