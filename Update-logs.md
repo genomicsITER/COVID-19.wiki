@@ -22,6 +22,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <a name="Update logs"></a>
 ## Update logs ##
 
+> April 19, 2020 updates: 67 new selected preprints and published papers in the Viral mechanisms section courtesy of Prof. A. Valenzuela (ULL).
+
+> April 17-18, 2020 updates: new wiki structure in progress.
+
 > April 16, 2020 updates: several entries in the Scientific Literature (Preprints & Published); and two new items in data sources.
 
 > April 15, 2020 updates: added Databricks data collection; new CoV Genome Tracker; COVID-19 in Icelandic population; new records in the Education section; new articles about use and disinfection or repirators; more on virus mechanisms; new papers on COVID-19 detection techniques.
