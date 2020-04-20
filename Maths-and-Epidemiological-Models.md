@@ -48,6 +48,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Projecting the transmission dynamics of SARS-CoV-2 through the postpandemic period](https://science.sciencemag.org/content/early/2020/04/14/science.abb5793)
 
+[An SEIR Model for Assessment of Current COVID-19 Pandemic Situation in the UK](https://www.medrxiv.org/content/10.1101/2020.04.12.20062588v1)
+
+[Estimating the impact of mobility patterns on COVID-19 infection rates in 11 European countries](https://www.medrxiv.org/content/10.1101/2020.04.13.20063644v1)
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
