@@ -81,6 +81,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Rapid diagnosis of SARS-CoV-2 infection by detecting IgG and IgM antibodies with an immunochromatographic device: a prospective single-center study](https://www.medrxiv.org/content/10.1101/2020.04.11.20062158v1)
 
+[Rapid direct nucleic acid amplification test without RNA extraction for SARS-CoV-2 using a portable PCR thermocycler](https://www.biorxiv.org/content/10.1101/2020.04.17.042366v1)
 
 <p align="right">
   <a href="#covid-19" title="Up">
