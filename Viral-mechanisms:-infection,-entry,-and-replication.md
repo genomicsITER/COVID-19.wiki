@@ -44,6 +44,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Analysis the susceptibility of lung cancer patients to SARS-CoV-2 infection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3558022)
 
+[Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus](https://www.nature.com/articles/nature02145)
+
 [Angiotensin‐converting enzyme 2 (ACE2) as a SARS‐CoV‐2 receptor: molecular mechanisms and potential therapeutic target](https://link.springer.com/article/10.1007/s00134-020-05985-9)
 
 [Angiotensin Converting Enzyme 2: SARS-CoV-2 Receptor and Regulator of the Renin-Angiotensin System](https://www.ahajournals.org/doi/10.1161/CIRCRESAHA.120.317015)
@@ -83,6 +85,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Evolutionary stasis of viruses?](https://www.nature.com/articles/s41579-019-0168-7)
 
 [Reply to ‘Evolutionary stasis of viruses?’](https://www.nature.com/articles/s41579-019-0169-6)
+
+[Estimating SARS-CoV-2 seroprevalence and epidemiological parameters with uncertainty from serological surveys](https://www.medrxiv.org/content/10.1101/2020.04.15.20067066v1)
+
+[Evaluation of antibody testing for SARS-Cov-2 using ELISA and lateral flow immunoassays](https://www.medrxiv.org/content/10.1101/2020.04.15.20066407v1)
 
 [Expression of SARS-CoV-2 receptor ACE2 and the spike protein processing enzymes in developing human embryos](https://arxiv.org/abs/2004.04935)
 
