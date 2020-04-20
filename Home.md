@@ -19,7 +19,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-> April 16, 2020 updates: several entries in the Scientific Literature (Preprints & Published); and two new items in data sources.
+> April 20, 2020 updates: an alternative Illumina protocol for SARS sequencing (for Ct up to 38) in the Sequences & Sequencing section.
+
 
 > As the repository increases its size, we are moving into a Wiki format (soon here!).
 
