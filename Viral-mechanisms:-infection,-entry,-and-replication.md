@@ -23,14 +23,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 ## Viral mechanisms and Tropism: infection, entry, and replication ##
 > Section to describe the different mechanisms and tropism that the virus displays. Under construction...
 
-[Immunoglobulin fragment F(ab')2 against RBD potently neutralizes SARS-CoV-2 in vitro](https://www.biorxiv.org/content/10.1101/2020.04.07.029884v1)
-
-[Mechanistic modeling of the SARS-CoV-2 disease map](https://www.biorxiv.org/content/10.1101/2020.04.12.025577v1)
-<p align="center">
-    <a href="http://hipathia.babelomics.org/covid19/" title="See this resource">
-      <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/CoV-Hipathia.png" width="30%"/>
-    </a> 
-</p>
+[A single-cell atlas of the peripheral immune response to severe COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.17.20069930v1)
 
 [ACE2 and TMPRSS2 variants and expression as candidates to sex and country differences in COVID-19 severity in Italy](https://www.medrxiv.org/content/10.1101/2020.03.30.20047878v2)
 
@@ -44,9 +37,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Analysis the susceptibility of lung cancer patients to SARS-CoV-2 infection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3558022)
 
-[Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus](https://www.nature.com/articles/nature02145)
-
 [Angiotensin‐converting enzyme 2 (ACE2) as a SARS‐CoV‐2 receptor: molecular mechanisms and potential therapeutic target](https://link.springer.com/article/10.1007/s00134-020-05985-9)
+
+[Angiotensin-converting enzyme 2 is a functional receptor for the SARS coronavirus](https://www.nature.com/articles/nature02145)
 
 [Angiotensin Converting Enzyme 2: SARS-CoV-2 Receptor and Regulator of the Renin-Angiotensin System](https://www.ahajournals.org/doi/10.1161/CIRCRESAHA.120.317015)
 
@@ -55,6 +48,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [A review on the cleavage priming of the spike protein on coronavirus by angiotensin-converting enzyme-2 and furin](https://www.ncbi.nlm.nih.gov/pubmed/32274964)
 
 [A Unique Protease Cleavage Site Predicted in the Spike Protein of the Novel Pneumonia Coronavirus (2019-nCoV) Potentially Related to Viral Transmissibility](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7091172/)
+
+[Bioinformatics Study on Structural Proteins of Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-COV-2) For Better Understanding the Vaccine Development](https://www.biorxiv.org/content/10.1101/2020.04.21.053199v2)
 
 [CD147/EMMPRIN Acts as a Functional Entry Receptor for Measles Virus on Epithelial Cells](https://jvi.asm.org/content/84/9/4183.long)
 
@@ -66,17 +61,23 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [We shouldn’t worry when a virus mutates during disease outbreaks](https://www.nature.com/articles/s41564-020-0690-4)
 
+[Complement as a target in COVID-19?](https://www.nature.com/articles/s41577-020-0320-7)
+
 [Coronavirus envelope protein: current knowledge](https://virologyj.biomedcentral.com/articles/10.1186/s12985-019-1182-0)
 
 [Coronavirus infections and immune responses](https://onlinelibrary.wiley.com/doi/full/10.1002/jmv.25685)
 
 [COVID‐19 in the heart and the lungs: could we “Notch” the inflammatory storm?](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7144545/)
 
+[COVID-19. Transport of respiratory droplets in a microclimatologic urban scenario](https://www.medrxiv.org/content/10.1101/2020.04.17.20064394v1)
+
 [Cryo-EM structure of the 2019-nCoV spike in the prefusion conformation](https://science.sciencemag.org/content/367/6483/1260)
 
 [Cyclophilin–CD147 interactions: a new target for anti-inflammatory therapeutics](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2883100/)
 
 [Elevated Plasmin(ogen) as a Common Risk Factor for COVID-19 Susceptibility](https://journals.physiology.org/doi/full/10.1152/physrev.00013.2020)
+
+[Elucidating the differences in the molecular mechanism of receptor binding between 2019-nCoV and the SARS-CoV viruses using computational tools](https://www.biorxiv.org/content/10.1101/2020.04.21.053009v1)
 
 [Emerging WuHan (COVID-19) coronavirus: glycan shield and structure prediction of spike glycoprotein and its interaction with human CD26](https://www.tandfonline.com/doi/full/10.1080/22221751.2020.1739565)
 
@@ -100,15 +101,29 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Individual variation of the SARS-CoV2 receptor ACE2 gene expression and regulation](https://www.preprints.org/manuscript/202003.0191/v1)
 
+[Immunoglobulin fragment F(ab')2 against RBD potently neutralizes SARS-CoV-2 in vitro](https://www.biorxiv.org/content/10.1101/2020.04.07.029884v1)
+
+[Integrated analyses of single-cell atlases reveal age, gender, and smoking status associations with cell type-specific expression of mediators of SARS-CoV-2 viral entry and highlights inflammatory programs in putative target 
+cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
+
 [Interaction of drugs candidates with various SARS-CoV-2 receptors: an in silico study to combat COVID-19](https://chemrxiv.org/articles/Interaction_of_drugs_candidates_with_various_SARS-CoV-2_receptors_an_in_silico_study_to_combat_COVID-19/12100968/1)
 
 [Is COVID-19 receiving ADE from other coronaviruses?](https://www.sciencedirect.com/science/article/pii/S1286457920300344)
+
+[Mechanistic modeling of the SARS-CoV-2 disease map](https://www.biorxiv.org/content/10.1101/2020.04.12.025577v1)
+<p align="center">
+    <a href="http://hipathia.babelomics.org/covid19/" title="See this resource">
+      <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/CoV-Hipathia.png" width="30%"/>
+    </a> 
+</p>
 
 [Meplazumab treats COVID-19 pneumonia: an open-labelled, concurrent controlled add-on clinical trial](https://www.medrxiv.org/content/10.1101/2020.03.21.20040691v1)
 
 [Origin and evolution of pathogenic coronaviruses](https://www.nature.com/articles/s41579-018-0118-9)
 
 [Pandemics: spend on surveillance, not prediction](https://www.nature.com/articles/d41586-018-05373-w)
+
+[Persistent viral shedding of SARS-CoV-2 in faeces - a rapid review](https://www.medrxiv.org/content/10.1101/2020.04.17.20069526v1)
 
 [Predicting the angiotensin converting enzyme 2 (ACE2) utilizing capability as the receptor of SARS-CoV-2](https://www.sciencedirect.com/science/article/pii/S1286457920300496)
 
@@ -140,6 +155,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Structural basis of receptor cognition by SARS-CoV-2](https://www.nature.com/articles/s41586-020-2179-y)
 
+[Structural Basis of SARS-CoV-2 Spike Protein Priming by TMPRSS2](https://www.biorxiv.org/content/10.1101/2020.04.21.052639v1)
+
+[Structural analysis of SARS-CoV-2 and predictions of the human interactome](https://www.biorxiv.org/content/10.1101/2020.03.28.013789v4.abstract?%3Fcollection=)
+
 [Structural interactions between pandemic SARS-CoV-2 spike glycoprotein and human Furin protease](https://www.biorxiv.org/content/10.1101/2020.04.10.036533v1)
 
 [Structure, Function, and Antigenicity of the SARS-CoV-2 Spike Glycoprotein](https://www.sciencedirect.com/science/article/pii/S0092867420302622)
@@ -162,6 +181,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [TMPRSS2 and ADAM17 Cleave ACE2 Differentially and Only Proteolysis by TMPRSS2 Augments Entry Driven by the Severe Acute Respiratory Syndrome Coronavirus Spike Protein](https://jvi.asm.org/content/88/2/1293.long)
 
+[TMPRSS2 and TMPRSS4 mediate SARS-CoV-2 infection of human small intestinal enterocytes](https://www.biorxiv.org/content/10.1101/2020.04.21.054015v1)
+
 [Tracking virus outbreaks in the twenty-first century](https://www.nature.com/articles/s41564-018-0296-2)
 
 [Understanding SARS-CoV-2-Mediated Inflammatory Responses: From Mechanisms to Potential Therapeutic Tools](https://link.springer.com/article/10.1007%2Fs12250-020-00207-4)
@@ -177,5 +198,3 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
   </a>
 </p>
-
-
