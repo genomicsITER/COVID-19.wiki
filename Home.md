@@ -29,8 +29,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <ul>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Bioinformatics-Pipelines">Bioinformatic Pipelines</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Clinical-Trials">Clinical Trials and Pharmacological Treatments</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Diagnostics">Diagnostics</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Educational-resources">Educational resources</a></li>
-  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Genomics-of-SARS-CoV-2">Genomics of SARS-CoV-2</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Epidemiology">Epidemiology</a></li> 
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Genomics-and-Phylodynamics-of-SARS-CoV-2">Genomics and Phylodynamics of SARS-CoV-2</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Guidelines,-Society's-Clinical-and-Professional-Statements">Guidelines, Society's Clinical and Professional Statements</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Media-sources">Media sources</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Protocols">Protocols</a></li>
@@ -42,6 +44,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Maths-and-Epidemiological-Models">Maths and Epidemiological Models </a></li>
     <li><a href="https://github.com/genomicsITER/COVID-19/wiki/PCR-and-related-articles">PCR and related articles</a></li>
   </ul>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Seroprevalence">Seroprevalence</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources" >Sciencific Data and Resources</a></li>
   <ul><li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources#Autonomous Regions and Cities in Spain" >Autonomous Regions and Cities in Spain</a></li></ul>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sequences">Sequences</a></li>
