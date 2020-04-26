@@ -21,7 +21,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <a name="Diagnostics"></a>
 ## Diagnostics ##
-> Section to show on-going clinical trials to figth against COVID-19
 
 > New section on April 26, 2020.
 
