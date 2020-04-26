@@ -58,27 +58,27 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <a href="https://www.who.int/docs/default-source/coronaviruse/real-time-rt-pcr-assays-for-the-detection-of-sars-cov-2-institut-pasteur-paris.pdf?sfvrsn=3662fcb6_2" title="See this resorce">Real-time RT-PCR assays for the detection of SARS-CoV-2 Institut Pasteur, Paris (2 March 2020)</a>
   </li>
 </ul>
-  
-[Broad Institute](https://www.broadinstitute.org/files/publications/special/COVID-19%20detection%20(updated).pdf) 
+
+<hr>
+
+[A Massively Parallel COVID-19 Diagnostic Assay for Simultaneous Testing of 19200 Patient Samples, in Twitter](https://twitter.com/hsalis/status/1241121806473461760?s=20)  | [Protocol](https://t.co/x2c2v8uvw3?amp=1) | [Primers & Spike-in Controls](https://t.co/9cWzQrfz5P?amp=1)
 
 [Analytical sensibility and specificity of two RT-qPCR protocols for SARS-CoV-2 detection performed in an automated workflow](https://www.medrxiv.org/content/10.1101/2020.03.07.20032326v1) 
-
-[NIID Japan](https://www.niid.go.jp/niid/en/2019-ncov-e/9334-ncov-vir3-2.html)
-[Detection of second case of 2019-nCoV infection in Japan](https://www.niid.go.jp/niid/en/examination.html)
-
-[USA CDC Center for Disease and Control Coronavirus Disease 2019 (COVID-19)](https://www.cdc.gov/coronavirus/2019-ncov/lab/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fcoronavirus%2F2019-ncov%2Flab%2Frt-pcr-detection-instructions.html) 
-[RT-PCR protocol](https://www.fda.gov/media/134922/download) 
 
 [Chinese Center for Disease and Control and Prevention](http://www.chinacdc.cn/en/COVID19/)
 [China CDC Real-time RT-PCR protocol](http://www.chinacdc.cn/en/COVID19/202003/P020200323390496137554.pdf)
 
+[Broad Institute](https://www.broadinstitute.org/files/publications/special/COVID-19%20detection%20(updated).pdf) 
+
+[NIID Japan](https://www.niid.go.jp/niid/en/2019-ncov-e/9334-ncov-vir3-2.html)
+[Detection of second case of 2019-nCoV infection in Japan](https://www.niid.go.jp/niid/en/examination.html)
+
 [SwabSeq. Allows for detection of SARS-COV-2 genomic RNA, without purification, in a single-step RT-PCR followed by sequencing. By OctanBio](https://github.com/octantbio/SwabSeq)
 
-[A Massively Parallel COVID-19 Diagnostic Assay for Simultaneous Testing of 19200 Patient Samples, in Twitter](https://twitter.com/hsalis/status/1241121806473461760?s=20)  | [Protocol](https://t.co/x2c2v8uvw3?amp=1) | [Primers & Spike-in Controls](https://t.co/9cWzQrfz5P?amp=1)
+[USA CDC Center for Disease and Control Coronavirus Disease 2019 (COVID-19)](https://www.cdc.gov/coronavirus/2019-ncov/lab/index.html?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fcoronavirus%2F2019-ncov%2Flab%2Frt-pcr-detection-instructions.html) [RT-PCR protocol](https://www.fda.gov/media/134922/download) 
 
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
   </a>
 </p>
-
