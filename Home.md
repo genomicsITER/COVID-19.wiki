@@ -39,13 +39,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Rapid-Tests">Rapid Tests</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Research-Coalitions-and-Funding-Calls">Research Coalitions and Funding Calls</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Respirators,-masks,-and-other-Personal-Protective-Equipments-(PPE)">Respirators, masks, and other Personal Protective Equipments (PPE)</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Seroprevalence">Seroprevalence</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources" >Sciencific Data and Resources</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Scientific-Communications-and-Literature-(Pre-prints-&-Peer-Reviewed-Papers)" >Scientific Communications and Literature (Pre-prints & Peer-Reviewed Papers)</a></li>
   <ul>
     <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Maths-and-Epidemiological-Models">Maths and Epidemiological Models </a></li>
     <li><a href="https://github.com/genomicsITER/COVID-19/wiki/PCR-and-related-articles">PCR and related articles</a></li>
   </ul>
-  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Seroprevalence">Seroprevalence</a></li>
-  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources" >Sciencific Data and Resources</a></li>
   <ul><li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources#Autonomous Regions and Cities in Spain" >Autonomous Regions and Cities in Spain</a></li></ul>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sequences">Sequences</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sequencing">Sequencing</a></li>
