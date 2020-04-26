@@ -19,8 +19,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Genomics of SARS-CoV-2"></a>
-## Genomics of SARS-CoV-2 ##
+<a name="Genomics and Phylodynamics of SARS-CoV-2"></a>
+## Genomics and Phylodynamics of SARS-CoV-2 ##
 > Section devoted to show main findings in the virus genome.
 
 [Reproducible analyses for rejecting rare genomic inversions in SARS-CoV-2](https://github.com/alexcritschristoph/sars_cov_2_inversion)
