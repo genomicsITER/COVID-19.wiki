@@ -23,6 +23,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 ## Research Coalitions and Funding Calls ##
 > Section to collect open calls in the research funding arena.
 
+[CaixaImpulse COVID-19 Call for projects that address the COVID-19 emergency open until 15 April](https://caixaimpulse.com/programme?program_id=PROGRAMME_COVID_19)
+
 [COVID-19 Clinical Research Coalition](https://covid19crc.org/)
 
 [COVID-Zero Coalition](https://wellcome.ac.uk/what-we-do/our-work/coronavirus-covid-19/investment/covid-zero)
@@ -34,9 +36,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
-[WHO The Global Preparedness Monitoring Board](https://apps.who.int/gpmb/)
-
-[CaixaImpulse COVID-19 Call for projects that address the COVID-19 emergency open until 15 April](https://caixaimpulse.com/programme?program_id=PROGRAMME_COVID_19)
+[Crue Universidades Españolas, CSIC y Banco Santander lanzan el FONDO SUPERA COVID-19](http://www.crue.org/Comunicacion/Noticias/FONDOsuperaCOVID19.aspx)
 
 [European Comission Funding & tender opportunities Single Electronic Data Interchange Area (SEDIA)](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/covid-19)
 
@@ -44,9 +44,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [European Comission Coronavirus research and innovation. Research and innovation projects and initiatives to tackle the spread of coronavirus and preparedness for other outbreaks](https://ec.europa.eu/info/research-and-innovation/research-area/health-research-and-innovation/coronavirus-research_en)
 
-[Solicitud urgente de Expresiones de Interés para la financiacin extraordinaria de proyectos de investigacin sobre el SARS-CoV-2 y la enfermedad COVID-19, Ministerio de Ciencia e Innovacin, España](https://www.isciii.es/QueHacemos/Financiacion/Paginas/SolicitudExpresionesInteresCoVid19.aspx#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=solicitud-urgente-de-expresiones-de-interes-para-la-financiacion-extraordinaria-de-proyectos-de-investigacion-sobre-el-sars-cov-2-y-la-enfermedad-covid19)
-
 [Fast Funding for COVID-19 Science](https://fastgrants.org/)
+
+[Solicitud urgente de Expresiones de Interés para la financiacin extraordinaria de proyectos de investigacin sobre el SARS-CoV-2 y la enfermedad COVID-19, Ministerio de Ciencia e Innovacin, España](https://www.isciii.es/QueHacemos/Financiacion/Paginas/SolicitudExpresionesInteresCoVid19.aspx#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=solicitud-urgente-de-expresiones-de-interes-para-la-financiacion-extraordinaria-de-proyectos-de-investigacion-sobre-el-sars-cov-2-y-la-enfermedad-covid19)
 
 [The Open COVID Pledge](https://opencovidpledge.org/)
 <p align="center">
@@ -54,6 +54,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
       <img src="https://opencovidpledge.org/wp-content/uploads/OCP_Logos/cropped-OCP_WP_logo_240x240.png" width="20%"/>
     </a> 
 </p>
+
+[WHO The Global Preparedness Monitoring Board](https://apps.who.int/gpmb/)
 
 <p align="right">
   <a href="#covid-19" title="Up">
