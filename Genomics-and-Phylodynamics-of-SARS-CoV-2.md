@@ -23,55 +23,71 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 ## Genomics and Phylodynamics of SARS-CoV-2 ##
 > Section devoted to show main findings in the virus genome.
 
-[Reproducible analyses for rejecting rare genomic inversions in SARS-CoV-2](https://github.com/alexcritschristoph/sars_cov_2_inversion)
-
-[SARS-CoV-2 exhibits intra-host genomic plasticity and low-frequency polymorphic quasispecies](https://www.biorxiv.org/content/10.1101/2020.03.27.009480v1)
-
-[Proyecto Epidemiologia Genomica COVID 19](https://evosalut1.uv.es/)
-
-[CovProfile: profiling the viral genome and gene expressions of SARS-COV2](https://www.biorxiv.org/content/10.1101/2020.04.05.026146v1)
-
-[MERS-CoV recombination: implications about the reservoir and potential for adaptation](https://academic.oup.com/ve/article/2/1/vev023/1753363)
-
-[Genomic diversity of SARS-CoV-2 in Coronavirus Disease 2019 patients](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa203/5780800)
-
-[The proximal origin of SARS-CoV-2](https://www.nature.com/articles/s41591-020-0820-9)
-
-[Complete Genome Sequence of a 2019 Novel Coronavirus (SARS-CoV-2) Strain Isolated in Nepal](https://mra.asm.org/content/9/11/e00169-20)
-
-[Nanopore target sequencing for accurate and comprehensive detection of SARS-CoV-2 and other respiratory viruses](https://www.medrxiv.org/content/10.1101/2020.03.04.20029538v1)
-
-[Genomic variations of SARS-CoV-2 suggest multiple outbreak sources of transmission](https://www.medrxiv.org/content/10.1101/2020.02.25.20027953v2)
-
 [A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing](https://www.biorxiv.org/content/10.1101/2020.03.22.002386v3)
 
-[SARS-CoV-2 Receptor ACE2 is an Interferon-Stimulated Gene in Human Airway Epithelial Cells and Is Enriched in Specific Cell Subsets Across Tissues](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3555145)
+[An 81 base-pair deletion in SARS-CoV-2 ORF7a identified from sentinel surveillance in Arizona (Jan-Mar 2020)](https://www.medrxiv.org/content/10.1101/2020.04.17.20069641v1)
 
-[RNA based mNGS approach identifies a novel human coronavirus from two individual pneumonia cases in 2019 Wuhan outbreak](https://www.tandfonline.com/doi/full/10.1080/22221751.2020.1725399)
-
-[Global patterns in coronavirus diversity](https://academic.oup.com/ve/article/3/1/vex012/3866407)
-
-[Evolutionary origins of the SARS-CoV-2 sarbecovirus lineage responsible for the COVID-19 pandemic](https://www.biorxiv.org/content/10.1101/2020.03.30.015008v1)
-
-[LAMP-Seq: Population-Scale COVID-19 Diagnostics Using a Compressed Barcode Space](https://www.biorxiv.org/content/10.1101/2020.04.06.025635v1)
+[A New Resource for Genomics and Precision Health Information and Publications on the Investigation and Control of COVID-19 and other Coronaviruses](https://www.biorxiv.org/content/10.1101/2020.04.21.050922v1)
 
 [Characterisation of the transcriptome and proteome of SARS-CoV-2 using direct RNA sequencing and tandem mass spectrometry reveals evidence for a cell passage induced in-frame deletion in the spike glycoprotein that removes the furin-like cleavage site](https://www.biorxiv.org/content/10.1101/2020.03.22.002204v1)
 
-[The architecture of SARS-CoV-2 transcriptome](https://www.biorxiv.org/content/10.1101/2020.03.12.988865v2)
+[Comparative ACE2 variation and primate COVID-19 risk](https://www.biorxiv.org/content/10.1101/2020.04.09.034967v1)
+
+[Complete Genome Sequence of a 2019 Novel Coronavirus (SARS-CoV-2) Strain Isolated in Nepal](https://mra.asm.org/content/9/11/e00169-20)
+
+[CoV-GLUE. Virus genome analysis for the SARS-CoV-2 pandemic](http://cov-glue.cvr.gla.ac.uk/)
+
+[CovProfile: profiling the viral genome and gene expressions of SARS-COV2](https://www.biorxiv.org/content/10.1101/2020.04.05.026146v1)
 
 [Direct RNA sequencing and early evolution of SARS-CoV-2](https://www.biorxiv.org/content/10.1101/2020.03.05.976167v2)
 
+[Evolutionary origins of the SARS-CoV-2 sarbecovirus lineage responsible for the COVID-19 pandemic](https://www.biorxiv.org/content/10.1101/2020.03.30.015008v1)
+
 [Genomic determinants of pathogenicity in SARS-CoV-2 and other human coronaviruses](https://www.biorxiv.org/content/10.1101/2020.04.05.026450v1)
+
+[Genomic diversity of SARS-CoV-2 in Coronavirus Disease 2019 patients](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa203/5780800)
 
 [Gene expression and in situ protein profiling of candidate SARS-CoV-2 receptors in human airway epithelial cells and lung tissue](https://www.biorxiv.org/content/10.1101/2020.04.07.030742v1)
 
-[The severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) envelope (E) protein harbors a conserved BH3-like motif](https://www.biorxiv.org/content/10.1101/2020.04.09.033522v1)
+[Genomic variations of SARS-CoV-2 suggest multiple outbreak sources of transmission](https://www.medrxiv.org/content/10.1101/2020.02.25.20027953v2)
 
-[Knowledge synthesis from 100 million biomedical documents augments the deep expression profiling of coronavirus receptors](https://www.biorxiv.org/content/10.1101/2020.03.24.005702v1.full.pdf)
+[Global patterns in coronavirus diversity](https://academic.oup.com/ve/article/3/1/vex012/3866407)
 
 [In-depth Bioinformatic Analyses of Human SARS-CoV-2, SARS-CoV, MERS-CoV, and Other Nidovirales Suggest Important Roles of Noncanonical Nucleic Acid Structures in Their Lifecycles](https://www.biorxiv.org/content/10.1101/2020.04.09.031252v1)
 
-[Comparative ACE2 variation and primate COVID-19 risk](https://www.biorxiv.org/content/10.1101/2020.04.09.034967v1)
+[Knowledge synthesis from 100 million biomedical documents augments the deep expression profiling of coronavirus receptors](https://www.biorxiv.org/content/10.1101/2020.03.24.005702v1.full.pdf)
+
+[LAMP-Seq: Population-Scale COVID-19 Diagnostics Using a Compressed Barcode Space](https://www.biorxiv.org/content/10.1101/2020.04.06.025635v1)
+
+[MERS-CoV recombination: implications about the reservoir and potential for adaptation](https://academic.oup.com/ve/article/2/1/vev023/1753363)
+
+[Nanopore target sequencing for accurate and comprehensive detection of SARS-CoV-2 and other respiratory viruses](https://www.medrxiv.org/content/10.1101/2020.03.04.20029538v1)
+
+[Phylodynamics of SARS-CoV-2 transmission in Spain](https://www.biorxiv.org/content/10.1101/2020.04.20.050039v1)
+
+[Proyecto Epidemiologia Genomica COVID 19](https://evosalut1.uv.es/)
+
+[Proyecto SeqCOVID – Genomic epidemiology of SARS-CoV-2 in Spain](http://seqcovid.csic.es/)
+
+[Reproducible analyses for rejecting rare genomic inversions in SARS-CoV-2](https://github.com/alexcritschristoph/sars_cov_2_inversion)
+
+[REVEALING COVID-19 TRANSMISSION BY SARS-CoV-2 GENOME SEQUENCING AND AGENT BASED MODELLING](https://www.biorxiv.org/content/10.1101/2020.04.19.048751v1)
+
+[RNA based mNGS approach identifies a novel human coronavirus from two individual pneumonia cases in 2019 Wuhan outbreak](https://www.tandfonline.com/doi/full/10.1080/22221751.2020.1725399)
+
+[SARS-CoV-2 exhibits intra-host genomic plasticity and low-frequency polymorphic quasispecies](https://www.biorxiv.org/content/10.1101/2020.03.27.009480v1)
+
+[SARS-CoV-2 Receptor ACE2 is an Interferon-Stimulated Gene in Human Airway Epithelial Cells and Is Enriched in Specific Cell Subsets Across Tissues](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3555145)
+
+[Synonymous mutations and the molecular evolution of SARS-Cov-2 origins](https://www.biorxiv.org/content/10.1101/2020.04.20.052019v1)
+
+[The architecture of SARS-CoV-2 transcriptome](https://www.biorxiv.org/content/10.1101/2020.03.12.988865v2)
+
+[The genomic variation landscape of globally-circulating clades of SARS-CoV-2 defines a genetic barcoding scheme](https://www.biorxiv.org/content/10.1101/2020.04.21.054221v1)
+
+[The proximal origin of SARS-CoV-2](https://www.nature.com/articles/s41591-020-0820-9)
+
+[The severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) envelope (E) protein harbors a conserved BH3-like motif](https://www.biorxiv.org/content/10.1101/2020.04.09.033522v1)
 
 <p align="right">
   <a href="#covid-19" title="Up">
@@ -79,4 +95,3 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   </a>
 </p>
 <!-- ------------------ END of GENOMICS SECTION ------------------ -->
-
