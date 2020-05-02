@@ -25,7 +25,19 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [CaixaImpulse COVID-19 Call for projects that address the COVID-19 emergency open until 15 April](https://caixaimpulse.com/programme?program_id=PROGRAMME_COVID_19)
 
+[COG-UK COVID Genomics UK Consortium](https://www.cogconsortium.uk)
+<p align="center">
+    <a href="https://www.cogconsortium.uk">
+      <img src="https://www.cogconsortium.uk/wp-content/themes/cogconsortium/dist/assets/svg/logos/logo-cog-uk.png" width="30%"/>
+    </a> 
+</p>
+
 [COVID-19 Clinical Research Coalition](https://covid19crc.org/)
+<p align="center">
+    <a href="https://covid19crc.org/">
+      <img src="https://covid19crc.org/wp-content/uploads/2020/04/Logo-COVID19_CRC_web.png" width="30%"/>
+    </a> 
+</p>
 
 [COVID Human Genetic Effort](https://www.covidhge.com/)
 <p align="center">
@@ -37,11 +49,12 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [COVID-19 Host Genetics Initiative](https://www.covid19hg.org/)
 <p align="center">
     <a href="https://www.covid19hg.org/">
-      <img src="" width="20%"/>
+      <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/COVID19_hg_project.png" width="20%"/>
     </a> 
 </p>
 
 [COVID-19 Testing Project](https://covidtestingproject.org/index.html)
+
 [COVID-Zero Coalition](https://wellcome.ac.uk/what-we-do/our-work/coronavirus-covid-19/investment/covid-zero)
 
 [Crue Universidades Españolas, CSIC y Banco Santander lanzan el FONDO SUPERA COVID-19](http://www.crue.org/Comunicacion/Noticias/FONDOsuperaCOVID19.aspx)
