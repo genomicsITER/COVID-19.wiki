@@ -25,15 +25,39 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 ## Epidemiology ##
 
+[A “One-Health” approach for diagnosis and molecular characterization of SARS-CoV-2 in Italy](https://www.sciencedirect.com/science/article/pii/S2352771420300823)
+
 [Analysis of the impact of lockdown on the evolution Covid-19 epidemics in Spain](https://www.medrxiv.org/content/10.1101/2020.04.18.20070862v1)
+
+[BCG VACCINES MAY NOT REDUCE COVID-19 MORTALITY RATES](https://www.medrxiv.org/content/10.1101/2020.04.11.20062232v1)
 
 [COVID-19 Asymptomatic Infection Estimation](https://www.medrxiv.org/content/10.1101/2020.04.19.20068072v1)
 
+[COVID-19 Disease Dynamics in Germany: First Models and Parameter Identification](https://www.medrxiv.org/content/10.1101/2020.04.23.20076992v1)
+
+[COVID-19 Outbreak Associated with Air Conditioning in Restaurant, Guangzhou, China, 2020](https://wwwnc.cdc.gov/eid/article/26/7/20-0764-f1)
+
+[Early detection of superspreaders by mass group pool testing can mitigate COVID-19 pandemic](https://www.medrxiv.org/content/10.1101/2020.04.22.20076166v1)
+
 [Estimating the probability of New Zealand regions being free from COVID-19 using a stochastic SEIR model](https://www.medrxiv.org/content/10.1101/2020.04.20.20073304v1)
+
+[How did SARS-CoV-19 spread in India from Italy, Iran and China? Genetic surveillance of early cases and virus demography](https://www.biorxiv.org/content/10.1101/2020.04.26.062406v1)
+
+[INTRODUCTIONS ET CIRCULATION INITIALE DU SARS-COV-2 EN FRANCE](https://www.pasteur.fr/fr/espace-presse/documents-presse/introductions-circulation-initiale-du-sars-cov-2-france)
+
+[Modeling infectious epidemics](https://www.nature.com/articles/s41592-020-0822-z)
 
 [Outbreak dynamics of COVID-19 in Europe and the effect of travel restrictions](https://www.medrxiv.org/content/10.1101/2020.04.18.20071035v1)
 
 [Public Health Interventions for COVID-19: Emerging Evidence and Implications for an Evolving Public Health Crisis. JAMA editorial | Infectious Diseases](https://jamanetwork.com/journals/jama/fullarticle/2764656)
+
+[Relationship between COVID-19 death toll doubling time and national BCG vaccination policy](https://www.medrxiv.org/content/10.1101/2020.04.06.20055251v2)
+
+[Temporal variation in transmission during the COVID-19 outbreak](https://epiforecasts.io/covid/reports.html)
+
+[The fate of house cats during the COVID-19 pandemic](https://www.sciencedirect.com/science/article/pii/S1286457920300733)
+
+[The incubation period of COVID-19: A rapid systematic review and meta-analysis of observational research](https://www.medrxiv.org/content/10.1101/2020.04.24.20073957v1)
 
 [Why does COVID-19 case fatality rate vary among countries?](https://www.medrxiv.org/content/10.1101/2020.04.17.20069393v1)
 
