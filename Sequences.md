@@ -36,6 +36,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
+[Characterization of intra-host SARS-CoV-2 variants improves phylogenomics reconstruction and may reveal functionally convergent mutations](https://www.biorxiv.org/content/10.1101/2020.04.22.044404v1)
+
 [China National Center for Bioinformation (CNCB), 2019 Novel Coronavirus Resource](https://bigd.big.ac.cn/ncov/?lang=en)     |     [Genome Variation](https://bigd.big.ac.cn/ncov/variation)     |     [Data release statistics](https://bigd.big.ac.cn/ncov/release_genome)
 <p align="center">
     <a href="https://bigd.big.ac.cn/ncov/?lang=en" title="See this resource">
@@ -54,7 +56,15 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [COVID-19 ARTIC v3 Illumina library construction and sequencing protocol](https://www.protocols.io/view/covid-19-artic-v3-illumina-library-construction-an-beuzjex6)
 
+[COVID-19 Cell Atlas](https://www.covid19cellatlas.org/)
+
+[Elevated Plasmin(ogen) as a Common Risk Factor for COVID-19 Susceptibility](https://journals.physiology.org/doi/full/10.1152/physrev.00013.2020)
+
+[Emergence of multiple variants of SARS-CoV-2 with signature structural changes](https://www.biorxiv.org/content/10.1101/2020.04.26.062471v1)
+
 [Enrichment workflow for detecting coronavirus using Illumina NGS systems](https://www.illumina.com/content/dam/illumina-marketing/documents/products/appnotes/ngs-enrichment-coronavirus-app-note-1270-2020-002.pdf)
+
+[How fast does the SARS-Cov-2 virus really mutate in heterogeneous populations?](https://www.medrxiv.org/content/10.1101/2020.04.23.20076075v1)
 
 [Katarina Braun GitHub ARS-CoV-2_sequencing repository](https://github.com/katarinabraun/SARS-CoV-2_sequencing)
 
@@ -67,8 +77,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
+[Quality control of low-frequency variants in SARS-CoV-2 genomes](https://www.biorxiv.org/content/10.1101/2020.04.26.062422v1)
+
+[SARS coronavirus 2 in Viral Zone / Covid-19 genome expression](https://viralzone.expasy.org/9076)
+
 [The global population of SARS-CoV-2 is composed of six major subtypes](https://www.biorxiv.org/content/10.1101/2020.04.14.040782v1)
 
+[Specific mutations in SARS-CoV2 RNA dependent RNA polymerase and helicase alter protein structure, dynamics and thus function: Effect on viral RNA replication](https://www.biorxiv.org/content/10.1101/2020.04.26.063024v1)
 
 <p align="right">
   <a href="#covid-19" title="Up">
