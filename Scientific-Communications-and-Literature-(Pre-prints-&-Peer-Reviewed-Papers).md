@@ -25,6 +25,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 > They should not be regarded as conclusive, guide clinical practice/health-related behavior, or be reported in news media as established information.
 <br />
 
+[Cell Press Coronavirus Resource Hub](https://www.cell.com/COVID-19)
+
 [COVID-19 SARS-CoV-2 preprints from medRxiv and bioRxiv](https://connect.medrxiv.org/relate/content/181)
 <p align="center">
     <a href="https://connect.medrxiv.org/relate/content/181" title="See this resource">
@@ -36,7 +38,14 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [COVID-19 Preprints](https://covid19preprints.app/)
 
+[ELSEVIER Novel Coronavirus Resource Directory](https://www.elsevier.com/novel-coronavirus-covid-19) | [ELSEVIER Novel Coronavirus Information Center](https://www.elsevier.com/connect/coronavirus-information-center)
+> Download full text for data-mining: server: sftp://public@coronacontent.np.elsst.com | user: public | pass: beat_corona
+
+[ERS COVID-19 resource centre](https://www.ersnet.org/the-society/news/novel-coronavirus-outbreak--update-and-information-for-healthcare-professionals)
+
 [NEJM Jornal Watch](https://www.jwatch.org/covid-19)
+
+<hr>
 
 [REACTing research & action targeting emerging infectious diseases web portal. Selection of the most relevant articles published on COVID-19 on a bi-weekly basis. France](https://reacting.inserm.fr/literature-review/)
 
@@ -176,7 +185,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [The convalescent sera option for containing COVID-19](https://www.jci.org/articles/view/138003/pdf)
 
-[Transmission of 2019-nCoV Infection from an Asymptomatic Contact in Germany](https://www.nejm.org/doi/full/10.1056/NEJMc2001468) 
+[The trinity of COVID-19: immunity, inflammation and intervention](https://www.nature.com/articles/s41577-020-0311-8)
 
 [Three Emerging Coronaviruses in Two Decades
 The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article/153/4/420/5735509) 
@@ -184,6 +193,8 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
 [Toilets dominate environmental detection of SARS-CoV-2 virus in a hospital](https://www.medrxiv.org/content/10.1101/2020.04.03.20052175v1)
 
 [Transcriptional Inhibition of Host Viral Entry Proteins as a Therapeutic Strategy for SARS-CoV-2](https://www.preprints.org/manuscript/202003.0360/v1)
+
+[Transmission of 2019-nCoV Infection from an Asymptomatic Contact in Germany](https://www.nejm.org/doi/full/10.1056/NEJMc2001468) 
 
 [Understanding of COVID-19 based on current evidence](https://www.ncbi.nlm.nih.gov/pubmed/32096567) 
 
@@ -207,3 +218,4 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
   </a>
 </p>
+
