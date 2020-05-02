@@ -138,6 +138,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Identifying SARS-CoV-2 related coronaviruses in Malayan pangolins](https://www.nature.com/articles/s41586-020-2169-0)
 
+[Insight into 2019 novel coronavirus — An updated interim review and lessons from SARS-CoV and MERS-CoV](https://www.sciencedirect.com/science/article/pii/S1201971220302046)
+
 [Is low dose radiation therapy a potential treatment for COVID-19 pneumonia?](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)30304-4/fulltext)
 
 [Loss of smell and taste in combination with other symptoms is a strong predictor of COVID-19 infection](https://www.medrxiv.org/content/10.1101/2020.04.05.20048421v1)
