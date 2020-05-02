@@ -45,7 +45,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Scientific-Communications-and-Literature-(Pre-prints-&-Peer-Reviewed-Papers)" >Scientific Communications and Literature (Pre-prints & Peer-Reviewed Papers)</a></li>
   <ul>
     <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Maths-and-Epidemiological-Models">Maths and Epidemiological Models </a></li>
-    <li><a href="https://github.com/genomicsITER/COVID-19/wiki/PCR-and-related-articles">PCR and related articles</a></li>
+    <li><a href="https://github.com/genomicsITER/COVID-19/wiki/PCR-related-articles-and-other-detection-techniques">PCR related articles and other detection techniques</a></li>
   </ul>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources" >Sciencific Data and Resources</a></li>
 
