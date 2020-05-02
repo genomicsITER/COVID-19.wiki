@@ -30,6 +30,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Estimating the impact of mobility patterns on COVID-19 infection rates in 11 European countries](https://www.medrxiv.org/content/10.1101/2020.04.13.20063644v1)
 
+[How you can help with COVID-19 modelling](https://www.nature.com/articles/s42254-020-0175-7)
+
 [Mask use, hand hygiene, and seasonal influenza-like illness among young adults: A randomized intervention trial](https://academic.oup.com/jid/article/201/4/491/861190)
 
 [Mathematical Modeling of the Effectiveness of Facemasks in Reducing the Spread of Novel Influenza A (H1N1)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2818714/)
