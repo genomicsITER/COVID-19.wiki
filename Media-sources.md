@@ -56,6 +56,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Rockefeller-Led Team Launches Initiative to Study COVID-19 Genetic Vulnerability (GenomeWeb)](https://www.genomeweb.com/infectious-disease/rockefeller-led-team-launches-initiative-study-covid-19-genetic-vulnerability)
 
+[We've never made a successful vaccine for a coronavirus before. This is why it's so difficult](https://www.abc.net.au/news/health/2020-04-17/coronavirus-vaccine-ian-frazer/12146616)
+
 [Why It’s So Freaking Hard To Make A Good COVID-19 Model](https://fivethirtyeight.com/features/why-its-so-freaking-hard-to-make-a-good-covid-19-model/)
 
 <p align="right">
