@@ -23,6 +23,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 ## Viral mechanisms and Tropism: infection, entry, and replication ##
 > Section to describe the different mechanisms and tropism that the virus displays. Under construction...
 
+[A gene locus that controls expression of ACE2 in virus infection](https://www.medrxiv.org/content/10.1101/2020.04.26.20080408v1)
+
+[Another Decade, Another Coronavirus](https://www.nejm.org/doi/full/10.1056/NEJMe2001126)
+
 [A single-cell atlas of the peripheral immune response to severe COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.17.20069930v1)
 
 [ACE2 and TMPRSS2 variants and expression as candidates to sex and country differences in COVID-19 severity in Italy](https://www.medrxiv.org/content/10.1101/2020.03.30.20047878v2)
@@ -53,6 +57,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [CD147/EMMPRIN Acts as a Functional Entry Receptor for Measles Virus on Epithelial Cells](https://jvi.asm.org/content/84/9/4183.long)
 
+[Characterization of intra-host SARS-CoV-2 variants improves phylogenomic reconstruction and may reveal functionally convergent mutations](https://www.biorxiv.org/content/10.1101/2020.04.22.044404v1)
+
+
 [Characterisation of the transcriptome and proteome of SARS-CoV-2 using direct RNA sequencing and tandem mass spectrometry reveals evidence for a cell passage induced in-frame deletion in the spike glycoprotein that removes the furin-like cleavage site](https://www.biorxiv.org/content/10.1101/2020.03.22.002204v1)
 
 [Characterization of spike glycoprotein of SARS-CoV-2 on virus entry and its immune cross-reactivity with SARS-CoV](https://www.nature.com/articles/s41467-020-15562-9)
@@ -60,6 +67,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Characterization of the receptor-binding domain (RBD) of 2019 novel coronavirus: implication for development of RBD protein as a viral attachment inhibitor and vaccine](https://www.nature.com/articles/s41423-020-0400-4)
 
 [We shouldn’t worry when a virus mutates during disease outbreaks](https://www.nature.com/articles/s41564-020-0690-4)
+
+[Comparative computational analysis of SARS-CoV-2 nucleocapsid protein epitopes in taxonomically related coronaviruses](https://www.sciencedirect.com/science/article/pii/S1286457920300538)
+
+[Comparison of Commercially Available and Laboratory Developed Assays for in vitro Detection of SARS-CoV-2 in Clinical Laboratories](https://www.medrxiv.org/content/10.1101/2020.04.24.20074559v1)
 
 [Complement as a target in COVID-19?](https://www.nature.com/articles/s41577-020-0320-7)
 
@@ -97,6 +108,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Functional assessment of cell entry and receptor usage for SARS-CoV-2 and other lineage B betacoronaviruses](https://www.nature.com/articles/s41564-020-0688-y)
 
+[Host, Viral, and Environmental Transcriptome Profiles of the Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2)](https://www.biorxiv.org/content/10.1101/2020.04.20.048066v4)
+
 [Human ACE2 receptor polymorphisms predict SARS-CoV-2 susceptibility](https://www.biorxiv.org/content/10.1101/2020.04.07.024752v1)
 
 [Individual variation of the SARS-CoV2 receptor ACE2 gene expression and regulation](https://www.preprints.org/manuscript/202003.0191/v1)
@@ -109,6 +122,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 [Interaction of drugs candidates with various SARS-CoV-2 receptors: an in silico study to combat COVID-19](https://chemrxiv.org/articles/Interaction_of_drugs_candidates_with_various_SARS-CoV-2_receptors_an_in_silico_study_to_combat_COVID-19/12100968/1)
 
 [Is COVID-19 receiving ADE from other coronaviruses?](https://www.sciencedirect.com/science/article/pii/S1286457920300344)
+
+[Isolation and characterization of SARS-CoV-2 from the first US COVID-19 patient](https://www.biorxiv.org/content/10.1101/2020.03.02.972935v2)
 
 [Mechanistic modeling of the SARS-CoV-2 disease map](https://www.biorxiv.org/content/10.1101/2020.04.12.025577v1)
 <p align="center">
@@ -141,6 +156,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 [SARS-CoV-2 Cell Entry Depends on ACE2 and TMPRSS2 and Is Blocked by a Clinically Proven Protease Inhibitor](https://www.sciencedirect.com/science/article/pii/S0092867420302294)
 
+[SARS-CoV-2 entry factors are highly expressed in nasal epithelial cells together with innate immune genes](https://www.nature.com/articles/s41591-020-0868-6?sf121476733=1)
+
 [SARS-CoV-2 infects T lymphocytes through its spike protein-mediated membrane fusion](https://www.nature.com/articles/s41423-020-0424-9)
 
 [SARS-CoV-2 invades host cells via a novel route: CD147-spike protein](https://www.biorxiv.org/content/10.1101/2020.03.14.988345v1)
@@ -153,6 +170,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 [Should COVID-19 Concern Nephrologists? Why and to What Extent? The Emerging Impasse of Angiotensin Blockade](https://www.karger.com/Article/FullText/507305)
 
+[Single-cell analysis of human lung epithelia reveals concomitant expression of the SARS-CoV-2 receptor ACE2 with multiple virus receptors and scavengers in alveolar type II cells](https://www.biorxiv.org/content/10.1101/2020.04.16.045617v1)
+
 [Structural basis of receptor cognition by SARS-CoV-2](https://www.nature.com/articles/s41586-020-2179-y)
 
 [Structural Basis of SARS-CoV-2 Spike Protein Priming by TMPRSS2](https://www.biorxiv.org/content/10.1101/2020.04.21.052639v1)
@@ -162,6 +181,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 [Structural interactions between pandemic SARS-CoV-2 spike glycoprotein and human Furin protease](https://www.biorxiv.org/content/10.1101/2020.04.10.036533v1)
 
 [Structure, Function, and Antigenicity of the SARS-CoV-2 Spike Glycoprotein](https://www.sciencedirect.com/science/article/pii/S0092867420302622)
+
+[Structure of replicating SARS-CoV-2 polymerase](https://www.biorxiv.org/content/10.1101/2020.04.27.063180v1)
 
 [Structure of the SARS-CoV-2 spike receptor-binding domain bound to the ACE2 receptor](https://www.nature.com/articles/s41586-020-2180-5)
 
