@@ -34,8 +34,14 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
-[COVID-19 Testing Project](https://covidtestingproject.org/index.html)
+[COVID-19 Host Genetics Initiative](https://www.covid19hg.org/)
+<p align="center">
+    <a href="https://www.covid19hg.org/">
+      <img src="" width="20%"/>
+    </a> 
+</p>
 
+[COVID-19 Testing Project](https://covidtestingproject.org/index.html)
 [COVID-Zero Coalition](https://wellcome.ac.uk/what-we-do/our-work/coronavirus-covid-19/investment/covid-zero)
 
 [Crue Universidades Españolas, CSIC y Banco Santander lanzan el FONDO SUPERA COVID-19](http://www.crue.org/Comunicacion/Noticias/FONDOsuperaCOVID19.aspx)
