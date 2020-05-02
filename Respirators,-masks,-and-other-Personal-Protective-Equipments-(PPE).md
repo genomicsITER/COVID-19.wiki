@@ -29,6 +29,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Assessment of N95 respirator decontamination and re-use for SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.04.11.20062018v1)
 
+[Association of Personal Protective Equipment Use with Successful Protection Against COVID-19 Infection Among Health Care Workers](https://www.medrxiv.org/content/10.1101/2020.04.24.20070169v1)
+
 [Can N95 respirators be reused after disinfection? And for how many times?](https://www.medrxiv.org/content/10.1101/2020.04.01.20050443v1)
 
 [Clarificación de los diferentes tipos de mascarillas, Ministerio de Sanidad](https://www.redaccionmedica.com/contenido/images/1_clarificacion_diferentes_tipos_mascarillas.pdf)
@@ -70,4 +72,5 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
   </a>
 </p>
+
 
