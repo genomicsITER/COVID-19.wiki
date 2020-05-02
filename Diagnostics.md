@@ -28,6 +28,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Chest CT findings of COVID-19 pneumonia by duration of symptoms](https://www.sciencedirect.com/science/article/pii/S0720048X20301984)
 
+[Coagulation disorders in coronavirus infected patients: COVID-19, SARS-CoV-1, MERS-CoV and lessons from the past](https://www.sciencedirect.com/science/article/pii/S1386653220301049)
+
 [COVID-19 diagnosis and study of serum SARS-CoV-2 specific IgA, IgM and IgG by a quantitative and sensitive immunoassay](https://www.medrxiv.org/content/10.1101/2020.04.17.20064907v1)
 
 [Diagnosis of the Coronavirus disease (COVID-19): rRT-PCR or CT?](https://www.sciencedirect.com/science/article/pii/S0720048X20301509)
