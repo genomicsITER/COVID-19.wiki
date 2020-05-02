@@ -64,6 +64,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Pharmacologic Treatments for Coronavirus Disease 2019 (COVID-19). A review](https://jamanetwork.com/journals/jama/fullarticle/2764727)
 
+[Recent progress and challenges in drug development against COVID-19 coronavirus (SARS-CoV-2) - an update on the status](https://www.sciencedirect.com/science/article/pii/S1567134820301581)
+
 [STAT's Covid-19 Drugs and Vaccines Tracker](https://www.statnews.com/feature/coronavirus/drugs-vaccines-tracker/)
 
 [WHO DRAFT landscape of COVID-19 candidate vaccines, now includes two Spanish pre-clinical trials (April 11)](https://www.who.int/blueprint/priority-diseases/key-action/Novel_Coronavirus_Landscape_nCoV_11April2020.PDF)
