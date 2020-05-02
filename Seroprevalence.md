@@ -25,9 +25,26 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [A serological assay to detect SARS-CoV-2 seroconversion in humans](https://www.medrxiv.org/content/10.1101/2020.03.17.20037713v2)
 
+[A Statistical Analysis Of CoV-19 Positive Test Frequency Data Indicates A Need For Greater Attention To CoV-19 Test Quality And Pre-Wuhan Cov-19 Prevalence](https://www.medrxiv.org/content/10.1101/2020.04.24.20078402v1)
+
+[COVID-19 Antibody Seroprevalence in Santa Clara County, California](https://www.medrxiv.org/content/10.1101/2020.04.14.20062463v1)
+
+[Estimating COVID-19 Antibody Seroprevalence in Santa Clara County, California. A re-analysis of Bendavid et al.](https://www.medrxiv.org/content/10.1101/2020.04.24.20078824v1)
+
+[Estimation of SARS-CoV-2 infection fatality rate by real-time antibody screening of blood donors](https://www.medrxiv.org/content/10.1101/2020.04.24.20075291v1)
+
+[Estimating population immunity without serological testing](https://www.medrxiv.org/content/10.1101/2020.04.23.20076786v1)
+
 [Presence of SARS-CoV-2 reactive T cells in COVID-19 patients and healthy donors](https://www.medrxiv.org/content/10.1101/2020.04.17.20061440v1)
 
 [SARS‐CoV‐2 Seroconversion in Humans: A Detailed Protocol for a Serological Assay, Antigen Production, and Test Setup](https://currentprotocols.onlinelibrary.wiley.com/doi/full/10.1002/cpmc.100)
+
+[Test performance evaluation of SARS-CoV-2 serological assays](https://www.medrxiv.org/content/10.1101/2020.04.25.20074856v1)
+
+[The potential danger of suboptimal antibody responses in COVID-19](https://www.nature.com/articles/s41577-020-0321-6)
+
+[Towards the next phase: evaluation of serological assays for diagnostics and exposure assessment](https://www.medrxiv.org/content/10.1101/2020.04.23.20077156v1)
+
 
 <p align="right">
   <a href="#covid-19" title="Up">
