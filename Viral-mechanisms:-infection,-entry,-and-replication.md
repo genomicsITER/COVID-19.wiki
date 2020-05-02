@@ -134,6 +134,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 [Meplazumab treats COVID-19 pneumonia: an open-labelled, concurrent controlled add-on clinical trial](https://www.medrxiv.org/content/10.1101/2020.03.21.20040691v1)
 
+[Molecular characterization of SARS-CoV-2 in the first COVID-19 cluster in France reveals an amino-acid deletion in nsp2 (Asp268Del)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7142683/)
+
 [Origin and evolution of pathogenic coronaviruses](https://www.nature.com/articles/s41579-018-0118-9)
 
 [Pandemics: spend on surveillance, not prediction](https://www.nature.com/articles/d41586-018-05373-w)
@@ -174,6 +176,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 [Single-cell analysis of human lung epithelia reveals concomitant expression of the SARS-CoV-2 receptor ACE2 with multiple virus receptors and scavengers in alveolar type II cells](https://www.biorxiv.org/content/10.1101/2020.04.16.045617v1)
 
+[Structural basis for inhibition of the RNA-dependent RNA polymerase from SARS-CoV-2 by remdesivir](https://science.sciencemag.org/content/early/2020/04/30/science.abc1560)
+
 [Structural basis of receptor cognition by SARS-CoV-2](https://www.nature.com/articles/s41586-020-2179-y)
 
 [Structural Basis of SARS-CoV-2 Spike Protein Priming by TMPRSS2](https://www.biorxiv.org/content/10.1101/2020.04.21.052639v1)
@@ -183,8 +187,6 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 [Structural interactions between pandemic SARS-CoV-2 spike glycoprotein and human Furin protease](https://www.biorxiv.org/content/10.1101/2020.04.10.036533v1)
 
 [Structure, Function, and Antigenicity of the SARS-CoV-2 Spike Glycoprotein](https://www.sciencedirect.com/science/article/pii/S0092867420302622)
-
-[Structural basis for inhibition of the RNA-dependent RNA polymerase from SARS-CoV-2 by remdesivir](https://science.sciencemag.org/content/early/2020/04/30/science.abc1560)
 
 [Structure of replicating SARS-CoV-2 polymerase](https://www.biorxiv.org/content/10.1101/2020.04.27.063180v1)
 
@@ -211,6 +213,10 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 [Tracking virus outbreaks in the twenty-first century](https://www.nature.com/articles/s41564-018-0296-2)
 
 [Understanding SARS-CoV-2-Mediated Inflammatory Responses: From Mechanisms to Potential Therapeutic Tools](https://link.springer.com/article/10.1007%2Fs12250-020-00207-4)
+
+[Viral dynamics in mild and severe cases of COVID-19](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30232-2/fulltext)
+
+[Viral load of SARS-CoV-2 in clinical samples](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30113-4/fulltext)
 
 [We shouldn’t worry when a virus mutates during disease outbreaks](https://www.nature.com/articles/s41564-020-0690-4)
 
