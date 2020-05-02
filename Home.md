@@ -25,6 +25,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 # Table of contents #
 <ul>
+
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Book-chapters">Book chapters</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Bioinformatics-Pipelines">Bioinformatic Pipelines</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Clinical-Trials">Clinical Trials and Pharmacological Treatments</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Diagnostics">Diagnostics</a></li>
