@@ -27,14 +27,16 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [COVID-19 Clinical Research Coalition](https://covid19crc.org/)
 
-[COVID-Zero Coalition](https://wellcome.ac.uk/what-we-do/our-work/coronavirus-covid-19/investment/covid-zero)
-
 [COVID Human Genetic Effort](https://www.covidhge.com/)
 <p align="center">
     <a href="https://www.covidhge.com/">
       <img src="https://images.squarespace-cdn.com/content/v1/5e7bb93fa060854b1a204f9a/1585618859125-Q41LFBN0HJ30OTPJC2FT/ke17ZwdGBToddI8pDm48kHf62bRcj8g5xu3PjqRtWb5Zw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZUJFbgE-7XRK3dMEBRBhUpzVvhhfg18jv7JFa1V4i-BVDEgkDMV135pHH45GHFhanv1h3j41qTAPGVXHKsjsg_U/COVID+Human+Genetic+Effort+Logo?format=750w" width="20%"/>
     </a> 
 </p>
+
+[COVID-19 Testing Project](https://covidtestingproject.org/index.html)
+
+[COVID-Zero Coalition](https://wellcome.ac.uk/what-we-do/our-work/coronavirus-covid-19/investment/covid-zero)
 
 [Crue Universidades Españolas, CSIC y Banco Santander lanzan el FONDO SUPERA COVID-19](http://www.crue.org/Comunicacion/Noticias/FONDOsuperaCOVID19.aspx)
 
@@ -47,6 +49,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Fast Funding for COVID-19 Science](https://fastgrants.org/)
 
 [Solicitud urgente de Expresiones de Interés para la financiacin extraordinaria de proyectos de investigacin sobre el SARS-CoV-2 y la enfermedad COVID-19, Ministerio de Ciencia e Innovacin, España](https://www.isciii.es/QueHacemos/Financiacion/Paginas/SolicitudExpresionesInteresCoVid19.aspx#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=solicitud-urgente-de-expresiones-de-interes-para-la-financiacion-extraordinaria-de-proyectos-de-investigacion-sobre-el-sars-cov-2-y-la-enfermedad-covid19)
+
+[SPHERES. USA-CDC SARS-CoV-2 Sequencing for Public Health Emergency Response, Epidemiology and Surveillance (SPHERES)](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/spheres.html)
 
 [The Open COVID Pledge](https://opencovidpledge.org/)
 <p align="center">
