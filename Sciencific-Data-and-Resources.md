@@ -67,6 +67,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [COVID-19 Collaboration Platform](https://covidcp.org/)
 
+[COVID-19 Data Hub. Funded by the Institute for Data Valorization IVADO, Canada](https://covid19datahub.io/)
+
 [Coronavirus Structural Task Force](https://github.com/thorn-lab/coronavirus_structural_task_force)
 
 [COVID-19 3D visualizer](https://www.covidvisualizer.com/)
