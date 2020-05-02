@@ -56,6 +56,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [COVID-19 Testing Project](https://covidtestingproject.org/index.html)
 
 [COVID-Zero Coalition](https://wellcome.ac.uk/what-we-do/our-work/coronavirus-covid-19/investment/covid-zero)
+<p align="center">
+    <a href="https://wellcome.ac.uk/what-we-do/our-work/coronavirus-covid-19/investment/covid-zero">
+      <img src="https://wellcome.ac.uk/sites/default/files/covid-zero-header-03.jpg" width="20%"/>
+    </a> 
+</p>
 
 [Crue Universidades Españolas, CSIC y Banco Santander lanzan el FONDO SUPERA COVID-19](http://www.crue.org/Comunicacion/Noticias/FONDOsuperaCOVID19.aspx)
 
