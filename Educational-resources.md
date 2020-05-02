@@ -21,11 +21,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <a name="Educational resources"></a>
 ## Educational resources ##
-[Harvard Medical School MEDICAL STUDENT COVID-19 CURRICULUM](https://docs.google.com/document/d/13JfRRw1GEIKz4JCde8WcQBCHnu-7nn11P_z0dHov1eA/preview#)
 
 [Actualización sobre la situación de la COVID-19, Dr. Josep Maria Miró](https://www.youtube.com/watch?v=VcURN4NnaJI)
 
 [#AprendeBioinformáticaEnCasa](https://bioinfogp.cnb.csic.es/courses/quedateencasa/)
+
+[Así es la lucha entre el sistema inmune y el coronavirus. El País](https://elpais.com/elpais/2020/04/20/ciencia/1587379836_984471.html)
+
 
 [Bioinformatics Training Resources for Experimentalists (and Friends)](https://jasondk.github.io/bioinformatics-edu/)
 
@@ -58,6 +60,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [SARS-CoV-2 (COVID-19) by the n. EPIDEMIOLOGY AND GLOBAL HEALTH MICROBIOLOGY AND INFECTIOUS DISEASE elife](https://elifesciences.org/articles/57309)
 
+[The race for coronavirus vaccines: a graphical guide](https://www.nature.com/articles/d41586-020-01221-y)
+
 [The woman who discovered the first coronavirus](https://www.bbc.com/news/uk-scotland-52278716)
 
 <p align="right">
@@ -65,4 +69,3 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
   </a>
 </p>
-
