@@ -53,8 +53,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Recomendaciones Institucionales de la Sociedad Española de Enfermedades Infeccionas y Microbiología Clínica (SEIMC)](https://seimc.org/documentos-cientificos/recomendaciones-institucionales) 
 
-[USA CDC Clean & Disinfect
-Interim Recommendations for US Households with Suspected/Confirmed Coronavirus Disease 2019](https://www.cdc.gov/coronavirus/2019-ncov/prepare/cleaning-disinfection.html) 
+[SEI Sociedad Española de Inmunología: test de detección de anticuerpos, pruebas de anticuerpos anti SARS-CoV-2 y diagnóstico de infección por SARS-CoV-2](https://www.inmunologia.org/Upload/Documents/1/5/2/1529.pdf)
+
+[USA CDC Clean & Disinfect Interim Recommendations for US Households with Suspected/Confirmed Coronavirus Disease 2019](https://www.cdc.gov/coronavirus/2019-ncov/prepare/cleaning-disinfection.html) 
 
 [SemiSyuc](https://semicyuc.org/covid-19/#Documentos)     |     [Plan de Contingencia para los Servicios de Medicina Intensiva frente a la pandemia COVID-19](https://semicyuc.org/wp-content/uploads/2020/03/Plan-Contingencia-COVID-19.pdf) 
 
