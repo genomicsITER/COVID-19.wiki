@@ -27,6 +27,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [A protocol for massively parallel diagnosis and genome sequencing of SARS-CoV-](https://www.protocols.io/view/a-protocol-for-massively-parallel-diagnosis-and-ge-betrjem6)
 
+[A rapid, low cost, and highly sensitive SARS-CoV-2 diagnostic based on whole genome sequencing](https://www.biorxiv.org/content/10.1101/2020.04.25.061499v1)
+
 [A Scalable, Easy-to-Deploy, Protocol for Cas13-Based Detection of SARS-CoV-2 Genetic Material](https://www.biorxiv.org/content/10.1101/2020.04.20.052159v1)
 
 [A simple colorimetric molecular detection of novel coronavirus (COVID-19), an essential diagnostic tool for pandemic screening](https://www.medrxiv.org/content/10.1101/2020.04.10.20060293v1)
@@ -67,6 +69,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Estimating false-negative detection rate of SARS-CoV-2 by RT-PCR](https://www.medrxiv.org/content/10.1101/2020.04.05.20053355v1)
 
+[Evaluation of WHO listed COVID-19 qPCR primers and probe in silico with 375 SERS-CoV-2 full genome sequences](https://www.medrxiv.org/content/10.1101/2020.04.22.20075697v1)
+
 [FALSE-NEGATIVE RESULTS OF INITIAL RT-PCR ASSAYS FOR COVID-19: A SYSTEMATIC REVIEW](https://www.medrxiv.org/content/10.1101/2020.04.16.20066787v1)
 
 [Fast SARS-CoV-2 detection by RT-qPCR in preheated nasopharyngeal swab samples](https://www.medrxiv.org/content/10.1101/2020.04.08.20058495v1)
@@ -75,13 +79,21 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Increased PCR screening capacity using a multi-replicate pooling scheme](https://www.medrxiv.org/content/10.1101/2020.04.16.20067603v1)
 
+[In silico analysis of RT-qPCR designs recommended by WHO for detection of SARS-CoV-2 and a commercial kit validated following UNE/EN ISO 17025:2005 and two reference laboratories](https://www.biorxiv.org/content/10.1101/2020.04.27.065383v1)
+
+[Large-scale, in-house production of viral transport media to support SARS-CoV-2 PCR testing in a multi-hospital healthcare network during the COVID-19 pandemic](https://www.medrxiv.org/content/10.1101/2020.04.29.20085514v1)
+
 [Molecular Detection of SARS-CoV-2 in Formalin Fixed Paraffin Embedded Specimens](https://www.biorxiv.org/content/10.1101/2020.04.21.042911v1)
 
 [Non-specific Primers Reveal False-negative Risk in Detection of COVID-19 Infections](https://www.medrxiv.org/content/10.1101/2020.04.07.20056804v1)
 
 [Optimization of SARS-CoV-2 detection by RT-QPCR without RNA extraction](biorxiv.org/cgi/content/short/2020.04.06.028902)
 
+[Overcoming the bottleneck to widespread testing: A rapid review of nucleid acid testing approaches for COVID-19 detection](https://gitlab.com/tjian-darzacq-lab/covid19_review/-/blob/master/COVID19_review_V7.pdf)
+
 [Pooled RNA extraction and PCR assay for efficient SARS-CoV-2 detection](https://www.medrxiv.org/content/10.1101/2020.04.17.20069062v1)
+
+[Pooled RNA sample reverse transcriptase real time PCR assay for SARS CoV-2 infection: a reliable, faster and economical method](https://www.medrxiv.org/content/10.1101/2020.04.25.20079095v1)
 
 [Portable and accurate diagnostics for COVID-19: Combined use of the miniPCR thermocycler and a well-plate reader for SARS-Co2 virus detection](https://www.medrxiv.org/content/10.1101/2020.04.03.20052860v1)
 
@@ -99,7 +111,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Rapid Molecular Detection of SARS-CoV-2 (COVID-19) Virus RNA Using Colorimetric LAMP](https://www.medrxiv.org/content/10.1101/2020.02.26.20028373v1)
 
+[Reconstructed diagnostic sensitivity and specificity of the RT-PCR test for COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.24.20078949v1)
+
 [Report from the American Society for Microbiology COVID-19 International Summit, 23 March 2020: Value of Diagnostic Testing for SARS–CoV-2/COVID-19](https://mbio.asm.org/content/11/2/e00722-20)
+
+[Resilient SARS-CoV-2 diagnostics workflows including viral heat inactivation](https://www.medrxiv.org/content/10.1101/2020.04.22.20074351v1)
 
 [Reverse-transcription quantitative PCR directly from cells without RNA extraction and without isothermal reverse-transcription: a ‘zero-step’ RT-qPCR protocol](https://academic.oup.com/biomethods/article/2/1/bpx008/3858804)
 
@@ -110,6 +126,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Saliva is more sensitive for SARS-CoV-2 detection in COVID-19 patients than nasopharyngeal swabs](https://www.medrxiv.org/content/10.1101/2020.04.16.20067835v1)
 
 [SARS-CoV-2 detection with CRISPR diagnostics](https://www.biorxiv.org/content/10.1101/2020.04.10.023358v1)
+
+[SARS-CoV-2 Detection Using an Isothermal Amplification Reaction and a Rapid, Inexpensive Protocol for Sample Inactivation and Purification](https://www.medrxiv.org/content/10.1101/2020.04.23.20076877v1)[Smart Pooled sample Testing for COVID-19: A Possible Solution for Sparsity of Test Kits](https://www.medrxiv.org/content/10.1101/2020.04.21.20044594v1)
+
+[Sequential informed pooling approach to detect SARS-CoV2 infection](https://www.medrxiv.org/content/10.1101/2020.04.24.20077966v1)
 
 [The Potential Use of Unprocessed Sample for RT-qPCR Detection of COVID-19 without an RNA Extraction Step](https://www.biorxiv.org/content/10.1101/2020.04.06.028811v1)
 
