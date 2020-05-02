@@ -164,6 +164,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 [SARS-CoV-2 Life Cycle: Stages and Inhibition Targets](https://www.antibodies-online.com/resources/18/5410/sars-cov-2-life-cycle-stages-and-inhibition-targets/)
 
+[SARS-CoV-2 productively infects human gut enterocytes](https://science.sciencemag.org/content/early/2020/04/30/science.abc1669)
+
 [SARS-CoV-2 receptor ACE2 and TMPRSS2 are predominantly expressed in a transient secretory cell type in subsegmental bronchial branches](https://www.biorxiv.org/content/10.1101/2020.03.13.991455v3)
 
 [SARS-CoV-2 receptor ACE2 and TMPRSS2 are primarily expressed in bronchial transient secretory cells](https://www.ncbi.nlm.nih.gov/pubmed/32246845)
@@ -181,6 +183,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 [Structural interactions between pandemic SARS-CoV-2 spike glycoprotein and human Furin protease](https://www.biorxiv.org/content/10.1101/2020.04.10.036533v1)
 
 [Structure, Function, and Antigenicity of the SARS-CoV-2 Spike Glycoprotein](https://www.sciencedirect.com/science/article/pii/S0092867420302622)
+
+[Structural basis for inhibition of the RNA-dependent RNA polymerase from SARS-CoV-2 by remdesivir](https://science.sciencemag.org/content/early/2020/04/30/science.abc1560)
 
 [Structure of replicating SARS-CoV-2 polymerase](https://www.biorxiv.org/content/10.1101/2020.04.27.063180v1)
 
