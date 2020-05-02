@@ -43,7 +43,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [ERS COVID-19 resource centre](https://www.ersnet.org/the-society/news/novel-coronavirus-outbreak--update-and-information-for-healthcare-professionals)
 
-[NEJM Jornal Watch](https://www.jwatch.org/covid-19)
+[NEJM Journal Watch](https://www.jwatch.org/covid-19)
 
 <hr>
 
