@@ -40,6 +40,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
+[Fichas InfoSEV de la Sociedad Española de Virología con información básica para dar respuesta a las preguntas más frecuentes sobre el coronavirus SARS-CoV-2 y la enfermedad COVID-19](http://sevirologia.es/2020/04/02/infosev-preguntas-y-respuestas-sobre-covid-9-y-sars-cov-2/)
+
 [Novel Coronavirus (COVID-19): The American Thoracic Society (ATS) Response](https://www.thoracic.org/professionals/clinical-resources/disease-related-resources/novel-coronavirus.php)
 <p align="center">
     <a href="https://www.thoracic.org/professionals/clinical-resources/disease-related-resources/novel-coronavirus.php" title="See this resource">
