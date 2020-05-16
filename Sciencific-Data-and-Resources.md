@@ -153,6 +153,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
+[ESTUDIO ENE-COVID19: PRIMERA RONDA. ESTUDIO NACIONAL DE SERO-EPIDEMIOLOGÍA DE LA INFECCIÓN POR SARS-COV-2 EN ESPAÑA. INFORME PRELIMINAR 13 DE MAYO DE 2020](https://www.mscbs.gob.es/gabinetePrensa/notaPrensa/pdf/13.05130520204528614.pdf)
+
 [ETE team modeling group ( MIVEGEC Laboratory , CNRS, IRD, University of Montpellier)](http://bioinfo-shiny.ird.fr:3838/COVIDSIM/)
 
 [European mortality monitoring: EUROMOMO](https://www.euromomo.eu/graphs-and-maps)
