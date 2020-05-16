@@ -32,21 +32,29 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [COVID-19 diagnosis and study of serum SARS-CoV-2 specific IgA, IgM and IgG by a quantitative and sensitive immunoassay](https://www.medrxiv.org/content/10.1101/2020.04.17.20064907v1)
 
+[Critically ill SARS-CoV-2 patients display lupus-like hallmarks of extrafollicular B cell activation](https://www.medrxiv.org/content/10.1101/2020.04.29.20083717v1)
+
 [Diagnosis of the Coronavirus disease (COVID-19): rRT-PCR or CT?](https://www.sciencedirect.com/science/article/pii/S0720048X20301509)
 
 [Distinguishing COVID-19 from influenza pneumonia in the early stage through CT imaging and clinical features](https://www.medrxiv.org/content/10.1101/2020.04.17.20061242v1)
 
 [Development of Reverse Transcription Loop-Mediated Isothermal Amplification Assays Targeting SARS-CoV-2](https://www.sciencedirect.com/science/article/pii/S1525157820300908)
 
-[Imaging of coronavirus disease 2019: A Chinese expert consensus statement. Review](https://www.sciencedirect.com/science/article/pii/S0720048X20301972)
-
 [Evaluation of coronavirus in tears and conjunctival secretions of patients with SARS‐CoV‐2 infection](https://onlinelibrary.wiley.com/doi/full/10.1002/jmv.25725)
 
 [Failed detection of the full-length genome of SARS-CoV-2 by ultra-deep sequencing from the recovered and discharged patients retested viral PCR positive](https://www.medrxiv.org/content/10.1101/2020.03.27.20043299v1)
 
+[Imaging of coronavirus disease 2019: A Chinese expert consensus statement. Review](https://www.sciencedirect.com/science/article/pii/S0720048X20301972)
+
+[Interpreting a covid-19 test result](https://www.bmj.com/content/369/bmj.m1808)
+
+[PCR Assays Turned Positive in 25 Discharged COVID-19 Patients](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa398/5817588)
+
 [Positive RT-PCR Test Results in Patients Recovered From COVID-19](https://jamanetwork.com/journals/jama/fullarticle/2762452)
 
 [Positive RT-PCR tests among discharged COVID-19 patients in Shenzhen, China](https://www.cambridge.org/core/journals/infection-control-and-hospital-epidemiology/article/positive-rtpcr-tests-among-discharged-covid19-patients-in-shenzhen-china/87EC1B29B2C3EE6730F4CF795DB4F7D7)
+
+[Predictive value of sudden olfactory loss in the diagnosis of COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.27.20081356v1)
 
 [Presymptomatic SARS-CoV-2 Infections and Transmission in a Skilled Nursing Facility](https://www.nejm.org/doi/full/10.1056/NEJMoa2008457)
 
@@ -62,7 +70,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Seven discharged patients turning positive again for SARS-CoV-2 on quantitative RT-PCR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7151314/)
 
-
+[Variation in False-Negative Rate of Reverse Transcriptase Polymerase Chain Reaction–Based SARS-CoV-2 Tests by Time Since Exposure](https://www.acpjournals.org/doi/10.7326/M20-1495)
 
 <p align="right">
   <a href="#covid-19" title="Up">
