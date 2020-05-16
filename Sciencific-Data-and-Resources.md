@@ -174,9 +174,14 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
-[European Lung Foundation COVID-1) data center](https://www.europeanlung.org/covid-19/)
+[European Lung Foundation COVID-19) data center](https://www.europeanlung.org/covid-19/)
 
-[European Virus Archive](https://www.european-virus-archive.com/)
+[European Virus Archive Global](https://www.european-virus-archive.com/)
+<p align="center">
+    <a href="https://www.european-virus-archive.com/" title="See this resource">
+      <img src="https://www.european-virus-archive.com/sites/default/files/LOGO_EVAG.svg" width="25%"/>
+    </a> 
+</p>
 
 [Evolución del coronavirus (COVID-19) en Euskadi](https://opendata.euskadi.eus/catalogo/-/evolucion-del-coronavirus-covid-19-en-euskadi/) 
 <p align="center">
