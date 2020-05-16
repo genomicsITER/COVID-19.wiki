@@ -42,7 +42,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Fichas InfoSEV de la Sociedad Española de Virología con información básica para dar respuesta a las preguntas más frecuentes sobre el coronavirus SARS-CoV-2 y la enfermedad COVID-19](http://sevirologia.es/2020/04/02/infosev-preguntas-y-respuestas-sobre-covid-9-y-sars-cov-2/)
 
-[How COVID-19 is changing the world: a statistical perspective]](https://covid-19-response.unstatshub.org/data-solutions/report-ccsa/)
+[How COVID-19 is changing the world: a statistical perspective](https://covid-19-response.unstatshub.org/data-solutions/report-ccsa/)
 
 [NIH COVID-19 Treatment Guidelines](https://www.covid19treatmentguidelines.nih.gov/whats-new/)
 
