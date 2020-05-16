@@ -25,7 +25,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [A gene locus that controls expression of ACE2 in virus infection](https://www.medrxiv.org/content/10.1101/2020.04.26.20080408v1)
 
-[A novel bat coronavirus closely related to SARS-CoV-2 contains natural insertions at the S1/S2 cleavage site of the spike protein](hhttps://www.sciencedirect.com/science/article/pii/S096098222030662X)
+[A novel bat coronavirus closely related to SARS-CoV-2 contains natural insertions at the S1/S2 cleavage site of the spike protein](https://www.sciencedirect.com/science/article/pii/S096098222030662X)
 
 [Another Decade, Another Coronavirus](https://www.nejm.org/doi/full/10.1056/NEJMe2001126)
 
