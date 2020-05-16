@@ -19,7 +19,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-> May 2, 2020 updates: a new major update with 86 new entries and a new section on Book chapters, as follows: Book chapters (5), Clinical (1), Data sources (1), Diagnostics (16), Epidemiology (12), Genomics (9), Journal COVID-19 hubs (5), Maths (1), Respirators and other PPE (1), Projects and Calls (2), Media (1), PCR and related stuff (10), Preprints and Published literature (1), Seroprevalence (9), Viral mechanisms (10), and Education (2). Enjoy the reading! ;=)
+> May 16, 2020 updates: a new major update with 69 new entries as follows: a new section, Clinical stuff, including the first COVID-19 autopsies (10), Data sources (10), Diagnostics (10), Epidemiology (5), Genomics (9), Maths (1), Respirators and other PPE (1), Media (2), PCR and related stuff (4), Preprints and Published literature (2), Seroprevalence (7), and Viral mechanisms (8). Enjoy the reading! ;=)
 
 > Use the "Home" button to move up between sections and the ToC.
 
@@ -29,6 +29,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Book-chapters">Book chapters</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Bioinformatics-Pipelines">Bioinformatic Pipelines</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Clinical-Trials">Clinical Trials and Pharmacological Treatments</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Clinics">Clinics</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Diagnostics">Diagnostics</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Educational-resources">Educational resources</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Epidemiology">Epidemiology</a></li> 
