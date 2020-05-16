@@ -23,9 +23,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 ## Epidemiology ##
 > Section to highlight interesting facts about the Epidemiology of the virus
 
-## Epidemiology ##
-
 [A “One-Health” approach for diagnosis and molecular characterization of SARS-CoV-2 in Italy](https://www.sciencedirect.com/science/article/pii/S2352771420300823)
+
+[‘All In’: A Pragmatic Framework for COVID-19 Testing and Action on a Global Scale](https://www.embopress.org/doi/epdf/10.15252/emmm.202012634)
 
 [Analysis of the impact of lockdown on the evolution Covid-19 epidemics in Spain](https://www.medrxiv.org/content/10.1101/2020.04.18.20070862v1)
 
@@ -37,9 +37,15 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [COVID-19 Outbreak Associated with Air Conditioning in Restaurant, Guangzhou, China, 2020](https://wwwnc.cdc.gov/eid/article/26/7/20-0764-f1)
 
+[Detection of SARS-CoV-2 RNA on public surfaces in a densely populated urban area of Brazil](https://www.medrxiv.org/content/10.1101/2020.05.07.20094631v1
+
 [Early detection of superspreaders by mass group pool testing can mitigate COVID-19 pandemic](https://www.medrxiv.org/content/10.1101/2020.04.22.20076166v1)
 
 [Estimating the probability of New Zealand regions being free from COVID-19 using a stochastic SEIR model](https://www.medrxiv.org/content/10.1101/2020.04.20.20073304v1)
+
+[Estimation of SARS-CoV-2 emissions from non-symptomatic cases](https://www.medrxiv.org/content/10.1101/2020.04.27.20081398v1)
+
+[Estimates of the ongoing need for social distancing and control measures post-"lockdown" from trajectories of COVID-19 cases and mortality](https://www.medrxiv.org/content/10.1101/2020.04.26.20080994v2)
 
 [Evolving Epidemiology and Impact of Non-pharmaceutical Interventions on the Outbreak of Coronavirus Disease 2019 in Wuhan, China](https://www.medrxiv.org/content/10.1101/2020.03.03.20030593v1)
 
@@ -55,6 +61,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Relationship between COVID-19 death toll doubling time and national BCG vaccination policy](https://www.medrxiv.org/content/10.1101/2020.04.06.20055251v2)
 
+[Scientists are drowning in COVID-19 papers. Can new tools keep them afloat?](https://www.sciencemag.org/news/2020/05/scientists-are-drowning-covid-19-papers-can-new-tools-keep-them-afloat)
+
 [Temporal variation in transmission during the COVID-19 outbreak](https://epiforecasts.io/covid/reports.html)
 
 [The fate of house cats during the COVID-19 pandemic](https://www.sciencedirect.com/science/article/pii/S1286457920300733)
@@ -62,6 +70,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [The incubation period of COVID-19: A rapid systematic review and meta-analysis of observational research](https://www.medrxiv.org/content/10.1101/2020.04.24.20073957v1)
 
 [Why does COVID-19 case fatality rate vary among countries?](https://www.medrxiv.org/content/10.1101/2020.04.17.20069393v1)
+
 
 <p align="right">
   <a href="#covid-19" title="Up">
