@@ -269,6 +269,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [PolyMath COVID-19 dataset clearinghouse](http://michaelnielsen.org/polymath1/index.php?title=COVID-19_dataset_clearinghouse)
 
+[Rivas Lab analysis of existing data](https://biobankengine.shinyapps.io/covid19/)
+
+[SARS-CoV-2 Alignment Screen](https://macman123.shinyapps.io/ugi-scov2-alignment-screen/)
+
 [SARS-CoV-2 Galaxy Project](https://github.com/galaxyproject/SARS-CoV-2) 
 <p align="center">
     <a href="https://github.com/galaxyproject/SARS-CoV-2" title="See this resource">
