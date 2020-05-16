@@ -25,6 +25,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [A gene locus that controls expression of ACE2 in virus infection](https://www.medrxiv.org/content/10.1101/2020.04.26.20080408v1)
 
+[A novel bat coronavirus closely related to SARS-CoV-2 contains natural insertions at the S1/S2 cleavage site of the spike protein](hhttps://www.sciencedirect.com/science/article/pii/S096098222030662X)
+
 [Another Decade, Another Coronavirus](https://www.nejm.org/doi/full/10.1056/NEJMe2001126)
 
 [A single-cell atlas of the peripheral immune response to severe COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.17.20069930v1)
@@ -59,7 +61,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Characterization of intra-host SARS-CoV-2 variants improves phylogenomic reconstruction and may reveal functionally convergent mutations](https://www.biorxiv.org/content/10.1101/2020.04.22.044404v1)
 
-
 [Characterisation of the transcriptome and proteome of SARS-CoV-2 using direct RNA sequencing and tandem mass spectrometry reveals evidence for a cell passage induced in-frame deletion in the spike glycoprotein that removes the furin-like cleavage site](https://www.biorxiv.org/content/10.1101/2020.03.22.002204v1)
 
 [Characterization of spike glycoprotein of SARS-CoV-2 on virus entry and its immune cross-reactivity with SARS-CoV](https://www.nature.com/articles/s41467-020-15562-9)
@@ -73,6 +74,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Comparison of Commercially Available and Laboratory Developed Assays for in vitro Detection of SARS-CoV-2 in Clinical Laboratories](https://www.medrxiv.org/content/10.1101/2020.04.24.20074559v1)
 
 [Complement as a target in COVID-19?](https://www.nature.com/articles/s41577-020-0320-7)
+
+[Comprehensive characterization of N- and O- glycosylation of SARS-CoV-2 human receptor angiotensin converting enzyme 2](https://www.biorxiv.org/content/10.1101/2020.05.01.071688v1)
 
 [Coronavirus envelope protein: current knowledge](https://virologyj.biomedcentral.com/articles/10.1186/s12985-019-1182-0)
 
@@ -94,9 +97,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Enhanced isolation of SARS-CoV-2 by TMPRSS2-expressing cells](https://www.pnas.org/content/117/13/7001)
 
-[Evolutionary stasis of viruses?](https://www.nature.com/articles/s41579-019-0168-7)
+[Evidence of the COVID-19 Virus Targeting the CNS: Tissue Distribution, Host–Virus Interaction, and Proposed Neurotropic Mechanisms](https://pubs.acs.org/doi/10.1021/acschemneuro.0c00122)
 
-[Reply to ‘Evolutionary stasis of viruses?’](https://www.nature.com/articles/s41579-019-0169-6)
+[Evolutionary stasis of viruses?](https://www.nature.com/articles/s41579-019-0168-7)   |   [Reply to ‘Evolutionary stasis of viruses?’](https://www.nature.com/articles/s41579-019-0169-6)
 
 [Estimating SARS-CoV-2 seroprevalence and epidemiological parameters with uncertainty from serological surveys](https://www.medrxiv.org/content/10.1101/2020.04.15.20067066v1)
 
@@ -112,7 +115,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Human ACE2 receptor polymorphisms predict SARS-CoV-2 susceptibility](https://www.biorxiv.org/content/10.1101/2020.04.07.024752v1)
 
+[Infection of dogs with SARS-CoV-2](https://www.nature.com/articles/s41586-020-2334-5)
+
 [Individual variation of the SARS-CoV2 receptor ACE2 gene expression and regulation](https://www.preprints.org/manuscript/202003.0191/v1)
+
+[Immune mechanisms of pulmonary intravascular coagulopathy in COVID-19 pneumonia](https://www.thelancet.com/journals/lanrhe/article/PIIS2665-9913(20)30121-1/fulltext)
 
 [Immunoglobulin fragment F(ab')2 against RBD potently neutralizes SARS-CoV-2 in vitro](https://www.biorxiv.org/content/10.1101/2020.04.07.029884v1)
 
@@ -124,6 +131,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 [Is COVID-19 receiving ADE from other coronaviruses?](https://www.sciencedirect.com/science/article/pii/S1286457920300344)
 
 [Isolation and characterization of SARS-CoV-2 from the first US COVID-19 patient](https://www.biorxiv.org/content/10.1101/2020.03.02.972935v2)
+
+[Isolation of SARS-CoV-2-related coronavirus from Malayan pangolins](https://www.nature.com/articles/s41586-020-2313-x)
 
 [Mechanistic modeling of the SARS-CoV-2 disease map](https://www.biorxiv.org/content/10.1101/2020.04.12.025577v1)
 <p align="center">
@@ -147,6 +156,9 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 [Prisoners of war — host adaptation and its constraints on virus evolution](https://www.nature.com/articles/s41579-018-0120-2)
 
 [Probable Pangolin Origin of SARS-CoV-2 Associated with the COVID-19 Outbreak](https://linkinghub.elsevier.com/retrieve/pii/S0960-9822(20)30360-2)
+
+[Profile of a killer: the complex biology powering the coronavirus pandemic](https://www.nature.com/articles/d41586-020-01315-7)
+pii/S096098222030662X)
 
 [Ready, Set, Fuse! The Coronavirus Spike Protein and Acquisition of Fusion Competence](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3347323/)
 
@@ -192,7 +204,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 [Structure of the SARS-CoV-2 spike receptor-binding domain bound to the ACE2 receptor](https://www.nature.com/articles/s41586-020-2180-5)
 
-[Susceptibility of ferrets, cats, dogs, and different domestic animals to SARS-coronavirus-2](https://www.biorxiv.org/content/10.1101/2020.03.30.015347v1)
+[Susceptibility of ferrets, cats, dogs, and different domestic animals to SARS-coronavirus-2](https://science.sciencemag.org/content/early/2020/04/07/science.abb7015.full)
 
 [Targeting the Endocytic Pathway and Autophagy Process as a Novel Therapeutic Strategy in COVID-19](https://www.ijbs.com/v16p1724.htm)
 
@@ -213,6 +225,8 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 [Tracking virus outbreaks in the twenty-first century](https://www.nature.com/articles/s41564-018-0296-2)
 
 [Understanding SARS-CoV-2-Mediated Inflammatory Responses: From Mechanisms to Potential Therapeutic Tools](https://link.springer.com/article/10.1007%2Fs12250-020-00207-4)
+
+[Unveiling diffusion pattern and structural impact of the most invasive SARS-CoV-2 spike mutation](https://www.biorxiv.org/content/10.1101/2020.05.14.095620v1)
 
 [Viral dynamics in mild and severe cases of COVID-19](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(20)30232-2/fulltext)
 
