@@ -58,6 +58,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <hr>
 
+
 [A case of SARS-CoV-2 carrier for 32 days with several times false negative nucleic acid tests](https://www.medrxiv.org/content/10.1101/2020.03.31.20045401v1)
 
 [A contingency plan for the management of the 2019 novel coronavirus outbreak in neonatal intensive care units](https://www.thelancet.com/journals/lanchi/article/PIIS2352-4642(20)30040-7/fulltext) 
@@ -147,6 +148,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Managing neonates with respiratory failure due to SARS-CoV-2](https://www.thelancet.com/journals/lanchi/article/PIIS2352-4642(20)30073-0/fulltext) 
 [Novel 2019 coronavirus genome](http://virological.org/t/novel-2019-coronavirus-genome/319) 
 
+[Median-joining network analysis of SARS-CoV-2 genomes is neither phylogenetic nor evolutionary](https://www.pnas.org/content/early/2020/05/06/2007062117)
+
 [Molecular Diagnosis of a Novel Coronavirus (2019-nCoV) Causing an Outbreak of Pneumonia](https://academic.oup.com/clinchem/advance-article/doi/10.1093/clinchem/hvaa029/5719336) 
 
 [Nature Special Report. Special report: The simulations driving the world’s response to COVID-19. How epidemiologists rushed to model the coronavirus pandemic](https://www.nature.com/articles/d41586-020-01003-6)
@@ -169,6 +172,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [SARS-CoV-2 neutralizing serum antibodies in cats: a serological investigation](https://www.biorxiv.org/content/10.1101/2020.04.01.021196v1)
 
+[Scientists are drowning in COVID-19 papers. Can new tools keep them afloat?](https://www.sciencemag.org/news/2020/05/scientists-are-drowning-covid-19-papers-can-new-tools-keep-them-afloat)
+
 [Severe Acute Respiratory Syndrome Coronavirus 2 RNA Detected in Blood Donations](https://wwwnc.cdc.gov/eid/article/26/7/20-0839_article)
 
 [Spread of SARS-CoV-2 in the Icelandic Population](https://www.nejm.org/doi/full/10.1056/NEJMoa2006100)
@@ -184,6 +189,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Substantial undocumented infection facilitates the rapid dissemination of novel coronavirus (SARS-CoV2)](https://science.sciencemag.org/content/early/2020/03/24/science.abb3221)
 
 [Temporal dynamics in viral shedding and transmissibility of COVID-19](https://www.nature.com/articles/s41591-020-0869-5)
+
+[The Current and Future State of Vaccines, Antivirals and Gene Therapies Against Emerging Coronaviruses](https://www.frontiersin.org/articles/10.3389/fmicb.2020.00658/full)
 
 [The convalescent sera option for containing COVID-19](https://www.jci.org/articles/view/138003/pdf)
 
@@ -204,7 +211,6 @@ The Story of SARS, MERS, and Now COVID-19](https://academic.oup.com/ajcp/article
 
 [Validation of a Lysis Buffer Containing 4 M Guanidinium Thiocyanate (GITC)/ Triton X-100 for Extraction of SARS-CoV-2 RNA for COVID-19 Testing: Comparison of Formulated Lysis Buffers Containing 4 to 6 M GITC, Roche External Lysis Buffer and Qiagen RTL Lysis Buffer](https://www.medrxiv.org/content/10.1101/2020.04.05.20049346v1)
 [Virological assessment of hospitalized patients with COVID-2019](https://www.nature.com/articles/s41586-020-2196-x)
-
 <!--
 []()
 []()
