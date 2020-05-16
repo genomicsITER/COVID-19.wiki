@@ -56,6 +56,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Unraveling R0: Considerations for Public Health Applications](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3935673/)
 
+[Wrong but Useful — What Covid-19 Epidemiologic Models Can and Cannot Tell Us](https://www.nejm.org/doi/full/10.1056/NEJMp2016822)
+
 <p align="right">
   <a href="#covid-19" title="Up">
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
