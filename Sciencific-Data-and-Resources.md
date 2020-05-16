@@ -203,6 +203,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Imperial College London reports](https://www.imperial.ac.uk/mrc-global-infectious-disease-analysis/news--wuhan-coronavirus/) 
 
+[INB/ELIXIR-ES nodes and TransBioNet members effort on COVID-19 research](https://inb-elixir.es/news/inbelixir-es-nodes-and-transbionet-members-effort-covid-19-research)
+
 [Informes MoMo (Sistema de Monitorización de la Mortalidad Diaria (Sistema MoMo) del Instituto de Salud Carlos III](https://www.isciii.es/QueHacemos/Servicios/VigilanciaSaludPublicaRENAVE/EnfermedadesTransmisibles/MoMo/Paginas/Informes-MoMo-2020.aspx)
 <p align="center">
     <a href="https://www.isciii.es/QueHacemos/Servicios/VigilanciaSaludPublicaRENAVE/EnfermedadesTransmisibles/MoMo/Paginas/Informes-MoMo-2020.aspx" title="See this resource">
