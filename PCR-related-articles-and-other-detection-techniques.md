@@ -25,6 +25,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 > Subsection dedicated to PCR (RT-qPCR) and related topics.
 <br />
 
+
 [A protocol for massively parallel diagnosis and genome sequencing of SARS-CoV-](https://www.protocols.io/view/a-protocol-for-massively-parallel-diagnosis-and-ge-betrjem6)
 
 [A rapid, low cost, and highly sensitive SARS-CoV-2 diagnostic based on whole genome sequencing](https://www.biorxiv.org/content/10.1101/2020.04.25.061499v1)
@@ -73,6 +74,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Evaluation of WHO listed COVID-19 qPCR primers and probe in silico with 375 SERS-CoV-2 full genome sequences](https://www.medrxiv.org/content/10.1101/2020.04.22.20075697v1)
 
+[Failure of the cobas® SARS-CoV-2 (Roche) E-gene assay is associated with a C-to-T transition at position 26340 of the SARS-CoV-2 genome](https://www.medrxiv.org/content/10.1101/2020.04.28.20083337v1)
+
 [FALSE-NEGATIVE RESULTS OF INITIAL RT-PCR ASSAYS FOR COVID-19: A SYSTEMATIC REVIEW](https://www.medrxiv.org/content/10.1101/2020.04.16.20066787v1)
 
 [Fast SARS-CoV-2 detection by RT-qPCR in preheated nasopharyngeal swab samples](https://www.medrxiv.org/content/10.1101/2020.04.08.20058495v1)
@@ -89,11 +92,15 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Molecular Detection of SARS-CoV-2 in Formalin Fixed Paraffin Embedded Specimens](https://www.biorxiv.org/content/10.1101/2020.04.21.042911v1)
 
+[Molecular detection of SARS-CoV-2 using a reagent-free approach](https://www.medrxiv.org/content/10.1101/2020.04.28.20083626v1)
+
 [Non-specific Primers Reveal False-negative Risk in Detection of COVID-19 Infections](https://www.medrxiv.org/content/10.1101/2020.04.07.20056804v1)
 
 [Optimization of SARS-CoV-2 detection by RT-QPCR without RNA extraction](biorxiv.org/cgi/content/short/2020.04.06.028902)
 
 [Overcoming the bottleneck to widespread testing: A rapid review of nucleid acid testing approaches for COVID-19 detection](https://gitlab.com/tjian-darzacq-lab/covid19_review/-/blob/master/COVID19_review_V7.pdf)
+
+[Performance of the rapid Nucleic Acid Amplification by Abbott ID NOW COVID-19 in nasopharyngeal swabs transported in viral media and dry nasal swabs, in a New York City academic institution](https://www.biorxiv.org/content/10.1101/2020.05.11.089896v1)
 
 [Pooled RNA extraction and PCR assay for efficient SARS-CoV-2 detection](https://www.medrxiv.org/content/10.1101/2020.04.17.20069062v1)
 
@@ -128,6 +135,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Saliva Sample as a Non-Invasive Specimen for the Diagnosis of Coronavirus Disease-2019 (COVID-19): a Cross-Sectional Study](https://www.medrxiv.org/content/10.1101/2020.04.17.20070045v1)
 
 [Saliva is more sensitive for SARS-CoV-2 detection in COVID-19 patients than nasopharyngeal swabs](https://www.medrxiv.org/content/10.1101/2020.04.16.20067835v1)
+
+[Sample Pooling as a Strategy to Detect Community Transmission of SARS-CoV-2](https://jamanetwork.com/journals/jama/fullarticle/2764364)
 
 [SARS-CoV-2 detection with CRISPR diagnostics](https://www.biorxiv.org/content/10.1101/2020.04.10.023358v1)
 
