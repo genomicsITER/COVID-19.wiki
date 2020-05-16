@@ -23,6 +23,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 ## Genomics and Phylodynamics of SARS-CoV-2 ##
 > Section devoted to show main findings in the virus genome.
 
+[A Computational Toolset for Rapid Identification of SARS-CoV-2, other Viruses, and Microorganisms from Sequencing Data](https://www.biorxiv.org/content/10.1101/2020.05.12.092163v1)
+
 [A SARS-CoV-2-Human Protein-Protein Interaction Map Reveals Drug Targets and Potential Drug-Repurposing](https://www.biorxiv.org/content/10.1101/2020.03.22.002386v3)
 
 [An 81 base-pair deletion in SARS-CoV-2 ORF7a identified from sentinel surveillance in Arizona (Jan-Mar 2020)](https://www.medrxiv.org/content/10.1101/2020.04.17.20069641v1)
@@ -53,6 +55,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Evolutionary origins of the SARS-CoV-2 sarbecovirus lineage responsible for the COVID-19 pandemic](https://www.biorxiv.org/content/10.1101/2020.03.30.015008v1)
 
+[Failed detection of the full-length genome of SARS-CoV-2 by ultra-deep sequencing from the recovered and discharged patients retested viral PCR positive](https://www.medrxiv.org/content/10.1101/2020.03.27.20043299v1)
+
 [Genomic determinants of pathogenicity in SARS-CoV-2 and other human coronaviruses](https://www.biorxiv.org/content/10.1101/2020.04.05.026450v1)
 
 [Genomic diversity of SARS-CoV-2 in Coronavirus Disease 2019 patients](https://academic.oup.com/cid/advance-article/doi/10.1093/cid/ciaa203/5780800)
@@ -67,9 +71,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [In-depth Bioinformatic Analyses of Human SARS-CoV-2, SARS-CoV, MERS-CoV, and Other Nidovirales Suggest Important Roles of Noncanonical Nucleic Acid Structures in Their Lifecycles](https://www.biorxiv.org/content/10.1101/2020.04.09.031252v1)
 
+[Issues with SARS-CoV-2 sequencing data](http://virological.org/t/issues-with-sars-cov-2-sequencing-data/473)
+
 [Knowledge synthesis from 100 million biomedical documents augments the deep expression profiling of coronavirus receptors](https://www.biorxiv.org/content/10.1101/2020.03.24.005702v1.full.pdf)
 
 [LAMP-Seq: Population-Scale COVID-19 Diagnostics Using a Compressed Barcode Space](https://www.biorxiv.org/content/10.1101/2020.04.06.025635v1)
+
+[Massive Multiplexing Can Deliver a $1 Test for COVID-19](https://www.biorxiv.org/content/10.1101/2020.05.05.079400v1)
 
 [MERS-CoV recombination: implications about the reservoir and potential for adaptation](https://academic.oup.com/ve/article/2/1/vev023/1753363)
 
@@ -80,6 +88,12 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Proyecto Epidemiologia Genomica COVID 19](https://evosalut1.uv.es/)
 
 [Proyecto SeqCOVID – Genomic epidemiology of SARS-CoV-2 in Spain](http://seqcovid.csic.es/)
+
+[Rapid implementation of real-time SARS-CoV-2 sequencing to investigate healthcare-associated COVID-19 infections](https://www.medrxiv.org/content/10.1101/2020.05.08.20095687v1)
+
+[Rapid reconstruction of SARS-CoV-2 using a synthetic genomics platform](https://www.nature.com/articles/s41586-020-2294-9)
+
+[Revealing variants in SARS-CoV-2 interaction domain of ACE2 and loss of function intolerance through analysis of >200,000 exomes](https://www.biorxiv.org/content/10.1101/2020.04.07.030544v3)
 
 [Quality control of low-frequency variants in SARS-CoV-2 genomes](https://www.biorxiv.org/content/10.1101/2020.04.26.062422v1)
 
@@ -95,6 +109,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [SARS-CoV-2 Receptor ACE2 is an Interferon-Stimulated Gene in Human Airway Epithelial Cells and Is Enriched in Specific Cell Subsets Across Tissues](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3555145)
 
+[Sequence Characterization and Molecular Modeling of Clinically Relevant Variants of the SARS-CoV-2 Main Protease](https://www.biorxiv.org/content/10.1101/2020.05.15.097493v1)
+
 [Specific mutations in SARS-CoV2 RNA dependent RNA polymerase and helicase alter protein structure, dynamics and thus function: Effect on viral RNA replication](https://www.biorxiv.org/content/10.1101/2020.04.26.063024v1)
 
 [Synonymous mutations and the molecular evolution of SARS-Cov-2 origins](https://www.biorxiv.org/content/10.1101/2020.04.20.052019v1)
@@ -106,6 +122,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [The proximal origin of SARS-CoV-2](https://www.nature.com/articles/s41591-020-0820-9)
 
 [The severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) envelope (E) protein harbors a conserved BH3-like motif](https://www.biorxiv.org/content/10.1101/2020.04.09.033522v1)
+
+[ViralZone. SARS coronavirus 2 / Covid-19 genome expression](https://viralzone.expasy.org/9076)
 
 <p align="right">
   <a href="#covid-19" title="Up">
