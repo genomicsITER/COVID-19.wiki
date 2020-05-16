@@ -61,6 +61,15 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Clustering COVID-19 research papers](https://gclen.github.io/covid19-kaggle/plots/umap_covid-19_interactive.html)
 
+[COG-UK The New Microreact dashboard](https://microreact.org/project/COGconsortium)
+<p align="center">
+    <a href="https://www.covidvisualizer.com/" title="See this resource">
+      <img src="https://www.cogconsortium.uk/wp-content/themes/cogconsortium/dist/assets/svg/logos/logo-cog-uk.png" width="30%"/>
+    </a> 
+</p>
+
+[CORD-19. COVID-19 Open Research Dataset](https://www.semanticscholar.org/cord19)
+
 [Coronavirus analysis tools developed by scientists at the University of Tartu, Estonia](https://koroona.ut.ee/?lang=en)
 
 [Coronavirus COVID-19 Global Cases by the Center for Systems Science and Engineering (CSSE) at Johns Hopkins University (JHU)](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
@@ -163,6 +172,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
+[European Lung Foundation COVID-1) data center](https://www.europeanlung.org/covid-19/)
+
+[European Virus Archive](https://www.european-virus-archive.com/)
+
 [Evolución del coronavirus (COVID-19) en Euskadi](https://opendata.euskadi.eus/catalogo/-/evolucion-del-coronavirus-covid-19-en-euskadi/) 
 <p align="center">
     <a href="https://opendata.euskadi.eus/catalogo/-/evolucion-del-coronavirus-covid-19-en-euskadi/" title="See this resource">
@@ -250,6 +263,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   </a>
 </p>
 
+[NIH Open-Access Data and Computational Resources to Address COVID-19](https://datascience.nih.gov/covid-19-open-access-resources)
+
+[NIKKEI ASIAN REVIEW. Coronavirus infection tracker -World Map-](https://vdata.nikkei.com/en/newsgraphics/coronavirus-world-map/)
+
 [PolyMath COVID-19 dataset clearinghouse](http://michaelnielsen.org/polymath1/index.php?title=COVID-19_dataset_clearinghouse)
 
 [SARS-CoV-2 Galaxy Project](https://github.com/galaxyproject/SARS-CoV-2) 
@@ -279,23 +296,22 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
+[UCSC COVID browser](https://genome.ucsc.edu/covid19.html)
+
 [Uniform analysis of coronavirus and SARS-COV-2 nanopore direct RNA sequencing datasets using MasterOfPores](https://biocorecrg.github.io/covid/)
 
 [United Against COVID-19](http://united-against-covid.org/)
 
+[Virus Pathogen Resource: VIPR SARS-CoV-2 resource (tools for sequence and structure analysis, comparative genomics and phenotype studies)](https://www.viprbrc.org/brc/home.spg?decorator=corona_ncov)
+
 [WHO updates COVID-19 dashboard with better data visualization](https://covid19.who.int/)
 
 [World-o-Meter](https://www.worldometers.info/coronavirus/) 
+
 <p align="center">
     <a href="https://www.worldometers.info/coronavirus/" title="See this resource">
       <img src="https://www.worldometers.info/img/worldometers-logo.gif" width="30%"/>
     </a> 
-</p>
-
-<p align="right">
-  <a href="#covid-19" title="Up">
-    <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
-  </a>
 </p>
 
 <p align="right">
