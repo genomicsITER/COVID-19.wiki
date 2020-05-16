@@ -23,17 +23,31 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 ## Seroprevalence ##
 > Section to show information on Seroprevalence and related on going studies.
 
+[A case of a readmitted patient who recovered from COVID-19 in Chengdu, China](https://ccforum.biomedcentral.com/articles/10.1186/s13054-020-02877-8)
+
+[A serological assay to detect SARS-CoV-2 seroconversion in humans](https://www.nature.com/articles/s41591-020-0913-5)
+
 [A serological assay to detect SARS-CoV-2 seroconversion in humans](https://www.medrxiv.org/content/10.1101/2020.03.17.20037713v2)
 
 [A Statistical Analysis Of CoV-19 Positive Test Frequency Data Indicates A Need For Greater Attention To CoV-19 Test Quality And Pre-Wuhan Cov-19 Prevalence](https://www.medrxiv.org/content/10.1101/2020.04.24.20078402v1)
 
+[Coronavirus: los primeros datos de seroprevalencia estiman que un 5% de la población ha estado contagiada, con variabilidad según provincias](https://www.isciii.es/Noticias/Noticias/Paginas/Noticias/PrimerosDatosEstudioENECOVID19.aspx) | [INFORME](https://www.mscbs.gob.es/gabinetePrensa/notaPrensa/pdf/13.05130520204528614.pdf)
+
+[COVID-19 and Postinfection Immunity. Limited Evidence, Many Remaining Questions](https://jamanetwork.com/journals/jama/fullarticle/2766097)
+
 [COVID-19 Antibody Seroprevalence in Santa Clara County, California](https://www.medrxiv.org/content/10.1101/2020.04.14.20062463v1)
+
+[Detection of SARS-CoV-2-Specific Humoral and Cellular Immunity in COVID-19 Convalescent Individuals](https://www.sciencedirect.com/science/article/pii/S1074761320301813)
 
 [Estimating COVID-19 Antibody Seroprevalence in Santa Clara County, California. A re-analysis of Bendavid et al.](https://www.medrxiv.org/content/10.1101/2020.04.24.20078824v1)
 
 [Estimation of SARS-CoV-2 infection fatality rate by real-time antibody screening of blood donors](https://www.medrxiv.org/content/10.1101/2020.04.24.20075291v1)
 
 [Estimating population immunity without serological testing](https://www.medrxiv.org/content/10.1101/2020.04.23.20076786v1)
+
+[Humoral immune response and prolonged PCR positivity in a cohort of 1343 SARS-CoV 2 patients in the New York City region](https://www.medrxiv.org/content/10.1101/2020.04.30.20085613v1)
+
+[Long-Term Persistence of IgG Antibodies in SARS-CoV Infected Healthcare Workers](https://www.medrxiv.org/content/10.1101/2020.02.12.20021386v1)
 
 [Performance Characteristics of the Abbott Architect SARS-CoV-2 IgG Assay and Seroprevalence Testing in Idaho](https://www.medrxiv.org/content/10.1101/2020.04.27.20082362v1)
 
