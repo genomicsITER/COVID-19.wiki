@@ -19,9 +19,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Guidelines, Society's Clinical and Professional Statements"></a>
-## Guidelines
-> A colection of guides and documents from different natianal and international institutions with means to protect people againts COVID-19, including biosafety guidelines, decontamination recommendations and risks, etc. 
+<a name="Guidelines, Society's Clinical and Professional Statements, and Reports"></a>
+## Guidelines, Society's Clinical and Professional Statements, and Reports
+> A collection of guides and documents from different national and international institutions with means to protect people against COVID-19, including biosafety guidelines, decontamination recommendations, and risks, etc. 
 > The opinions expressed in there do not reflect ITER institutional position.
 
 [CEN and CENELEC make European standards available to help prevent the COVID-19 contagion](https://www.cencenelec.eu/News/Press_Releases/Pages/PR-2020-003.aspx)
