@@ -531,7 +531,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 <a name="RNA_Replication"></a>
 
-## RNA Replication">RNA Replication ##
+## RNA Replication ##
 
 [A unifying structural and functional model of the coronavirus replication organelle: Tracking down RNA synthesis](https://doi.org/10.1371/journal.pbio.3000715)
 
