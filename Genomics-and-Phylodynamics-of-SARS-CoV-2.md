@@ -50,11 +50,15 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Elevated Plasmin(ogen) as a Common Risk Factor for COVID-19 Susceptibility](https://journals.physiology.org/doi/full/10.1152/physrev.00013.2020)
 
+[Emergence of genomic diversity and recurrent mutations in SARS-CoV-2](https://www.sciencedirect.com/science/article/pii/S1567134820301829)
+
 [Emergence of multiple variants of SARS-CoV-2 with signature structural changes](https://www.biorxiv.org/content/10.1101/2020.04.26.062471v1)
 
 [Evolutionary origins of the SARS-CoV-2 sarbecovirus lineage responsible for the COVID-19 pandemic](https://www.biorxiv.org/content/10.1101/2020.03.30.015008v1)
 
 [Failed detection of the full-length genome of SARS-CoV-2 by ultra-deep sequencing from the recovered and discharged patients retested viral PCR positive](https://www.medrxiv.org/content/10.1101/2020.03.27.20043299v1)
+
+[Genomewide Association Study of Severe Covid-19 with Respiratory Failure](https://www.nejm.org/doi/full/10.1056/NEJMoa2020283)
 
 [Genomic determinants of pathogenicity in SARS-CoV-2 and other human coronaviruses](https://www.biorxiv.org/content/10.1101/2020.04.05.026450v1)
 
@@ -123,6 +127,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [The severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) envelope (E) protein harbors a conserved BH3-like motif](https://www.biorxiv.org/content/10.1101/2020.04.09.033522v1)
 
 [ViralZone. SARS coronavirus 2 / Covid-19 genome expression](https://viralzone.expasy.org/9076)
+
 
 <p align="right">
   <a href="#covid-19" title="Up">
