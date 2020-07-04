@@ -26,7 +26,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Así es la lucha entre el sistema inmune y el coronavirus. El País, España](https://elpais.com/elpais/2020/04/20/ciencia/1587379836_984471.html)
 
+[Coronavirus contact-tracing apps: can they slow the spread of COVID-19?](https://www.nature.com/articles/d41586-020-01514-2)
+
 [COVID-19: Why we should all wear masks — There is new scientific rationale](https://medium.com/@Cancerwarrior/covid-19-why-we-should-all-wear-masks-there-is-new-scientific-rationale-280e08ceee71)
+
+[Defensas contra la COVID-19 en sangre de 2018: la potente hipótesis de la inmunidad cruzada](https://www.agenciasinc.es/Reportajes/Defensas-contra-la-COVID-19-en-sangre-de-2018-la-potente-hipotesis-de-la-inmunidad-cruzada)
 
 [El Cabildo de Tenerife aporta una máquina de análisis de COVID-19](http://www.diariodetenerife.info/el-cabildo-de-tenerife-aporta-una-maquina-de-analisis-de-covid-19-que-hace-50-pruebas-por-hora/)
 
@@ -46,19 +50,31 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Los sesgos que engañan al cerebro durante la pandemia, El País](https://elpais.com/ciencia/2020-03-26/los-sesgos-que-enganan-al-cerebro-durante-la-pandemia.html) 
 
+[Llega la herramienta de rastreo de contagios por Covid-19 de Apple y Google: tiene el respaldo de veinte países](https://www.abc.es/tecnologia/informatica/soluciones/abci-llega-herramienta-rastro-contagios-covid-19-apple-y-google-tiene-respaldo-veinte-paises-202005201901_noticia.html)
+
 [Mount Sinai to Begin the Transfer of COVID-19 Antibodies into Critically Ill Patients](https://inside.mountsinai.org/blog/mount-sinai-to-begin-the-transfer-of-covid-19-antibodies-into-critically-ill-patients/)
+
+[Nobel laureates and science groups demand NIH review decision to kill coronavirus gran](https://www.sciencemag.org/news/2020/05/preposterous-77-nobel-laureates-blast-nih-decision-cancel-coronavirus-grant-demand)
 
 [NYT, Bad News Wrapped in Protein: Inside the Coronavirus Genome](https://www.nytimes.com/interactive/2020/04/03/science/coronavirus-genome-bad-news-wrapped-in-protein.html)
 
 [Over 24,000 coronavirus research papers are now available in one place](https://www.technologyreview.com/s/615367/coronavirus-24000-research-papers-available-open-data/)
 
+[Radiografía de tres brotes: así se contagiaron y así podemos evitarlo](https://elpais.com/ciencia/2020-06-06/radiografia-de-tres-brotes-asi-se-contagiaron-y-asi-podemos-evitarlo.html)
+
 [Rockefeller-Led Team Launches Initiative to Study COVID-19 Genetic Vulnerability (GenomeWeb)](https://www.genomeweb.com/infectious-disease/rockefeller-led-team-launches-initiative-study-covid-19-genetic-vulnerability)
+
+[SARS-CoV-2 y COVID-19: la dificultad de nombrar un nuevo virus y la enfermedad asociada](https://www.eldia.es/opinion/2020/05/27/sars-cov-2-covid-19/1081757.html)
+
+[Scientists are drowning in COVID-19 papers. Can new tools keep them afloat?](https://www.sciencemag.org/news/2020/05/scientists-are-drowning-covid-19-papers-can-new-tools-keep-them-afloat)
 
 [The Ibuprofen Debate Reveals the Danger of Covid-19 Rumors](https://www.wired.com/story/the-ibuprofen-debate-reveals-the-danger-of-covid-19-rumors/) 
 
 [The Risks - Know Them - Avoid Them](https://www.erinbromage.com/post/the-risks-know-them-avoid-them)
 
 [The Problem With Stories About Dangerous Coronavirus Mutations](https://www.theatlantic.com/health/archive/2020/05/coronavirus-strains-transmissible/611239/)
+
+[The sprint to solve coronavirus protein structures — and disarm them with drugs](https://www.nature.com/articles/d41586-020-01444-z)
 
 [We've never made a successful vaccine for a coronavirus before. This is why it's so difficult](https://www.abc.net.au/news/health/2020-04-17/coronavirus-vaccine-ian-frazer/12146616)
 
