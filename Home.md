@@ -19,7 +19,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-> July 4, 2020 updates: the largest update since the creation of this repository: >300 new records! Enjoy the reading! ;=)
+> July 4, 2020 updates: the largest update since the creation of this repository:ç (>300 new records!): scientific literature hubs (3), data hubs (2), sequencing (5), genomics (2), new section of pooling (2), reports (2), media sources (8), mathematical models (2), PCR stuff (3), new section of apps for COVID-19 tracking (10), new section on vaccines (1), restructured section on Virology (>250), seroprevalence (5)... Enjoy the reading! ;=)
 
 > Use the "Home" button to move up between sections and the ToC.
 
