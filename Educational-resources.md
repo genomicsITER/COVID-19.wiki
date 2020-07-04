@@ -28,8 +28,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Así es la lucha entre el sistema inmune y el coronavirus. El País](https://elpais.com/elpais/2020/04/20/ciencia/1587379836_984471.html)
 
-
 [Bioinformatics Training Resources for Experimentalists (and Friends)](https://jasondk.github.io/bioinformatics-edu/)
+
+[CommonCraft COVID Communication Kit](https://www.commoncraft.com/covid)
+
+[COVID-19 Contact Tracing](https://www.coursera.org/learn/covid-19-contact-tracing)
 
 [COVID19: Top 7 online interactive simulations, curated](https://towardsdatascience.com/covid19-top-7-online-interactive-simulations-curated-fa4282889875)
 
@@ -55,6 +58,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Infectious Disease Modelling: Beyond the Basic SIR Model](https://towardsdatascience.com/infectious-disease-modelling-beyond-the-basic-sir-model-216369c584c4)
 
 [International AIDS Society COVID-19 and HIV: Webinar series: "COVID-19 and HIV: What you need to know"](https://www.iasociety.org/HIV-Programmes/Cross-cutting-issues/COVID-19-and-HIV-Webinars)
+
+[Interpreting a covid-19 test result](https://www.bmj.com/content/369/bmj.m1808)
+
+[Learning Without Borders: Asynchronous and Distance Learning in the Age of COVID-19 and Beyond](https://www.atsjournals.org/doi/abs/10.34197/ats-scholar.2020-0046PS)
 
 [Los virus más infecciosos del último siglo, en imágenes, diario El País, España](https://elpais.com/elpais/2020/04/14/album/1586870301_739813.html)
 
