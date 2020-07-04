@@ -40,6 +40,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Modelo para el estudio de la dinámica de transmisión del SARS-CoV-2 y la enfermedad COVID19. Descripción técnica](https://covid19.webs.upv.es/INFORMES/Explicacion_tecnica.pdf)
 
+[OpenABM-Covid19: Agent-based model for modelling the Covid-19](https://github.com/BDI-pathogens/OpenABM-Covid19/blob/master/README.md)
+
 [Projecting the transmission dynamics of SARS-CoV-2 through the postpandemic period](https://science.sciencemag.org/content/early/2020/04/14/science.abb5793)
 
 [Reproductive numbers, epidemic spread and control in a community of households](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2731010/)
@@ -47,6 +49,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Swiss Medical Weekly - Potential impact of seasonal forcing on a SARS-CoV-2 pandemic](https://doi.org/10.4414/smw.2020.20224)
 
 [Sustainable social distancing through facemask use and testing during the Covid-19 pandemic](https://www.medrxiv.org/content/10.1101/2020.04.01.20049981v1)
+
+[The Hybrid Forecasting Method SVR-ESAR for Covid-19](https://www.medrxiv.org/content/10.1101/2020.05.20.20103200v1)
 
 [The Immediate Effect of COVID-19 Policies on Social Distancing Behavior in the United States](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3571421)
 
@@ -57,6 +61,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Unraveling R0: Considerations for Public Health Applications](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3935673/)
 
 [Wrong but Useful — What Covid-19 Epidemiologic Models Can and Cannot Tell Us](https://www.nejm.org/doi/full/10.1056/NEJMp2016822)
+
 
 <p align="right">
   <a href="#covid-19" title="Up">
