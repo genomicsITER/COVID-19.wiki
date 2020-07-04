@@ -21,7 +21,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <hr>
  <ul>
- <li><a href="#Virology">Virology (largely based on the American Society for Microbiology web structure) [to be reformatted soon]</a></li>
+ <li><a href="#Virology">Virology Basics (largely based on the American Society for Microbiology web structure) [to be reformatted soon]</a></li>
       <li><a href="#Animal_Models_&_Epizootic_Infections">Animal Models & Epizootic Infections</a></li>
       <li><a href="#Evolution_&_Phylogenetics">Evolution & Phylogenetics</a></li>
       <li><a href="#Host_Immune_Response">Host Immune Response</a></li>
