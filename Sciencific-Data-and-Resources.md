@@ -278,7 +278,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [PolyMath COVID-19 dataset clearinghouse](http://michaelnielsen.org/polymath1/index.php?title=COVID-19_dataset_clearinghouse)
 
+[Reich Lab COVID-19 Forecast Hub](https://github.com/reichlab/covid19-forecast-hub)
+
 [Rivas Lab analysis of existing data](https://biobankengine.shinyapps.io/covid19/)
+
+[SAFECAST COVID-19 TESTING MAP](https://covid19map.safecast.org/views/map)
 
 [SARS-CoV-2 Alignment Screen](https://macman123.shinyapps.io/ugi-scov2-alignment-screen/)
 
@@ -332,3 +336,5 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/home-icon.png" style="float: right; margin: 10px; padding: 2px;" />
   </a>
 </p>
+
+<hr>
