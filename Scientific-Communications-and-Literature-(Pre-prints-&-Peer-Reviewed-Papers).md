@@ -25,6 +25,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 > They should not be regarded as conclusive, guide clinical practice/health-related behavior, or be reported in news media as established information.
 <br />
 
+[American Society for Microbiology COVID-19 Research Registry](https://www.asm.org/COVID/COVID-19-Research-Registry/Basic-Virology#!)
+
+[American Thoracic Society COVID-19 Hub](https://www.atsjournals.org/page/ajrccm/collections/COVID-19)
+
 [Cell Press Coronavirus Resource Hub](https://www.cell.com/COVID-19)
 
 [COVID-19 SARS-CoV-2 preprints from medRxiv and bioRxiv](https://connect.medrxiv.org/relate/content/181)
@@ -56,8 +60,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
-<hr>
+[Springer Nature COVID-19 Hub](https://www.springernature.com/gp/researchers/campaigns/coronavirus)
 
+
+<hr>
 
 [A case of SARS-CoV-2 carrier for 32 days with several times false negative nucleic acid tests](https://www.medrxiv.org/content/10.1101/2020.03.31.20045401v1)
 
