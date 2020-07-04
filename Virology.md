@@ -17,8 +17,11 @@
 A public repository of scientific and media resources of SARS-CoV-2 related COVID-19 maintained by ITER.
 
 <hr>
+
 <!-- ------------------ SECTION ------------------ -->
+
 <hr>
+
  <li><a href="#Virology">Virology (largely based on the American Society for Microbiology web structure)</a></li>
     <ul>
       <li><a href="#Animal Models & Epizootic Infections">Animal Models & Epizootic Infections</a></li>
@@ -30,8 +33,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
       <li><a href="#Viral Entry & Receptors">Viral Entry & Receptors</a></li>
       <li><a href="#Viral Replicate/Non-Structural Proteins/Enzymes">Viral Replicate/Non-Structural Proteins/Enzymes</a></li>
     </ul> 
+
 <hr>
+
 <a name="Virology"></a>
+
 ## Virology ##
 > Section to describe the different mechanisms and tropism that the virus displays. Under construction...
 
@@ -272,9 +278,11 @@ pii/S096098222030662X)
 
 
 <hr>
+
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Animal Models & Epizootic Infections"></a>
+
 # Animal Models & Epizootic Infections #
 
 [A Mouse Model of SARS-CoV-2 Infection and Pathogenesis](https://doi.org/10.1016/j.chom.2020.05.020)
@@ -321,9 +329,11 @@ pii/S096098222030662X)
 
 
 <hr>
+
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Evolution & Phylogenetics"></a>
+
 # Evolution & Phylogenetics #
 
 [A new coronavirus associated with human respiratory disease in China](https://www.ncbi.nlm.nih.gov/pubmed/32015508)
@@ -372,9 +382,11 @@ pii/S096098222030662X)
 
 
 <hr>
+
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Host Immune Response"></a>
+
 # Host Immune Response #
 
 [A possible role of immunopathogenesis in COVID-19 progression](https://doi.org/10.1101/2020.04.28.20083089)
@@ -486,9 +498,11 @@ pii/S096098222030662X)
 
 
 <hr>
+
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Proteins & Translation"></a>
+
 # Proteins & Translation #
 
 [A Novel Bat Coronavirus Closely Related to SARS-CoV-2 Contains Natural Insertions at the S1/S2 Cleavage Site of the Spike Protein](https://doi.org/10.1016/j.cub.2020.05.023)
@@ -515,9 +529,11 @@ pii/S096098222030662X)
 
 
 <hr>
+
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="RNA Replication"></a>
+
 # RNA Replication">RNA Replication #
 
 [A unifying structural and functional model of the coronavirus replication organelle: Tracking down RNA synthesis](https://doi.org/10.1371/journal.pbio.3000715)
@@ -554,9 +570,11 @@ pii/S096098222030662X)
 
 
 <hr>
+
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Virus Assembly, Protein Processing and Structure"></a>
+
 # Virus Assembly, Protein Processing and Structure #
 
 [A proposed role for the SARS-CoV-2 nucleocapsid protein in the formation and regulation of biomolecular condensates](https://faseb.onlinelibrary.wiley.com/doi/full/10.1096/fj.202001351)
@@ -619,9 +637,11 @@ pii/S096098222030662X)
 
 
 <hr>
+
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Viral Entry & Receptors"></a>
+
 # Viral Entry & Receptors #
 
 [A Multibasic Cleavage Site in the Spike Protein of SARS-CoV-2 Is Essential for Infection of Human Lung Cells](https://www.sciencedirect.com/science/article/pii/S1097276520302641?via%3Dihub)
@@ -684,6 +704,7 @@ pii/S096098222030662X)
 
 
 <hr>
+
 <!-- ------------------ SECTION ------------------ -->
 
 <a name="Viral Replicate/Non-Structural Proteins/Enzymes"></a>
