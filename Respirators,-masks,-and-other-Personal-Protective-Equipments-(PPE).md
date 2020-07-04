@@ -47,6 +47,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Face mask use in the general population and optimal resource allocation during the COVID-19 pandemic](https://www.medrxiv.org/content/10.1101/2020.04.04.20052696v1)
 
+[Frequently Asked Questions for Multicooker Decontamination of N95 Respirators](https://www.dhs.gov/sites/default/files/publications/multi-cooker_faq_v6_2020_06_22.pdf)
+
 [Guías para la fabricación de mascarillas y ropa de protección, Ministerio de Sanidad](https://www.mincotur.gob.es/es-es/COVID-19/Paginas/guias-para-fabricacion-de-mascarillas-y-ropa-de-proteccion.aspx)
 
 [Marcado CE de las mascarillas, Ministerio de Industrial, Comercio y Turismo](https://www.mincotur.gob.es/es-es/COVID-19/GuiaFabricacionEPIs/2_mascarillas_tipo_EPI_como_legalizarlas_v2.0.pdf)
@@ -66,6 +68,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Nonmedical Masks in Public for Respiratory Pandemics: Droplet Retention by two-layer Textile Barrier Fully Protects Germ-free Mice from Bacteria in Droplets](https://www.biorxiv.org/content/10.1101/2020.04.06.028688v1)
 
 [Physical interventions to interrupt or reduce the spread of respiratory viruses. Part 1 - Face masks, eye protection and person distancing: systematic review and meta-analysis](https://www.medrxiv.org/content/10.1101/2020.03.30.20047217v2)
+
+[SARS-CoV-2 Transmission and the Risk of Aerosol Generating Procedures](https://www.atsjournals.org/doi/10.1164/rccm.2020C11)
 
 <p align="right">
   <a href="#covid-19" title="Up">
