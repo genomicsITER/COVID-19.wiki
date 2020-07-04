@@ -31,6 +31,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
+[Coronavirus Standards Working Group. A COVID-19 Diagnostic Standards Development Partnership](https://jimb.stanford.edu/covid-19-standards)
+
 [Documento de posicionamiento de la SEIMC sobre el diagnóstico microbiológico de COVID-19](https://seimc.org/contenidos/documentoscientificos/recomendaciones/seimc-rc-2020-Posicionamiento_SEIMC_diagnostico_microbiologico_COVID19.pdf)
 
 [European CDC, Considerations relating to social distancing measures in response to COVID-19 – second update](https://www.ecdc.europa.eu/en/publications-data/considerations-relating-social-distancing-measures-response-covid-19-second)
@@ -44,14 +46,14 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [How COVID-19 is changing the world: a statistical perspective](https://covid-19-response.unstatshub.org/data-solutions/report-ccsa/)
 
-[NIH COVID-19 Treatment Guidelines](https://www.covid19treatmentguidelines.nih.gov/whats-new/)
-
 [Novel Coronavirus (COVID-19): The American Thoracic Society (ATS) Response](https://www.thoracic.org/professionals/clinical-resources/disease-related-resources/novel-coronavirus.php)
 <p align="center">
     <a href="https://www.thoracic.org/professionals/clinical-resources/disease-related-resources/novel-coronavirus.php" title="See this resource">
       <img src="https://www.thoracic.org/_files/images/logoats.jpg" width="40%"/>
     </a> 
 </p>
+
+[NIH COVID-19 Treatment Guidelines](https://www.covid19treatmentguidelines.nih.gov/whats-new/)
 
 [Recommended Guidance for Extended Use and Limited Reuse of N95 Filtering Facepiece Respirators in Healthcare Settings](https://www.cdc.gov/niosh/topics/hcwcontrols/recommendedguidanceextuse.html)
 
@@ -62,6 +64,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [USA CDC Clean & Disinfect Interim Recommendations for US Households with Suspected/Confirmed Coronavirus Disease 2019](https://www.cdc.gov/coronavirus/2019-ncov/prepare/cleaning-disinfection.html) 
 
 [SemiSyuc](https://semicyuc.org/covid-19/#Documentos)     |     [Plan de Contingencia para los Servicios de Medicina Intensiva frente a la pandemia COVID-19](https://semicyuc.org/wp-content/uploads/2020/03/Plan-Contingencia-COVID-19.pdf) 
+
+[Weekly Coronavirus Disease 2019 (COVID-19) Surveillance Report  Summary of COVID-19 surveillance systems](https://schoolsweek.co.uk/suspected-covid-19-outbreaks-in-schools-almost-doubles/)
+
 
 [WHO Home care for patients with COVID-19 presenting with mild symptoms and management of their contacts](https://www.who.int/publications-detail/home-care-for-patients-with-suspected-novel-coronavirus-(ncov)-infection-presenting-with-mild-symptoms-and-management-of-contacts)
 
