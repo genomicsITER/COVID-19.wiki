@@ -18,6 +18,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <hr>
 <!-- ------------------ SECTION ------------------ -->
+<hr>
  <li><a href="#Virology">Virology (largely based on the American Society for Microbiology web structure)</a></li>
     <ul>
       <li><a href="#Animal Models & Epizootic Infections">Animal Models & Epizootic Infections</a></li>
@@ -29,7 +30,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
       <li><a href="#Viral Entry & Receptors">Viral Entry & Receptors</a></li>
       <li><a href="#Viral Replicate/Non-Structural Proteins/Enzymes">Viral Replicate/Non-Structural Proteins/Enzymes</a></li>
     </ul> 
-
+<hr>
 <a name="Virology"></a>
 ## Virology ##
 > Section to describe the different mechanisms and tropism that the virus displays. Under construction...
