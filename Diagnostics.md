@@ -30,6 +30,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Coagulation disorders in coronavirus infected patients: COVID-19, SARS-CoV-1, MERS-CoV and lessons from the past](https://www.sciencedirect.com/science/article/pii/S1386653220301049)
 
+[Coronavirus Standards Working Group. A COVID-19 Diagnostic Standards Development Partnership](https://jimb.stanford.edu/covid-19-standards)
+
 [COVID-19 diagnosis and study of serum SARS-CoV-2 specific IgA, IgM and IgG by a quantitative and sensitive immunoassay](https://www.medrxiv.org/content/10.1101/2020.04.17.20064907v1)
 
 [Critically ill SARS-CoV-2 patients display lupus-like hallmarks of extrafollicular B cell activation](https://www.medrxiv.org/content/10.1101/2020.04.29.20083717v1)
