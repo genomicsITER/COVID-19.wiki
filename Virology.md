@@ -18,6 +18,17 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <hr>
 <!-- ------------------ SECTION ------------------ -->
+ <li><a href="#Virology">Virology (largely based on the American Society for Microbiology web structure)</a></li>
+    <ul>
+      <li><a href="#Animal Models & Epizootic Infections">Animal Models & Epizootic Infections</a></li>
+      <li><a href="#Evolution & Phylogenetics">Evolution & Phylogenetics</a></li>
+      <li><a href="#Host Immune Response">Host Immune Response</a></li>
+      <li><a href="#Proteins & Translation">Proteins & Translation</a></li>
+      <li><a href="#RNA Replication">RNA Replication</a></li>
+      <li><a href="#Virus Assembly, Protein Processing and Structure">Virus Assembly, Protein Processing and Structure</a></li>
+      <li><a href="#Viral Entry & Receptors">Viral Entry & Receptors</a></li>
+      <li><a href="#Viral Replicate/Non-Structural Proteins/Enzymes">Viral Replicate/Non-Structural Proteins/Enzymes</a></li>
+    </ul> 
 
 <a name="Virology"></a>
 ## Virology ##
@@ -72,8 +83,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Characterization of spike glycoprotein of SARS-CoV-2 on virus entry and its immune cross-reactivity with SARS-CoV](https://www.nature.com/articles/s41467-020-15562-9)
 
 [Characterization of the receptor-binding domain (RBD) of 2019 novel coronavirus: implication for development of RBD protein as a viral attachment inhibitor and vaccine](https://www.nature.com/articles/s41423-020-0400-4)
-
-[We shouldn’t worry when a virus mutates during disease outbreaks](https://www.nature.com/articles/s41564-020-0690-4)
 
 [Comparative computational analysis of SARS-CoV-2 nucleocapsid protein epitopes in taxonomically related coronaviruses](https://www.sciencedirect.com/science/article/pii/S1286457920300538)
 
