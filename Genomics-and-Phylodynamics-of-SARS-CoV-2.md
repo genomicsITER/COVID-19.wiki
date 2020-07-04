@@ -9,13 +9,12 @@
 <!-- ------------------ SECTION ------------------ -->
 <p align="left">
   <a href="https://www.iter.es" title="Instituto Tecnológico y de Energ&iacute;as Renovables (ITER) / Institute of Technology and Renewable Energy (ITER)">
-    <img src="https://www.iter.es/wp-content/uploads/2016/05/logo.png" width="30%" />
+    <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/ITER_logo.png" width="30%" /> 
   </a>
 </p>
 
 # COVID-19
 A public repository of scientific and media resources of SARS-CoV-2 related COVID-19 maintained by ITER.
-
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
