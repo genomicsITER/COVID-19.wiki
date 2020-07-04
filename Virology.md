@@ -329,7 +329,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Evolution & Phylogenetics"></a>
+<a name="Evolution_&_Phylogenetics"></a>
 
 ## Evolution & Phylogenetics ##
 
@@ -382,7 +382,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Host Immune Response"></a>
+<a name="Host_Immune_Response"></a>
 
 ## Host Immune Response ## 
 
@@ -498,7 +498,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Proteins & Translation"></a>
+<a name="Proteins_&_Translation"></a>
 
 ## Proteins & Translation ##
 
@@ -529,7 +529,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="RNA Replication"></a>
+<a name="RNA_Replication"></a>
 
 ## RNA Replication">RNA Replication ##
 
@@ -570,7 +570,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Virus Assembly, Protein Processing and Structure"></a>
+<a name="Virus_Assembly_Protein_Processing_and_Structure"></a>
 
 ## Virus Assembly, Protein Processing and Structure ##
 
@@ -637,7 +637,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Viral Entry & Receptors"></a>
+<a name="Viral_Entry_&_Receptors"></a>
 
 ## Viral Entry & Receptors ##
 
