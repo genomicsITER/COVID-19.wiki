@@ -22,7 +22,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
  <ul>
  <li><a href="#Virology">Virology (largely based on the American Society for Microbiology web structure) [to be reformatted soon]</a></li>
-      <li><a href="#Animal Models & Epizootic Infections">Animal Models & Epizootic Infections</a></li>
+      <li><a href="#Animal_Models_&_Epizootic_Infections">Animal Models & Epizootic Infections</a></li>
       <li><a href="#Evolution & Phylogenetics">Evolution & Phylogenetics</a></li>
       <li><a href="#Host Immune Response">Host Immune Response</a></li>
       <li><a href="#Proteins & Translation">Proteins & Translation</a></li>
@@ -278,7 +278,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Animal Models & Epizootic Infections"></a>
+<a name="Animal_Models_&_Epizootic_Infections"></a>
 
 ## Animal Models & Epizootic Infections ##
 
