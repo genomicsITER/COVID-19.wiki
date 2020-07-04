@@ -21,8 +21,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <hr>
  <ul>
- <li><a href="#Virology">Virology (largely based on the American Society for Microbiology web structure)</a></li>
-    <ul>
+ <li><a href="#Virology">Virology (largely based on the American Society for Microbiology web structure) [to be reformatted soon]</a></li>
       <li><a href="#Animal Models & Epizootic Infections">Animal Models & Epizootic Infections</a></li>
       <li><a href="#Evolution & Phylogenetics">Evolution & Phylogenetics</a></li>
       <li><a href="#Host Immune Response">Host Immune Response</a></li>
@@ -31,7 +30,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
       <li><a href="#Virus Assembly, Protein Processing and Structure">Virus Assembly, Protein Processing and Structure</a></li>
       <li><a href="#Viral Entry & Receptors">Viral Entry & Receptors</a></li>
       <li><a href="#Viral Replicate/Non-Structural Proteins/Enzymes">Viral Replicate/Non-Structural Proteins/Enzymes</a></li>
-    </ul> 
   </ul> 
 <hr>
 
