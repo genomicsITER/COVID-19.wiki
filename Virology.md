@@ -23,13 +23,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
  <ul>
  <li><a href="#Virology">Virology (largely based on the American Society for Microbiology web structure) [to be reformatted soon]</a></li>
       <li><a href="#Animal_Models_&_Epizootic_Infections">Animal Models & Epizootic Infections</a></li>
-      <li><a href="#Evolution & Phylogenetics">Evolution & Phylogenetics</a></li>
-      <li><a href="#Host Immune Response">Host Immune Response</a></li>
-      <li><a href="#Proteins & Translation">Proteins & Translation</a></li>
-      <li><a href="#RNA Replication">RNA Replication</a></li>
-      <li><a href="#Virus Assembly, Protein Processing and Structure">Virus Assembly, Protein Processing and Structure</a></li>
-      <li><a href="#Viral Entry & Receptors">Viral Entry & Receptors</a></li>
-      <li><a href="#Viral Replicate/Non-Structural Proteins/Enzymes">Viral Replicate/Non-Structural Proteins/Enzymes</a></li>
+      <li><a href="#Evolution_&_Phylogenetics">Evolution & Phylogenetics</a></li>
+      <li><a href="#Host_Immune_Response">Host Immune Response</a></li>
+      <li><a href="#Proteins_&_Translation">Proteins & Translation</a></li>
+      <li><a href="#RNA_Replication">RNA Replication</a></li>
+      <li><a href="#Virus_Assembly_Protein_Processing_and_Structure">Virus Assembly, Protein Processing and Structure</a></li>
+      <li><a href="#Viral_Entry_&_Receptors">Viral Entry & Receptors</a></li>
+      <li><a href="#Viral_Replicate/Non-Structural_Proteins/Enzymes">Viral Replicate/Non-Structural Proteins/Enzymes</a></li>
   </ul> 
 <hr>
 
@@ -704,7 +704,7 @@ cells](https://www.biorxiv.org/content/10.1101/2020.04.19.049254v1)
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Viral Replicate/Non-Structural Proteins/Enzymes"></a>
+<a name="Viral_Replicate/Non-Structural_Proteins/Enzymes"></a>
 
 ## Viral Replicate/Non-Structural Proteins/Enzymes ##
 
