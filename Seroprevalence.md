@@ -39,6 +39,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Detection of SARS-CoV-2-Specific Humoral and Cellular Immunity in COVID-19 Convalescent Individuals](https://www.sciencedirect.com/science/article/pii/S1074761320301813)
 
+[Diagnostic accuracy of serological tests for covid-19: systematic review and meta-analysis](https://www.bmj.com/content/370/bmj.m2516)
+
+[Dissecting antibody-mediated protection against SARS-CoV-2](https://www.nature.com/articles/s41577-020-0359-5)
+
 [Estimating COVID-19 Antibody Seroprevalence in Santa Clara County, California. A re-analysis of Bendavid et al.](https://www.medrxiv.org/content/10.1101/2020.04.24.20078824v1)
 
 [Estimation of SARS-CoV-2 infection fatality rate by real-time antibody screening of blood donors](https://www.medrxiv.org/content/10.1101/2020.04.24.20075291v1)
@@ -47,9 +51,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Humoral immune response and prolonged PCR positivity in a cohort of 1343 SARS-CoV 2 patients in the New York City region](https://www.medrxiv.org/content/10.1101/2020.04.30.20085613v1)
 
+[Immune evasion via SARS-CoV-2 ORF8 protein?](https://www.nature.com/articles/s41577-020-0360-z)
+
 [Long-Term Persistence of IgG Antibodies in SARS-CoV Infected Healthcare Workers](https://www.medrxiv.org/content/10.1101/2020.02.12.20021386v1)
 
 [Performance Characteristics of the Abbott Architect SARS-CoV-2 IgG Assay and Seroprevalence Testing in Idaho](https://www.medrxiv.org/content/10.1101/2020.04.27.20082362v1)
+
+[Potent neutralizing antibodies against SARS-CoV-2 identified by high-throughput single-cell sequencing of convalescent patients’ B cells](https://www.cell.com/cell/fulltext/S0092-8674(20)30620-6)
 
 [Presence of SARS-CoV-2 reactive T cells in COVID-19 patients and healthy donors](https://www.medrxiv.org/content/10.1101/2020.04.17.20061440v1)
 
@@ -63,6 +71,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Towards the next phase: evaluation of serological assays for diagnostics and exposure assessment](https://www.medrxiv.org/content/10.1101/2020.04.23.20077156v1)
 
+[Transient IgA, steady IgG?](https://www.nature.com/articles/s41577-020-0382-6)
 
 <p align="right">
   <a href="#covid-19" title="Up">
