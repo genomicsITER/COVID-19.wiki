@@ -26,6 +26,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <br />
 
 
+[A handheld point-of-care system for rapid detection of SARS-CoV-2 in under 20 minutes](https://www.medrxiv.org/content/10.1101/2020.06.29.20142349v1)
+
 [A protocol for massively parallel diagnosis and genome sequencing of SARS-CoV-](https://www.protocols.io/view/a-protocol-for-massively-parallel-diagnosis-and-ge-betrjem6)
 
 [A rapid, low cost, and highly sensitive SARS-CoV-2 diagnostic based on whole genome sequencing](https://www.biorxiv.org/content/10.1101/2020.04.25.061499v1)
@@ -42,7 +44,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Analytical sensibility and specificity of two RT-qPCR protocols for SARS-CoV-2 detection performed in an automated workflow](https://www.medrxiv.org/content/10.1101/2020.03.07.20032326v1)
 
+[BEARmix: Basic Economical Amplification Reaction one-step RT-qPCR master mix](https://gitlab.com/tjian-darzacq-lab/bearmix)
+
 [Combination of RT‐qPCR testing and clinical features for diagnosis of COVID‐19 facilitates management of SARS‐CoV‐2 outbreak](https://onlinelibrary.wiley.com/doi/full/10.1002/jmv.25721)
+
+[Comparing library preparation methods for SARS-CoV-2 multiplex amplicon sequencing on the Illumina MiSeq platform](https://www.biorxiv.org/content/10.1101/2020.06.16.154286v1)
 
 [Comparison of Four Molecular In Vitro Diagnostic Assays for the Detection of SARS-CoV-2 in Nasopharyngeal Specimens](https://www.medrxiv.org/content/10.1101/2020.04.17.20069864v1)
 
@@ -53,6 +59,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [COVID-19 Protocolo - Grupo de investigación Neuronal Ubiquitin Pathways - UPV/EHU](https://www.ehu.eus/es/web/umayor/covid-19-protocol)
 
 [CRISPR–Cas12-based detection of SARS-CoV-2](https://www.nature.com/articles/s41587-020-0513-4)
+
+[Database of SARS-CoV2-relevant control materials: Specs, Vendors, and more.](https://poeli.gitlab.io/collated_vendor_info/)
 
 [Detection of 2019 novel coronavirus (2019-nCoV) by real-time RT-PCR](https://www.eurosurveillance.org/content/10.2807/1560-7917.ES.2020.25.3.2000045) 
 
@@ -78,7 +86,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [FALSE-NEGATIVE RESULTS OF INITIAL RT-PCR ASSAYS FOR COVID-19: A SYSTEMATIC REVIEW](https://www.medrxiv.org/content/10.1101/2020.04.16.20066787v1)
 
-[Fast SARS-CoV-2 detection by RT-qPCR in preheated nasopharyngeal swab samples](https://www.medrxiv.org/content/10.1101/2020.04.08.20058495v1)
+[Fast and accurate diagnostics from highly multiplexed sequencing assays](https://www.medrxiv.org/content/10.1101/2020.05.13.20100131v1)
+
+[Fast SARS-CoV-2 detection by RT-qPCR in preheated nasopharyngeal swab samples](https://www.ijidonline.com/article/S1201-9712(20)30406-9/pdf)
 
 [Fast SARS-CoV-2 detection protocol based on RNA precipitation and RT-qPCR in nasopharyngeal swab samples](https://www.medrxiv.org/content/10.1101/2020.04.26.20081307v1)
 
@@ -88,15 +98,21 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [In silico analysis of RT-qPCR designs recommended by WHO for detection of SARS-CoV-2 and a commercial kit validated following UNE/EN ISO 17025:2005 and two reference laboratories](https://www.biorxiv.org/content/10.1101/2020.04.27.065383v1)
 
+[LamPORE, for rapid, highly scalable, low-cost COVID-19 detection](https://nanoporetech.com/about-us/news/oxford-nanopore-technologies-announces-advanced-development-lampore-rapid-highly)
+
 [Large-scale, in-house production of viral transport media to support SARS-CoV-2 PCR testing in a multi-hospital healthcare network during the COVID-19 pandemic](https://www.medrxiv.org/content/10.1101/2020.04.29.20085514v1)
 
 [Molecular Detection of SARS-CoV-2 in Formalin Fixed Paraffin Embedded Specimens](https://www.biorxiv.org/content/10.1101/2020.04.21.042911v1)
 
 [Molecular detection of SARS-CoV-2 using a reagent-free approach](https://www.medrxiv.org/content/10.1101/2020.04.28.20083626v1)
 
+[Multiplex Isothermal Amplification Coupled with Nanopore Sequencing for Rapid Detection and Mutation Surveillance of SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.06.12.20129247v1)
+
 [Non-specific Primers Reveal False-negative Risk in Detection of COVID-19 Infections](https://www.medrxiv.org/content/10.1101/2020.04.07.20056804v1)
 
 [Optimization of SARS-CoV-2 detection by RT-QPCR without RNA extraction](biorxiv.org/cgi/content/short/2020.04.06.028902)
+
+[Organisms causing secondary pneumonias in COVID-19 patients at 5 UK ICUs as detected with the FilmArray test](https://www.medrxiv.org/content/10.1101/2020.06.22.20131573v1)
 
 [Overcoming the bottleneck to widespread testing: A rapid review of nucleid acid testing approaches for COVID-19 detection](https://gitlab.com/tjian-darzacq-lab/covid19_review/-/blob/master/COVID19_review_V7.pdf)
 
@@ -120,6 +136,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Rapid direct nucleic acid amplification test without RNA extraction for SARS-CoV-2 using a portable PCR thermocycler](https://www.biorxiv.org/content/10.1101/2020.04.17.042366v1)
 
+[Rapid implementation of real-time SARS-CoV-2 sequencing to investigate healthcare-associated COVID-19 infections](https://www.medrxiv.org/content/10.1101/2020.05.08.20095687v1)
+
 [Rapid Molecular Detection of SARS-CoV-2 (COVID-19) Virus RNA Using Colorimetric LAMP](https://www.medrxiv.org/content/10.1101/2020.02.26.20028373v1)
 
 [Reconstructed diagnostic sensitivity and specificity of the RT-PCR test for COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.24.20078949v1)
@@ -141,6 +159,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [SARS-CoV-2 detection with CRISPR diagnostics](https://www.biorxiv.org/content/10.1101/2020.04.10.023358v1)
 
 [SARS-CoV-2 Detection Using an Isothermal Amplification Reaction and a Rapid, Inexpensive Protocol for Sample Inactivation and Purification](https://www.medrxiv.org/content/10.1101/2020.04.23.20076877v1)[Smart Pooled sample Testing for COVID-19: A Possible Solution for Sparsity of Test Kits](https://www.medrxiv.org/content/10.1101/2020.04.21.20044594v1)
+
+[Sensitivity of different RT-qPCR solutions for SARS-CoV-2 detection](https://www.medrxiv.org/content/10.1101/2020.06.23.20137455v1)
 
 [Sequential informed pooling approach to detect SARS-CoV2 infection](https://www.medrxiv.org/content/10.1101/2020.04.24.20077966v1)
 
