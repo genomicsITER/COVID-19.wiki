@@ -283,7 +283,7 @@ pii/S096098222030662X)
 
 <a name="Animal Models & Epizootic Infections"></a>
 
-# Animal Models & Epizootic Infections #
+## Animal Models & Epizootic Infections ##
 
 [A Mouse Model of SARS-CoV-2 Infection and Pathogenesis](https://doi.org/10.1016/j.chom.2020.05.020)
 
