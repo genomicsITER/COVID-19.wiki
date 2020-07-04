@@ -26,6 +26,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 # Table of contents #
 <ul>
 
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Apps-for-COVID-tracking">https://github.com/genomicsITER/COVID-19/wiki/Apps-for-COVID-tracking</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Book-chapters">Book chapters</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Bioinformatics-Pipelines">Bioinformatic Pipelines</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Clinical-Trials">Clinical Trials and Pharmacological Treatments</a></li>
@@ -52,8 +53,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
   <ul><li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources#Autonomous Regions and Cities in Spain" >Autonomous Regions and Cities in Spain</a></li></ul>
 
-  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Shiny-and-R-related-dashboards-and-packages">Shiny and R related dashboards and packages. Under construction</a></li>  
-  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Viral-mechanisms:-infection,-entry,-and-replication">Viral mechanisms: infection, entry, and replication. Under construction</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Shiny-and-R-related-dashboards-and-packages">Shiny and R related dashboards and packages.</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Vaccines">Vaccines</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Virology">Virology</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Acknowledgements">Acknowledgements</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Contact-us">Contact us</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/blob/master/CONTRIBUTING.md">Contributing to this repository</a></li>
