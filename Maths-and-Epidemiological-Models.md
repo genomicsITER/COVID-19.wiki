@@ -38,6 +38,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Mathematical Modeling of the Effectiveness of Facemasks in Reducing the Spread of Novel Influenza A (H1N1)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2818714/)
 
+[Mathematical models to guide pandemic response](https://science.sciencemag.org/content/369/6502/368)
+
 [Modelo para el estudio de la dinámica de transmisión del SARS-CoV-2 y la enfermedad COVID19. Descripción técnica](https://covid19.webs.upv.es/INFORMES/Explicacion_tecnica.pdf)
 
 [OpenABM-Covid19: Agent-based model for modelling the Covid-19](https://github.com/BDI-pathogens/OpenABM-Covid19/blob/master/README.md)
@@ -45,6 +47,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Projecting the transmission dynamics of SARS-CoV-2 through the postpandemic period](https://science.sciencemag.org/content/early/2020/04/14/science.abb5793)
 
 [Reproductive numbers, epidemic spread and control in a community of households](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2731010/)
+
+[SIAM Mathematics of Data Science (MDS20) Distinguished Lecture Series: David L. Donoho](https://www.youtube.com/watch?v=VOzl-RC4IIs&feature=youtu.be)
 
 [Swiss Medical Weekly - Potential impact of seasonal forcing on a SARS-CoV-2 pandemic](https://doi.org/10.4414/smw.2020.20224)
 
