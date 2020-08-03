@@ -88,6 +88,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Phylodynamics of SARS-CoV-2 transmission in Spain](https://www.biorxiv.org/content/10.1101/2020.04.20.050039v1)
 
+[Presence of Genetic Variants Among Young Men With Severe COVID-19](https://jamanetwork.com/journals/jama/fullarticle/2768926)
+
 [Proyecto Epidemiologia Genomica COVID 19](https://evosalut1.uv.es/)
 
 [Proyecto SeqCOVID – Genomic epidemiology of SARS-CoV-2 in Spain](http://seqcovid.csic.es/)
