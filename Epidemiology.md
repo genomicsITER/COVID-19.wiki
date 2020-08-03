@@ -101,6 +101,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [The incubation period of COVID-19: A rapid systematic review and meta-analysis of observational research](https://www.medrxiv.org/content/10.1101/2020.04.24.20073957v1)
 
+[Strategies to reduce the risk of SARS-CoV-2 re-introduction from international travellers](https://www.medrxiv.org/content/10.1101/2020.07.24.20161281v2)
+
 [Susceptibility to and transmission of COVID-19 amongst children and adolescents compared with adults: a systematic review and meta-analysis](https://www.medrxiv.org/content/10.1101/2020.05.20.20108126v1)
 
 [Sustained suppression](https://www.nature.com/articles/s41551-020-0567-0)
