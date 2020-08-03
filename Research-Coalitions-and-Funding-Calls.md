@@ -32,6 +32,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
+[COV-IRT – COVID-19 International Research Team](https://www.cov-irt.org/)
+
 [COVID-19 Clinical Research Coalition](https://covid19crc.org/)
 <p align="center">
     <a href="https://covid19crc.org/">
