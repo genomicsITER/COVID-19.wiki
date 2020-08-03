@@ -31,6 +31,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Air Hunger and Psychological Trauma in Ventilated COVID-19 Patients: An Urgent Problem](https://www.atsjournals.org/doi/abs/10.1513/AnnalsATS.202004-322VP)
 
+[Airway expression of SARS-CoV-2 receptor, ACE2, and proteases, TMPRSS2 and furin, in severe asthma](https://www.medrxiv.org/content/10.1101/2020.06.29.20142091v1)
+
 [An outbreak of severe Kawasaki-like disease at the Italian epicentre of the SARS-CoV-2 epidemic: an observational cohort study](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)31103-X/fulltext)
 
 [Are COVID-19 Patients Dying of or with Cardiac Injury?](https://www.atsjournals.org/doi/abs/10.1164/rccm.202004-1083LE)
@@ -46,6 +48,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Clinical Characteristics and Results of Semen Tests Among Men With Coronavirus Disease 2019](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2765654)
 
 [Clinical classifiers of COVID-19 infection from novel ultra-high-throughput proteomics](https://www.medrxiv.org/content/10.1101/2020.04.27.20081810v1)
+
+[Clinical importance of reporting SARS-CoV-2 viral loads across the different stages of the COVID-19 pandemic](https://www.medrxiv.org/content/10.1101/2020.07.10.20149773v1)
 
 [Clinical Utility of SARS-CoV-2 Whole Genome Sequencing in Deciphering Source of Infection](https://www.medrxiv.org/content/10.1101/2020.05.21.20107599v1)
 
@@ -101,6 +105,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [RETRACTED: Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)31180-6/fulltext)
 
+[SARS-CoV-2 viral load in the upper respiratory tract of children and adults with early acute COVID-19](https://www.medrxiv.org/content/10.1101/2020.07.17.20155333v1)
+
 [Severe Hypoxemia in Early COVID-19 Pneumonia](https://www.atsjournals.org/doi/abs/10.1164/rccm.202004-1313LE)
 
 [Shared SARS-CoV-2 diversity suggests localised transmission of minority variants](https://www.biorxiv.org/content/10.1101/2020.05.28.118992v3)
@@ -126,6 +132,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Unravelling the debate on heme effects in COVID-19 infections](https://www.biorxiv.org/content/10.1101/2020.06.09.142125v2)
 
 [Ventilator Sharing During an Acute Shortage Caused by the COVID-19 Pandemic](https://www.atsjournals.org/doi/10.1164/rccm.202005-1586LE)
+
+[Viable SARS-CoV-2 in various specimens from COVID-19 patients](https://www.clinicalmicrobiologyandinfection.com/article/S1198-743X(20)30427-4/fulltext)
 
 <p align="right">
   <a href="#covid-19" title="Up">
