@@ -34,7 +34,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [COVID-19 Contact Tracing](https://www.coursera.org/learn/covid-19-contact-tracing)
 
-[COVID-19 Immunology 101 for Non-immunologists by Akiko Iwasaki, Ph.D.])(https://www.youtube.com/watch?v=jeN8v5I5VNA)
+[COVID-19 Immunology 101 for Non-immunologists by Akiko Iwasaki, Ph.D.](https://www.youtube.com/watch?v=jeN8v5I5VNA)
 
 [COVID19: Top 7 online interactive simulations, curated](https://towardsdatascience.com/covid19-top-7-online-interactive-simulations-curated-fa4282889875)
 
