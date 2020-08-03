@@ -53,6 +53,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Coughs and Sneezes: Their Role in Transmission of Respiratory Viral Infections, Including SARS-CoV-2](https://www.atsjournals.org/doi/abs/10.1164/rccm.202004-1263PP)
 
+[Covert COVID-19 and false-positive dengue serology in Singapore](https://linkinghub.elsevier.com/retrieve/pii/S1473-3099(20)30158-4)
+
 [COVID-19 Autopsies, Oklahoma, USA](https://academic.oup.com/ajcp/article/153/6/725/5818922)
 
 [COVID-19 Lung Injury and “Typical” ARDS: The Danger of Presumed Equivalency](https://www.atsjournals.org/doi/abs/10.1513/AnnalsATS.202005-405LE)
@@ -67,7 +69,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Description of COVID-19 in HIV-infected individuals: a single-centre, prospective cohort](https://www.thelancet.com/journals/lanhiv/article/PIIS2352-3018(20)30164-8/fulltext)
 
+[Dengue antibodies can cross-react with SARS-CoV-2 and vice versa-Antibody detection kits can give false-positive results for both viruses in regions where both COVID-19 and Dengue co-exist](https://www.medrxiv.org/content/10.1101/2020.07.03.20145797v1)
+
 [European Union Clinical Trials Register, Clinical trials for COVID-19](https://www.clinicaltrialsregister.eu/ctr-search/search?query=covid-19)
+
+[Evolution and epidemic spread of SARS-CoV-2 in Brazil](https://science.sciencemag.org/content/early/2020/07/22/science.abd2161.full)
 
 [Expression of the SARS-CoV-2 ACE2 Receptor in the Human Airway Epithelium](https://www.atsjournals.org/doi/10.1164/rccm.202003-0541OC)
 
@@ -87,6 +93,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Prior infection by seasonal coronaviruses does not prevent SARS-CoV-2 infection and associated Multisystem Inflammatory Syndrome in children](https://www.medrxiv.org/content/10.1101/2020.06.29.20142596v1)
 
+[Projecting the transmission dynamics of SARS-CoV-2 through the postpandemic period](https://science.sciencemag.org/content/368/6493/860)
+
 [Reply to: Are COVID-19 Patients Dying of or with Cardiac Injury?](https://www.atsjournals.org/doi/10.1164/rccm.202004-1156LE)
 
 [Respiratory Mechanics and Gas Exchange in COVID-19 Associated Respiratory Failure](https://www.atsjournals.org/doi/abs/10.1513/AnnalsATS.202005-427RL)
@@ -95,7 +103,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Severe Hypoxemia in Early COVID-19 Pneumonia](https://www.atsjournals.org/doi/abs/10.1164/rccm.202004-1313LE)
 
+[Shared SARS-CoV-2 diversity suggests localised transmission of minority variants](https://www.biorxiv.org/content/10.1101/2020.05.28.118992v3)
+
 [Standards and Stereotypes in COVID-19](https://www.atsjournals.org/doi/abs/10.1164/rccm.202005-1592LE)
+
+[Substantial undocumented infection facilitates the rapid dissemination of novel coronavirus (SARS-CoV-2)](https://science.sciencemag.org/content/368/6490/489)
+
+[Suppression of a SARS-CoV-2 outbreak in the Italian municipality of Vo’](https://www.nature.com/articles/s41586-020-2488-1)
 
 [Telemedicine-Enabled Accelerated Discharge of Hospitalized COVID-19 Patients to Isolation in Repurposed Hotel Rooms](https://www.atsjournals.org/doi/abs/10.1164/rccm.202004-1238OE)
 
