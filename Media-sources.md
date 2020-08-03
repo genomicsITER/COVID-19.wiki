@@ -26,6 +26,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Así es la lucha entre el sistema inmune y el coronavirus. El País, España](https://elpais.com/elpais/2020/04/20/ciencia/1587379836_984471.html)
 
+[Cientos de científicos piden a la OMS que reconozca la transmisión aérea del coronavirus](https://elpais.com/ciencia/2020-07-06/cientos-de-cientificos-piden-a-la-oms-que-reconozca-la-transmision-aerea-del-coronavirus.html)
+
 [Coronavirus contact-tracing apps: can they slow the spread of COVID-19?](https://www.nature.com/articles/d41586-020-01514-2)
 
 [COVID-19: Why we should all wear masks — There is new scientific rationale](https://medium.com/@Cancerwarrior/covid-19-why-we-should-all-wear-masks-there-is-new-scientific-rationale-280e08ceee71)
@@ -48,6 +50,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Investigadores del ITER y de La Candelaria aceleran el método de diagnóstico del Covid-19](http://www.diariodetenerife.info/investigadores-del-iter-y-de-la-candelaria-aceleran-el-metodo-de-diagnostico-del-covid-19/)
 
+[“Lo que sabemos ahora es que quien ha dado positivo por anticuerpos está protegido”](https://elpais.com/ciencia/2020-06-29/lo-que-sabemos-ahora-es-que-quien-ha-dado-positivo-por-anticuerpos-esta-protegido.html)
+
 [Los sesgos que engañan al cerebro durante la pandemia, El País](https://elpais.com/ciencia/2020-03-26/los-sesgos-que-enganan-al-cerebro-durante-la-pandemia.html) 
 
 [Llega la herramienta de rastreo de contagios por Covid-19 de Apple y Google: tiene el respaldo de veinte países](https://www.abc.es/tecnologia/informatica/soluciones/abci-llega-herramienta-rastro-contagios-covid-19-apple-y-google-tiene-respaldo-veinte-paises-202005201901_noticia.html)
@@ -62,9 +66,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Radiografía de tres brotes: así se contagiaron y así podemos evitarlo](https://elpais.com/ciencia/2020-06-06/radiografia-de-tres-brotes-asi-se-contagiaron-y-asi-podemos-evitarlo.html)
 
+[Respiratory Transmission of SARS-CoV-2: What Do We Really Know?](https://www.infectiousdiseaseadvisor.com/home/topics/covid19/respiratory-transmission-of-covid19-coronavirus/)
+
 [Rockefeller-Led Team Launches Initiative to Study COVID-19 Genetic Vulnerability (GenomeWeb)](https://www.genomeweb.com/infectious-disease/rockefeller-led-team-launches-initiative-study-covid-19-genetic-vulnerability)
 
 [SARS-CoV-2 y COVID-19: la dificultad de nombrar un nuevo virus y la enfermedad asociada](https://www.eldia.es/opinion/2020/05/27/sars-cov-2-covid-19/1081757.html)
+
+[¿Se transmite por el aire el coronavirus?](https://elpais.com/ciencia/2020-06-13/se-transmite-por-el-aire-el-coronavirus.html)
 
 [Scientists are drowning in COVID-19 papers. Can new tools keep them afloat?](https://www.sciencemag.org/news/2020/05/scientists-are-drowning-covid-19-papers-can-new-tools-keep-them-afloat)
 
@@ -79,6 +87,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [We've never made a successful vaccine for a coronavirus before. This is why it's so difficult](https://www.abc.net.au/news/health/2020-04-17/coronavirus-vaccine-ian-frazer/12146616)
 
 [Why It’s So Freaking Hard To Make A Good COVID-19 Model](https://fivethirtyeight.com/features/why-its-so-freaking-hard-to-make-a-good-covid-19-model/)
+
 
 <p align="right">
   <a href="#covid-19" title="Up">
