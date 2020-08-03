@@ -26,7 +26,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 # Table of contents #
 <ul>
 
-  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Airborne-transmission">Airborne transmission</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Airborne-transmission">**NEW Airborne transmission</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Apps-for-COVID-tracking">Apps for COVID tracking</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Book-chapters">Book chapters</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Bioinformatics-Pipelines">Bioinformatic Pipelines</a></li>
@@ -45,7 +45,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sequences">Sequences</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sequencing">Sequencing</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Seroprevalence">Seroprevalence</a></li>
-  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/School-and-other-human-populated-spaces-reopening">Schools and other human-populated spaces reopenings</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/School-and-other-human-populated-spaces-reopening">**NEW Schools and other human-populated spaces reopenings</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Scientific-Communications-and-Literature-(Pre-prints-&-Peer-Reviewed-Papers)" >Scientific Communications and Literature (Pre-prints & Peer-Reviewed Papers)</a></li>
   <ul>
     <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Maths-and-Epidemiological-Models">Maths and Epidemiological Models </a></li>
