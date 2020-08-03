@@ -23,6 +23,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 ## Epidemiology ##
 > Section to highlight interesting facts about the Epidemiology of the virus
 
+[A dynamic nomenclature proposal for SARS-CoV-2 lineages to assist genomic epidemiology](https://www.nature.com/articles/s41564-020-0770-5)
+
 [A “One-Health” approach for diagnosis and molecular characterization of SARS-CoV-2 in Italy](https://www.sciencedirect.com/science/article/pii/S2352771420300823)
 
 [‘All In’: A Pragmatic Framework for COVID-19 Testing and Action on a Global Scale](https://www.embopress.org/doi/epdf/10.15252/emmm.202012634)
