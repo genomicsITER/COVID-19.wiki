@@ -26,6 +26,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <br />
 
 
+[A Confirmed Case of SARS-CoV-2 Pneumonia with Routine RT-PCR Negative and Virus Variation in Guangzhou, China](https://academic.oup.com/cid/article/doi/10.1093/cid/ciaa941/5869155)
+
 [A handheld point-of-care system for rapid detection of SARS-CoV-2 in under 20 minutes](https://www.medrxiv.org/content/10.1101/2020.06.29.20142349v1)
 
 [A protocol for massively parallel diagnosis and genome sequencing of SARS-CoV-](https://www.protocols.io/view/a-protocol-for-massively-parallel-diagnosis-and-ge-betrjem6)
@@ -40,9 +42,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [An alternative workflow for molecular detection of SARS-CoV-2 - escape from the NA extraction kit-shortage](https://www.medrxiv.org/content/10.1101/2020.03.27.20044495v1)
 
+[Amplicon based MinION sequencing of SARS-CoV-2 and metagenomic characterisation of nasopharyngeal swabs from patients with COVID-19](https://prelights.biologists.com/highlights/amplicon-based-minion-sequencing-of-sars-cov-2-and-metagenomic-characterisation-of-nasopharyngeal-swabs-from-patients-with-covid-19/)
+
 [Analysis of factors associated early diagnosis in coronavirus disease 2019 (COVID-19)](https://www.medrxiv.org/content/10.1101/2020.04.09.20059352v1)
 
 [Analytical sensibility and specificity of two RT-qPCR protocols for SARS-CoV-2 detection performed in an automated workflow](https://www.medrxiv.org/content/10.1101/2020.03.07.20032326v1)
+
+[Artificial Intelligence-Assisted Loop Mediated Isothermal Amplification (ai-LAMP) for Rapid and Reliable Detection of SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.07.08.20148999v2)
 
 [BEARmix: Basic Economical Amplification Reaction one-step RT-qPCR master mix](https://gitlab.com/tjian-darzacq-lab/bearmix)
 
@@ -76,6 +82,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Efficient and Practical Sample Pooling High-Throughput PCR Diagnosis of COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.06.20052159v1)
 
+[Efficient high throughput SARS-CoV-2 testing to detect asymptomatic carriers](https://www.medrxiv.org/content/10.1101/2020.04.14.20064618v1)
+
 [Estimating false-negative detection rate of SARS-CoV-2 by RT-PCR](https://www.medrxiv.org/content/10.1101/2020.04.05.20053355v1)
 
 [Evaluation of Reverse Transcription-PCR Assays for Rapid Diagnosis of Severe Acute Respiratory Syndrome Associated with a Novel Coronavirus](https://jcm.asm.org/content/41/10/4521)
@@ -91,6 +99,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Fast SARS-CoV-2 detection by RT-qPCR in preheated nasopharyngeal swab samples](https://www.ijidonline.com/article/S1201-9712(20)30406-9/pdf)
 
 [Fast SARS-CoV-2 detection protocol based on RNA precipitation and RT-qPCR in nasopharyngeal swab samples](https://www.medrxiv.org/content/10.1101/2020.04.26.20081307v1)
+
+[Genotyping SARS-CoV-2 through an interactive web application](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(20)30140-0/fulltext)
 
 [High-throughput extraction of SARS-CoV-2 RNA from nasopharyngeal swabs using solid-phase reverse immobilization beads](https://www.medrxiv.org/content/10.1101/2020.04.08.20055731v1)
 
@@ -140,6 +150,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Rapid Molecular Detection of SARS-CoV-2 (COVID-19) Virus RNA Using Colorimetric LAMP](https://www.medrxiv.org/content/10.1101/2020.02.26.20028373v1)
 
+[Real-time colorimetric LAMP methodology for quantitative nucleic acids detection at the point-of-care](https://www.biorxiv.org/content/10.1101/2020.07.22.215251v1)
+
 [Reconstructed diagnostic sensitivity and specificity of the RT-PCR test for COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.24.20078949v1)
 
 [Report from the American Society for Microbiology COVID-19 International Summit, 23 March 2020: Value of Diagnostic Testing for SARS–CoV-2/COVID-19](https://mbio.asm.org/content/11/2/e00722-20)
@@ -149,6 +161,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Reverse-transcription quantitative PCR directly from cells without RNA extraction and without isothermal reverse-transcription: a ‘zero-step’ RT-qPCR protocol](https://academic.oup.com/biomethods/article/2/1/bpx008/3858804)
 
 [RT-qPCR detection of SARS-CoV-2 RNA from patient nasopharyngeal swab using Qiagen RNEasy kits or directly via omission of an extraction step](https://www.biorxiv.org/content/10.1101/2020.03.20.001008v1) 
+
+[Saliva offers a sensitive, specific and non-invasive alternative to upper respiratory swabs for SARS-CoV-2 diagnosis](https://www.medrxiv.org/content/10.1101/2020.07.09.20149534v1)
 
 [Saliva Sample as a Non-Invasive Specimen for the Diagnosis of Coronavirus Disease-2019 (COVID-19): a Cross-Sectional Study](https://www.medrxiv.org/content/10.1101/2020.04.17.20070045v1)
 
@@ -160,9 +174,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [SARS-CoV-2 Detection Using an Isothermal Amplification Reaction and a Rapid, Inexpensive Protocol for Sample Inactivation and Purification](https://www.medrxiv.org/content/10.1101/2020.04.23.20076877v1)[Smart Pooled sample Testing for COVID-19: A Possible Solution for Sparsity of Test Kits](https://www.medrxiv.org/content/10.1101/2020.04.21.20044594v1)
 
+[Screening for SARS-CoV-2 infections with colorimetric RT-LAMP and LAMP sequencing](https://www.medrxiv.org/content/10.1101/2020.05.05.20092288v1)
+
 [Sensitivity of different RT-qPCR solutions for SARS-CoV-2 detection](https://www.medrxiv.org/content/10.1101/2020.06.23.20137455v1)
 
 [Sequential informed pooling approach to detect SARS-CoV2 infection](https://www.medrxiv.org/content/10.1101/2020.04.24.20077966v1)
+
+[Swabs Collected by Patients or Health Care Workers for SARS-CoV-2 Testing](https://www.nejm.org/doi/full/10.1056/NEJMc2016321)
 
 [The Potential Use of Unprocessed Sample for RT-qPCR Detection of COVID-19 without an RNA Extraction Step](https://www.biorxiv.org/content/10.1101/2020.04.06.028811v1)
 
