@@ -46,6 +46,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Optimal Pool Size for COVID-19 Group Testing](https://www.medrxiv.org/content/10.1101/2020.04.26.20076265v1)
 
+[Optimal sample pooling: an efficient tool against SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.07.03.20145953v1)
+
 [Pooling nasopharyngeal swab specimens to increase testing capacity for SARS-CoV-2](https://www.biorxiv.org/content/10.1101/2020.05.22.110932v1.full)
 
 [Pooling of Samples to Increase Testing Capacity for COVID-19](https://www.cass.city.ac.uk/__data/assets/pdf_file/0004/530869/pooling-samples-to-increase-testing-capacity-for-covid-19.pdf)
@@ -57,6 +59,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Sample Pooling as an efficient strategy for SARS-COV-2 RT-PCR screening: a multicenter study in Spain](https://www.medrxiv.org/content/10.1101/2020.07.04.20146027v1)
 
 [Sample pooling on triplets to speed up SARS-CoV-2 diagnosis using CDC FDA EUA RT-qPCR kit](https://www.medrxiv.org/content/10.1101/2020.06.29.20142836v1)
+
+[Tapestry: A Single-Round Smart Pooling Technique for COVID-19 Testing](https://www.medrxiv.org/content/10.1101/2020.04.23.20077727v2)
+
+[The Mathematics of Mass Testing for COVID-19](https://sinews.siam.org/Details-Page/the-mathematics-of-mass-testing-for-covid-19)
 
 <p align="right">
   <a href="#covid-19" title="Up">
