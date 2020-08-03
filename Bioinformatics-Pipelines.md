@@ -87,6 +87,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Quality control of low-frequency variants in SARS-CoV-2 genomes](https://www.biorxiv.org/content/10.1101/2020.04.26.062422v1)
 
+[Rapid SARS-CoV-2 whole-genome sequencing and analysis for informed public health decision-making in the Netherlands](https://www.nature.com/articles/s41591-020-0997-y)
+
 [SARS coronavirus 2 in Viral Zone / Covid-19 genome expression](https://viralzone.expasy.org/9076)
 
 
