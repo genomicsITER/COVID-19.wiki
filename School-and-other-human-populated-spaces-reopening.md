@@ -47,7 +47,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [School closure and management practices during coronavirus outbreaks including COVID-19: a rapid systematic review](https://www.thelancet.com/journals/lanchi/article/PIIS2352-4642(20)30095-X/fulltext)
 
-[The risk of COVID-19 transmission in train passengers: an epidemiological and modelling study](https://academic.oup.com/cid/article/doi/10.1093/cid/ciaa1057/
+[The risk of COVID-19 transmission in train passengers: an epidemiological and modelling study](https://academic.oup.com/cid/article/doi/10.1093/cid/ciaa1057/)
 
 [UNESCO Education: From disruption to recovery](https://en.unesco.org/covid19/educationresponse)
 
