@@ -41,6 +41,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [GOV.UK Guidance. Actions for schools during the coronavirus outbreak](https://www.gov.uk/government/publications/actions-for-schools-during-the-coronavirus-outbreak)
 
+[Indoor transmission of SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.04.04.20053058v1)
+
 [On the effect of age on the transmission of SARS-CoV-2 in households, schools and the community](https://www.medrxiv.org/content/10.1101/2020.07.19.20157362v1)
 
 [SARS-CoV-2 Transmission and Infection Among Attendees of an Overnight Camp — Georgia, June 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6931e1.htm)
