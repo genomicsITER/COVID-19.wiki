@@ -19,8 +19,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Saliva based tests"></a>
-## Saliva based tests ##
+<a name="Saliva based testing"></a>
+## Saliva based testing ##
 > New section on August 4, 2020.
 
 [A community-deployable SARS-CoV-2 screening test using raw saliva with 45 minutes sample-to-results turnaround](https://www.medrxiv.org/content/10.1101/2020.07.16.20150250v1)
