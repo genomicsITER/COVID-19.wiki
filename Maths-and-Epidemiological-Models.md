@@ -32,6 +32,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Flattening the curve before it flattens us: hospital critical care capacity limits and mortality from novel coronavirus (SARS-CoV2) cases in US counties - 3 and 6 week projections from April 2, 2020](https://behcolumbia.files.wordpress.com/2020/04/flattening-the-curve-before-it-flattens-us-20200405b.pdf)
 
+[Google Cloud AI and Harvard Global Health Institute Collaborate on new COVID-19 forecasting model](https://cloudblog-withgoogle-com.cdn.ampproject.org/c/s/cloudblog.withgoogle.com/products/ai-machine-learning/google-cloud-is-releasing-the-covid-19-public-forecasts/amp/)
+
 [How you can help with COVID-19 modelling](https://www.nature.com/articles/s42254-020-0175-7)
 
 [Mask use, hand hygiene, and seasonal influenza-like illness among young adults: A randomized intervention trial](https://academic.oup.com/jid/article/201/4/491/861190)
