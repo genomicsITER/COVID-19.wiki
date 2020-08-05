@@ -24,6 +24,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 > Subsection dedicated to pooling of samples to apply PCR (RT-qPCR) to groups of individuals.
 <br />
 
+[A Note on Double Pooling Tests](https://arxiv.org/abs/2004.01684)
+
 [Assessment of sample pooling for clinical SARS-CoV-2 testing](https://www.biorxiv.org/content/10.1101/2020.05.26.118133v1)
 
 [Evaluation of commercial qPCR kits for detection of SARS-CoV-2 in pooled samples](https://www.biorxiv.org/content/10.1101/2020.05.28.120667v1.full)
