@@ -31,6 +31,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [After Reopening Schools, Israel Orders Them To Shut If COVID-19 Cases Are Discovered](https://www.npr.org/sections/coronavirus-live-updates/2020/06/03/868507524/israel-orders-schools-to-close-when-covid-19-cases-are-discovered)
 
+[American Academy of Pediatrics. COVID-19 Planning Considerations: Guidance for School Re-entry](https://services.aap.org/en/pages/2019-novel-coronavirus-covid-19-infections/clinical-guidance/covid-19-planning-considerations-return-to-in-person-education-in-schools/)
+
 [Association Between Statewide School Closure and COVID-19 Incidence and Mortality in the US](https://jamanetwork.com/journals/jama/fullarticle/2769034)
 
 [Coronavirus Disease Outbreak in Call Center, South Korea](https://wwwnc.cdc.gov/eid/article/26/8/20-1274_article)
