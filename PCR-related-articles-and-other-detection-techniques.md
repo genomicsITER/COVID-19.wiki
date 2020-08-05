@@ -48,6 +48,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Analytical sensibility and specificity of two RT-qPCR protocols for SARS-CoV-2 detection performed in an automated workflow](https://www.medrxiv.org/content/10.1101/2020.03.07.20032326v1)
 
+[Analytical validity of nanopore sequencing for rapid SARS-CoV-2 genome analysis](https://www.biorxiv.org/content/10.1101/2020.08.04.236893v1)
+
 [Artificial Intelligence-Assisted Loop Mediated Isothermal Amplification (ai-LAMP) for Rapid and Reliable Detection of SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.07.08.20148999v2)
 
 [BEARmix: Basic Economical Amplification Reaction one-step RT-qPCR master mix](https://gitlab.com/tjian-darzacq-lab/bearmix)
