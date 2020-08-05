@@ -25,7 +25,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 > Subsection dedicated to PCR (RT-qPCR) and related topics.
 <br />
 
-
 [A Confirmed Case of SARS-CoV-2 Pneumonia with Routine RT-PCR Negative and Virus Variation in Guangzhou, China](https://academic.oup.com/cid/article/doi/10.1093/cid/ciaa941/5869155)
 
 [A handheld point-of-care system for rapid detection of SARS-CoV-2 in under 20 minutes](https://www.medrxiv.org/content/10.1101/2020.06.29.20142349v1)
@@ -82,8 +81,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [DIRECT RT-qPCR DETECTION OF SARS-CoV-2 RNA FROM PATIENT NASOPHARYNGEAL SWABS WITHOUT AN RNA EXTRACTION STEP](https://www.biorxiv.org/content/10.1101/2020.03.20.001008v2)
 
-[Efficient and Practical Sample Pooling High-Throughput PCR Diagnosis of COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.06.20052159v1)
-
 [Efficient high throughput SARS-CoV-2 testing to detect asymptomatic carriers](https://www.medrxiv.org/content/10.1101/2020.04.14.20064618v1)
 
 [Estimating false-negative detection rate of SARS-CoV-2 by RT-PCR](https://www.medrxiv.org/content/10.1101/2020.04.05.20053355v1)
@@ -102,11 +99,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Fast SARS-CoV-2 detection protocol based on RNA precipitation and RT-qPCR in nasopharyngeal swab samples](https://www.medrxiv.org/content/10.1101/2020.04.26.20081307v1)
 
+[FDA Posts New Template for At-Home and Over-the-Counter Diagnostic Tests for Use in Non-Lab Settings, Such as Homes, Offices or Schools](https://www.fda.gov/news-events/press-announcements/coronavirus-covid-19-update-fda-posts-new-template-home-and-over-counter-diagnostic-tests-use-non)
+
 [Genotyping SARS-CoV-2 through an interactive web application](https://www.thelancet.com/journals/landig/article/PIIS2589-7500(20)30140-0/fulltext)
 
 [High-throughput extraction of SARS-CoV-2 RNA from nasopharyngeal swabs using solid-phase reverse immobilization beads](https://www.medrxiv.org/content/10.1101/2020.04.08.20055731v1)
-
-[Increased PCR screening capacity using a multi-replicate pooling scheme](https://www.medrxiv.org/content/10.1101/2020.04.16.20067603v1)
 
 [In silico analysis of RT-qPCR designs recommended by WHO for detection of SARS-CoV-2 and a commercial kit validated following UNE/EN ISO 17025:2005 and two reference laboratories](https://www.biorxiv.org/content/10.1101/2020.04.27.065383v1)
 
@@ -170,8 +167,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Saliva is more sensitive for SARS-CoV-2 detection in COVID-19 patients than nasopharyngeal swabs](https://www.medrxiv.org/content/10.1101/2020.04.16.20067835v1)
 
-[Sample Pooling as a Strategy to Detect Community Transmission of SARS-CoV-2](https://jamanetwork.com/journals/jama/fullarticle/2764364)
-
 [SARS-CoV-2 detection with CRISPR diagnostics](https://www.biorxiv.org/content/10.1101/2020.04.10.023358v1)
 
 [SARS-CoV-2 Detection Using an Isothermal Amplification Reaction and a Rapid, Inexpensive Protocol for Sample Inactivation and Purification](https://www.medrxiv.org/content/10.1101/2020.04.23.20076877v1)[Smart Pooled sample Testing for COVID-19: A Possible Solution for Sparsity of Test Kits](https://www.medrxiv.org/content/10.1101/2020.04.21.20044594v1)
@@ -179,8 +174,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Screening for SARS-CoV-2 infections with colorimetric RT-LAMP and LAMP sequencing](https://www.medrxiv.org/content/10.1101/2020.05.05.20092288v1)
 
 [Sensitivity of different RT-qPCR solutions for SARS-CoV-2 detection](https://www.ijidonline.com/article/S1201-9712(20)30603-2/fulltext)
-
-[Sequential informed pooling approach to detect SARS-CoV2 infection](https://www.medrxiv.org/content/10.1101/2020.04.24.20077966v1)
 
 [Swabs Collected by Patients or Health Care Workers for SARS-CoV-2 Testing](https://www.nejm.org/doi/full/10.1056/NEJMc2016321)
 
