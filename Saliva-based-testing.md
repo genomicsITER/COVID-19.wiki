@@ -25,6 +25,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [A community-deployable SARS-CoV-2 screening test using raw saliva with 45 minutes sample-to-results turnaround](https://www.medrxiv.org/content/10.1101/2020.07.16.20150250v1)
 
+[Assessment of the use and quick preparation of saliva for rapid microbiological diagnosis of COVID-19](https://www.biorxiv.org/content/10.1101/2020.06.25.172734v1)
+
 [Assessment of multiplex digital droplet RT-PCR as an accurate diagnosis tool for SARS-CoV-2 detection in nasopharyngeal swabs and saliva samples](https://www.medrxiv.org/content/10.1101/2020.08.02.20166694v1)
 
 [Clinical evaluation of self-collected saliva by RT-qPCR, direct RT-qPCR, RT-LAMP, and a rapid antigen test to diagnose COVID-19](https://www.medrxiv.org/content/10.1101/2020.06.06.20124123v1)
