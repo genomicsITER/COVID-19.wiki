@@ -93,6 +93,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [FALSE-NEGATIVE RESULTS OF INITIAL RT-PCR ASSAYS FOR COVID-19: A SYSTEMATIC REVIEW](https://www.medrxiv.org/content/10.1101/2020.04.16.20066787v1)
 
+[False Negative Tests for SARS-CoV-2 Infection — Challenges and Implications](https://www.nejm.org/doi/full/10.1056/NEJMp2015897)
+
 [Fast and accurate diagnostics from highly multiplexed sequencing assays](https://www.medrxiv.org/content/10.1101/2020.05.13.20100131v1)
 
 [Fast SARS-CoV-2 detection by RT-qPCR in preheated nasopharyngeal swab samples](https://www.ijidonline.com/article/S1201-9712(20)30406-9/pdf)
@@ -149,9 +151,13 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Rapid Molecular Detection of SARS-CoV-2 (COVID-19) Virus RNA Using Colorimetric LAMP](https://www.medrxiv.org/content/10.1101/2020.02.26.20028373v1)
 
+[Rapid, reliable, and cheap point-of-care bulk testing for SARS-CoV-2 by combining hybridization capture with improved colorimetric LAMP (Cap-iLAMP)](https://www.medrxiv.org/content/10.1101/2020.08.04.20168617v1)
+
 [Real-time colorimetric LAMP methodology for quantitative nucleic acids detection at the point-of-care](https://www.biorxiv.org/content/10.1101/2020.07.22.215251v1)
 
 [Reconstructed diagnostic sensitivity and specificity of the RT-PCR test for COVID-19](https://www.medrxiv.org/content/10.1101/2020.04.24.20078949v1)
+
+[Repeat COVID-19 Molecular Testing: Correlation with Recovery of Infectious Virus, Molecular Assay Cycle Thresholds, and Analytical Sensitivity](https://www.medrxiv.org/content/10.1101/2020.08.05.20168963v1)
 
 [Report from the American Society for Microbiology COVID-19 International Summit, 23 March 2020: Value of Diagnostic Testing for SARS–CoV-2/COVID-19](https://mbio.asm.org/content/11/2/e00722-20)
 
