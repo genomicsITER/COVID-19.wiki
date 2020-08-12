@@ -24,6 +24,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [A Letter about the Airborne Transmission of SARS-CoV-2 Based on the Current Evidence](https://aaqr.org/articles/aaqr-20-04-covid-0158)
 
+[Aerosol and surface contamination of SARS-CoV-2 observed in quarantine and isolation care](https://www.nature.com/articles/s41598-020-69286-3)
+
 [Airborne Transmission of SARS-CoV-2 Theoretical Considerations and Available Evidence](https://jamanetwork.com/journals/jama/fullarticle/2768396)
 
 [Aerosol and Surface Stability of SARS-CoV-2 as Compared with SARS-CoV-1](https://www.nejm.org/doi/10.1056/NEJMc2004973)
@@ -56,6 +58,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [If the coronavirus is really airborne, we might be fighting it the wrong way](https://www.technologyreview.com/2020/07/11/1005087/coronavirus-airborne-fighting-wrong-way/)
 
+[Indoor transmission of SARS-CoV-2](https://www.medrxiv.org/content/10.1101/2020.04.04.20053058v1)
+
 [Intense fitness classes can lead to rapid spread of COVID-19, report shows](https://www.livescience.com/covid-19-fitness-dance-classes-south-korea.html)
 
 [Japan's supercomputer suggests changes to travel, work amid airborne virus threat](https://japantoday.com/category/national/japan-supercomputer-suggests-changes-to-travel-work-amid-airborne-virus-threat)
@@ -73,6 +77,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Severe COVID-19 in the young and healthy: monogenic inborn errors of immunity?](https://www.nature.com/articles/s41577-020-0373-7)
 
 [Transmission of SARS-CoV-2: implications for infection prevention precautions](https://www.who.int/publications/i/item/modes-of-transmission-of-virus-causing-covid-19-implications-for-ipc-precaution-recommendations)
+
+[Viable SARS-CoV-2 in the air of a hospital room with COVID-19 patients](https://www.medrxiv.org/content/10.1101/2020.08.03.20167395v1)
 
 [We Need to Talk About Ventilation](https://www.theatlantic.com/health/archive/2020/07/why-arent-we-talking-more-about-airborne-transmission/614737/)
 
