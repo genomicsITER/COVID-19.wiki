@@ -34,6 +34,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Clinics">Clinics</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Diagnostics">Diagnostics</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Educational-resources">Educational resources</a></li>
+  <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Emerging-Diseases-Challenges">Emerging Diseases Challenges</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Epidemiology">Epidemiology</a></li> 
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Genomics-and-Phylodynamics-of-SARS-CoV-2">Genomics and Phylodynamics of SARS-CoV-2</a></li>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Guidelines,-Society's-Clinical-and-Professional-Statements,-and-Reports">Guidelines, Society's Clinical and Professional Statements, and Reports</a></li>
