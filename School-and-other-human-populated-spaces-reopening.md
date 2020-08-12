@@ -35,7 +35,11 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Association Between Statewide School Closure and COVID-19 Incidence and Mortality in the US](https://jamanetwork.com/journals/jama/fullarticle/2769034)
 
+[Comparison of viral levels in individuals with or without symptoms at time of COVID-19 testing among 32,480 residents and staff of nursing homes and assisted living facilities in Massachusetts](https://www.medrxiv.org/content/10.1101/2020.07.20.20157792v1)
+
 [Coronavirus Disease Outbreak in Call Center, South Korea](https://wwwnc.cdc.gov/eid/article/26/8/20-1274_article)
+
+[Covid-19: German high school tests students twice a week](https://amp.france24.com/en/20200530-covid-19-german-high-school-tests-students-twice-a-week?)
 
 [COVID-19 screening strategies that permit the safe re-opening of college campuses](https://www.medrxiv.org/content/10.1101/2020.07.06.20147702v1)
 
@@ -47,11 +51,17 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [On the effect of age on the transmission of SARS-CoV-2 in households, schools and the community](https://www.medrxiv.org/content/10.1101/2020.07.19.20157362v1)
 
+[SARS-CoV-2 and the Role of Orofecal Transmission: Systematic Review](https://www.medrxiv.org/content/10.1101/2020.08.04.20168054v1)
+
 [SARS-CoV-2 Transmission and Infection Among Attendees of an Overnight Camp — Georgia, June 2020](https://www.cdc.gov/mmwr/volumes/69/wr/mm6931e1.htm)
+
+[Selective and cross-reactive SARS-CoV-2 T cell epitopes in unexposed humans](https://science.sciencemag.org/content/early/2020/08/04/science.abd3871.full)
 
 [School closure and management practices during coronavirus outbreaks including COVID-19: a rapid systematic review](https://www.thelancet.com/journals/lanchi/article/PIIS2352-4642(20)30095-X/fulltext)
 
 [The risk of COVID-19 transmission in train passengers: an epidemiological and modelling study](https://academic.oup.com/cid/article/doi/10.1093/cid/ciaa1057/)
+
+[The role of children in the spread of COVID-19: Using household data from Bnei Brak, Israel, to estimate the relative susceptibility and infectivity of children](https://www.medrxiv.org/content/10.1101/2020.06.03.20121145v1)
 
 [UNESCO Education: From disruption to recovery](https://en.unesco.org/covid19/educationresponse)
 
