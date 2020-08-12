@@ -56,6 +56,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
     </a> 
 </p>
 
+[Complete genomic sequence of human coronavirus OC43: molecular clock analysis suggests a relatively recent zoonotic coronavirus transmission event](https://pubmed.ncbi.nlm.nih.gov/15650185/)
+
 [COVID-19 ARTIC v3 Illumina library construction and sequencing protocol](https://www.protocols.io/view/covid-19-artic-v3-illumina-library-construction-an-beuzjex6)
 
 [COVID-19 Cell Atlas](https://www.covid19cellatlas.org/)
@@ -65,6 +67,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Emergence of multiple variants of SARS-CoV-2 with signature structural changes](https://www.biorxiv.org/content/10.1101/2020.04.26.062471v1)
 
 [Enrichment workflow for detecting coronavirus using Illumina NGS systems](https://www.illumina.com/content/dam/illumina-marketing/documents/products/appnotes/ngs-enrichment-coronavirus-app-note-1270-2020-002.pdf)
+
+[High-throughput SARS-CoV-2 and host genome sequencing from single nasopharyngeal swabs](https://www.medrxiv.org/content/10.1101/2020.07.27.20163147v2)
 
 [How fast does the SARS-Cov-2 virus really mutate in heterogeneous populations?](https://www.medrxiv.org/content/10.1101/2020.04.23.20076075v1)
 
@@ -85,14 +89,17 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Partner independent fusion gene detection by multiplexed CRISPR-Cas9 enrichment and long read nanopore sequencing](https://www.nature.com/articles/s41467-020-16641-7)
 
-[Quality control of low-frequency variants in SARS-CoV-2 genomes](https://www.biorxiv.org/content/10.1101/2020.04.26.062422v1)
+[Rapid and Inexpensive Whole-Genome Sequencing of SARS-CoV-2 using 1200 bp Tiled Amplicons and Oxford Nanopore Rapid Barcoding](https://academic.oup.com/biomethods/advance-article/doi/10.1093/biomethods/bpaa014/5873518)
 
 [Rapid SARS-CoV-2 whole-genome sequencing and analysis for informed public health decision-making in the Netherlands](https://www.nature.com/articles/s41591-020-0997-y)
 
+[Quality control of low-frequency variants in SARS-CoV-2 genomes](https://www.biorxiv.org/content/10.1101/2020.04.26.062422v1)
+
 [SARS coronavirus 2 in Viral Zone / Covid-19 genome expression](https://viralzone.expasy.org/9076)
 
-
 [Sequence characterization and molecular modeling of clinically relevant variants of the SARS-CoV-2 main protease](https://www.biorxiv.org/content/10.1101/2020.05.15.097493v1)
+
+[Swab-Seq: A high-throughput platform for massively scaled up SARS-CoV-2 testing](https://www.medrxiv.org/content/10.1101/2020.08.04.20167874v1)
 
 [The global population of SARS-CoV-2 is composed of six major subtypes](https://www.biorxiv.org/content/10.1101/2020.04.14.040782v1)
 
