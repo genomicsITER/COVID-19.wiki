@@ -54,6 +54,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Group testing against Covid-19](http://eprints.lse.ac.uk/104228/)
 
+[Group Testing for Estimation](https://onlinelibrary.wiley.com/doi/10.1002/9781118445112.stat08231)
+
 [Group testing for SARS-CoV-2 allows for up to 10-fold efficiency increase across realistic scenarios and testing strategies](https://www.medrxiv.org/content/10.1101/2020.04.30.20085290v2)
 
 [Group testing performance evaluation for SARS-CoV-2 massive scale screening and testing](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-020-01048-1)
