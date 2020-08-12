@@ -67,6 +67,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Immune evasion via SARS-CoV-2 ORF8 protein?](https://www.nature.com/articles/s41577-020-0360-z)
 
+[Immunogenicity and Safety of a SARS-CoV-2 Inactivated Vaccine in Healthy Adults Aged 18-59 years: Report of the Randomized, Double-blind, and Placebo-controlled Phase 2 Clinical Trial](https://www.medrxiv.org/content/10.1101/2020.07.31.20161216v1)
+
 [Longitudinal analyses reveal immunological misfiring in severe COVID-19](https://www.nature.com/articles/s41586-020-2588-y)
 
 [Long-Term Persistence of IgG Antibodies in SARS-CoV Infected Healthcare Workers](https://www.medrxiv.org/content/10.1101/2020.02.12.20021386v1)
