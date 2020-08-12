@@ -111,6 +111,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [The fate of house cats during the COVID-19 pandemic](https://www.sciencedirect.com/science/article/pii/S1286457920300733)
 
+[The PHA4GE SARS-CoV-2 Contextual Data Specification for Open Genomic Epidemiology](https://www.preprints.org/manuscript/202008.0220/v1)
+
 [The incubation period of COVID-19: A rapid systematic review and meta-analysis of observational research](https://www.medrxiv.org/content/10.1101/2020.04.24.20073957v1)
 
 [Why does COVID-19 case fatality rate vary among countries?](https://www.medrxiv.org/content/10.1101/2020.04.17.20069393v1)
