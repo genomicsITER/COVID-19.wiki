@@ -22,6 +22,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 ## School and other human-populated spaces reopening ##
 
 > MINISTERIO DE EDUCACIÓN Y FORMACIÓN PROFESIONAL
+
 [MINISTERIO DE EDUCACIÓN Y FORMACIÓN PROFESIONAL. Medidas COVID-19](http://www.educacionyfp.gob.es/destacados/covid19.html)
 
 > ANDALUCIA
