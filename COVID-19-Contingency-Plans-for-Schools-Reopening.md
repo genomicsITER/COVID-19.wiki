@@ -30,9 +30,9 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 > ANDALUCIA
 
 [Portal web de la Consejería de Educación y Deporte](https://www.juntadeandalucia.es/educacion/portals/web/ced)
-[Decálogo para una vuelta segura a la actividad educativa presencial y respuestas a todas las consultas, dudas y cuestiones que las direcciones de los centros, y los docentes en general, han planteado hasta la fecha]
 
-(https://www.juntadeandalucia.es/educacion/portals/web/ced/novedades/-/contenidos/detalle/decalogo-para-la-vuelta-a)
+[Decálogo para una vuelta segura a la actividad educativa presencial y respuestas a todas las consultas, dudas y cuestiones que las direcciones de los centros, y los docentes en general, han planteado hasta la fecha](https://www.juntadeandalucia.es/educacion/portals/web/ced/novedades/-/contenidos/detalle/decalogo-para-la-vuelta-a)
+
 [Instrucción 10/2020, de 15 de junio, sobre las medidas educativas a adoptar en el incio del curso 2020/2021 en los centros docentes andaluces que imparten enseñanzas de régimen general](https://www.juntadeandalucia.es/educacion/portals/web/ced/novedades/-/contenidos/detalle/instruccion-10-2020-de-15-de-junio-sobre-las-medidas-a-adoptar-en-el-inicio-del-curso-2020-2021-en-los-centro-docentes)
 
 <hr>
