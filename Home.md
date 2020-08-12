@@ -19,7 +19,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <hr>
 <!-- ------------------ SECTION ------------------ -->
 
-> August 12, 2020 updates: a new update with a bunch of  new resources: airborne transmission (3); saliva based testing (1); schools (and other human-populated spaces) reopenings (5); epidemiology (4); media sources (3); pooling and group testing (1); PCR related methods (3); research coalitions and funding calls (1); seroprevalence (1); sequencing (4)... Enjoy the reading! ;=)
+> August 12, 2020 updates. Two new sections on Government COVID 19 Contingency Plans for Schools Reopening and Emerging Disease Challenges, together with a bunch of additional resources: airborne transmission (3); saliva based testing (1); schools (and other human-populated spaces) reopenings (5); epidemiology (4); media sources (3); pooling and group testing (1); PCR related methods (3); research coalitions and funding calls (1); seroprevalence (1); sequencing (4)... Enjoy the reading! ;=)
 
 > Use the "Home" button to move up between sections and the ToC.
 
