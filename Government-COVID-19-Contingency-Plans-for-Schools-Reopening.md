@@ -18,8 +18,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="COVID-19 Contingency Plans for Schools Reopening"></a>
-## COVID 19 Contingency Plans for Schools Reopening ##
+<a name="Government COVID 19 Contingency Plans for Schools Reopening"></a>
+## Government COVID 19 Contingency Plans for Schools Reopening ##
 
 > MINISTERIO DE EDUCACIÓN Y FORMACIÓN PROFESIONAL
 
