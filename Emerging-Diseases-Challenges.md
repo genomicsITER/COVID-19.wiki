@@ -26,7 +26,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <p align="center">
   <a href="https://github.com/CSSEGISandData/COVID-19" title="See this resource">
-    <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/Respuestas_Enfermedades_Emergentes_Informe-1.png" width="40%" />
+    <img src="https://github.com/genomicsITER/COVID-19/blob/master/images/Respuestas_Enfermedades_Emergentes_Informe-1.png" width="40%" border="1" />
   </a>
 </p>
 
