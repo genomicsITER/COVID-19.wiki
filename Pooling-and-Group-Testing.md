@@ -18,8 +18,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <!-- ------------------ SECTION ------------------ -->
 
-<a name="Pooling"></a>
-## Pooling ##
+<a name="Pooling and Group Testing"></a>
+## Pooling and Group Testing ##
 
 > Subsection dedicated to pooling of samples to apply PCR (RT-qPCR) to groups of individuals.
 <br />
