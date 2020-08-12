@@ -21,7 +21,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 <a name="COVID-19 Contingency Plans for Schools Reopening"></a>
 ## School and other human-populated spaces reopening ##
 
-> [MINISTERIO DE EDUCACIÓN Y FORMACIÓN PROFESIONAL. Medidas COVID-19](http://www.educacionyfp.gob.es/destacados/covid19.html)
+> MINISTERIO DE EDUCACIÓN Y FORMACIÓN PROFESIONAL
+[MINISTERIO DE EDUCACIÓN Y FORMACIÓN PROFESIONAL. Medidas COVID-19](http://www.educacionyfp.gob.es/destacados/covid19.html)
 
 > ANDALUCIA
 [ANDALUCIA. Portal web de la Consejería de Educación y Deporte](https://www.juntadeandalucia.es/educacion/portals/web/ced)
