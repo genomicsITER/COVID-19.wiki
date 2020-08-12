@@ -74,6 +74,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Fast Funding for COVID-19 Science](https://fastgrants.org/)
 
+[New research projects on Coronavirus](https://ec.europa.eu/info/files/new-research-projects-coronavirus_en)
+
 [Solicitud urgente de Expresiones de Interés para la financiacin extraordinaria de proyectos de investigacin sobre el SARS-CoV-2 y la enfermedad COVID-19, Ministerio de Ciencia e Innovacin, España](https://www.isciii.es/QueHacemos/Financiacion/Paginas/SolicitudExpresionesInteresCoVid19.aspx#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=solicitud-urgente-de-expresiones-de-interes-para-la-financiacion-extraordinaria-de-proyectos-de-investigacion-sobre-el-sars-cov-2-y-la-enfermedad-covid19)
 
 [SPHERES. USA-CDC SARS-CoV-2 Sequencing for Public Health Emergency Response, Epidemiology and Surveillance (SPHERES)](https://www.cdc.gov/coronavirus/2019-ncov/cases-updates/spheres.html)
