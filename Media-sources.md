@@ -26,6 +26,10 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Así es la lucha entre el sistema inmune y el coronavirus. El País, España](https://elpais.com/elpais/2020/04/20/ciencia/1587379836_984471.html)
 
+[Canarias identifica el mejor test para diagnosticar el Covid-19 del mercado](https://www.eldia.es/sociedad/2020/08/07/canarias-identifica-mejor-test-diagnosticar/1099787.html)
+
+[Canarias probará la secuenciación genética como método diagnóstico](https://www.eldia.es/sociedad/2020/08/11/canarias-probara-secuenciacion-genetica-metodo/1100560.html)
+
 [Cientos de científicos piden a la OMS que reconozca la transmisión aérea del coronavirus](https://elpais.com/ciencia/2020-07-06/cientos-de-cientificos-piden-a-la-oms-que-reconozca-la-transmision-aerea-del-coronavirus.html)
 
 [Coronavirus contact-tracing apps: can they slow the spread of COVID-19?](https://www.nature.com/articles/d41586-020-01514-2)
@@ -58,6 +62,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [Mount Sinai to Begin the Transfer of COVID-19 Antibodies into Critically Ill Patients](https://inside.mountsinai.org/blog/mount-sinai-to-begin-the-transfer-of-covid-19-antibodies-into-critically-ill-patients/)
 
+[New Zealand On Alert After 4 Cases Of COVID-19 Emerge From Unknown Source](https://www.npr.org/sections/coronavirus-live-updates/2020/08/11/901304243/new-zealand-on-alert-after-4-cases-of-covid-19-emerge-from-an-unknown-source)
+
 [Nobel laureates and science groups demand NIH review decision to kill coronavirus gran](https://www.sciencemag.org/news/2020/05/preposterous-77-nobel-laureates-blast-nih-decision-cancel-coronavirus-grant-demand)
 
 [NYT, Bad News Wrapped in Protein: Inside the Coronavirus Genome](https://www.nytimes.com/interactive/2020/04/03/science/coronavirus-genome-bad-news-wrapped-in-protein.html)
@@ -87,7 +93,6 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [We've never made a successful vaccine for a coronavirus before. This is why it's so difficult](https://www.abc.net.au/news/health/2020-04-17/coronavirus-vaccine-ian-frazer/12146616)
 
 [Why It’s So Freaking Hard To Make A Good COVID-19 Model](https://fivethirtyeight.com/features/why-its-so-freaking-hard-to-make-a-good-covid-19-model/)
-
 
 <p align="right">
   <a href="#covid-19" title="Up">
