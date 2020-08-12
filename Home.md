@@ -50,7 +50,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
   <ul>
     <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Maths-and-Epidemiological-Models">Maths and Epidemiological Models </a></li>
     <li><a href="https://github.com/genomicsITER/COVID-19/wiki/PCR-related-articles-and-other-detection-techniques">PCR related articles and other detection techniques</a></li>
-    <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Pooling">Pooling</a></li>
+    <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Pooling-and-Group-Testing">Pooling and Group Testing</a></li>
     <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Saliva-based-testing">Saliva based testing</a></li>
   </ul>
   <li><a href="https://github.com/genomicsITER/COVID-19/wiki/Sciencific-Data-and-Resources" >Sciencific Data and Resources</a></li>
