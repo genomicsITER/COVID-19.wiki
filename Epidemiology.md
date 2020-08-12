@@ -79,6 +79,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 [How did SARS-CoV-19 spread in India from Italy, Iran and China? Genetic surveillance of early cases and virus demography](https://www.biorxiv.org/content/10.1101/2020.04.26.062406v1)
 
+[How the pandemic might play out in 2021 and beyond](https://www.nature.com/articles/d41586-020-02278-5)
+
 [Identifying airborne transmission as the dominant route for the spread of COVID-19](https://www.pnas.org/content/117/26/14857)
 
 [INTRODUCTIONS ET CIRCULATION INITIALE DU SARS-COV-2 EN FRANCE](https://www.pasteur.fr/fr/espace-presse/documents-presse/introductions-circulation-initiale-du-sars-cov-2-france)
@@ -100,6 +102,8 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 [Susceptibility to and transmission of COVID-19 amongst children and adolescents compared with adults: a systematic review and meta-analysis](https://www.medrxiv.org/content/10.1101/2020.05.20.20108126v1)
 
 [Strategies to reduce the risk of SARS-CoV-2 re-introduction from international travellers](https://www.medrxiv.org/content/10.1101/2020.07.24.20161281v2)
+
+[Successful Elimination of Covid-19 Transmission in New Zealand](https://www.nejm.org/doi/full/10.1056/NEJMc2025203)  |  [New Zealand orders lockdown after four new COVID-19 cases emerge](https://nypost.com/2020/08/11/new-zealand-orders-lockdown-after-four-new-covid-19-cases-emerge/)
 
 [Sustained suppression](https://www.nature.com/articles/s41551-020-0567-0)
 
