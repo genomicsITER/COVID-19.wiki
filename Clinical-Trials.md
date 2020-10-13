@@ -39,7 +39,7 @@ A public repository of scientific and media resources of SARS-CoV-2 related COVI
 
 <li><a href="https://clinicaltrials.gov/ct2/results?term=darunavir&cond=COVID">Darunavir clinical trials</a></li>
 
-<li><a href="https://clinicaltrials.gov/ct2/results?term=hydrychloroquine&cond=COVID">Hydrychloroquine clinical trials</a></li>
+<li><a href="https://clinicaltrials.gov/ct2/results?term=hydroxychloroquine&cond=COVID">Hydroxychloroquine clinical trials</a></li>
 
 <li><a href="https://clinicaltrials.gov/ct2/results?term=interferon&cond=COVID">Interferon clinical trials</a></li>
 
